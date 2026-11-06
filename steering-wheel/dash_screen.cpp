@@ -2,6 +2,7 @@
 // Created by Nova Mondal on 5/12/25.
 // Edited for FS-4 by Sid Shastri on 2/23/26
 #include "dash_screen.hpp"
+#include "Timer.h"
 #include "mbed.h"
 #include "vehicle_state.hpp"
 #include <cstdio>
@@ -428,8 +429,10 @@ void DashScreen::draw_main_display(VehicleState& state, int tick) {
     // data
     set_main_color(black);
     // LAP
-    draw_text(500, 225, "LAP", 31, OPT_CENTERY);
-    draw_formatted_text(600, 225, "%fs", 31, OPT_CENTERY, state.lap_time);
+    LapCounter::updateLapCounter((double)gps_lat * 1e-7, (double)gps_long * 1e-7, lap_timestamp_ms);
+
+    drawText(500, 225, "LAP", 31, OPT_CENTERY);
+    drawText(600, 225, LapCounter::getTime(), 31, OPT_CENTERY);
     // GLV
     draw_text(500, 275, "GLV", 31, OPT_CENTERY);
     draw_formatted_text(600, 275, "%d.%dV", 31, OPT_CENTERY, state.glv_voltage / 1000, state.glv_voltage % 1000);

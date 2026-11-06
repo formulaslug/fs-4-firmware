@@ -7,6 +7,7 @@
 
 #include "BT817Q.hpp"
 #include "vehicle_state.hpp"
+#include "lap_counter.hpp"
 
 struct Faults {
     bool fans : 1;
@@ -73,6 +74,9 @@ public:
     static constexpr uint16_t CELL_WIDTH = 100;
     static constexpr uint16_t CELL_HEIGHT = 68;
     static constexpr uint16_t CELL_FONT = 24;
+
+    Timer lap_timestamp_timer;
+    int64_t lap_timestamp_ms;
 };
 
 #endif // LAYOUTS_H
