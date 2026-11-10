@@ -351,7 +351,17 @@ void DashScreen::draw_debug_fault_layout(
 
 void DashScreen::draw_main_display(VehicleState& state, int tick) {
     // init
-    if (!start_frame()) return;
+    if (!startFrame()) return;
+
+    if (tick == 0){
+        lap_timestamp_timer.reset();
+        lap_timestamp_timer.start();
+        lap_counter.resetLapCounter();
+    }
+
+    lap_timestamp_ms = lap_timestamp_timer.elapsed_time().count() / 1000;
+    lap_counter.updateLapCounter((double)gps_lat * 1e-7, (double)gps_long * 1e-7, lap_timestamp_ms);
+
     clear(white.red, white.green, white.blue);
     load_fonts();
 
@@ -429,10 +439,8 @@ void DashScreen::draw_main_display(VehicleState& state, int tick) {
     // data
     set_main_color(black);
     // LAP
-    LapCounter::updateLapCounter((double)gps_lat * 1e-7, (double)gps_long * 1e-7, lap_timestamp_ms);
-
-    drawText(500, 225, "LAP", 31, OPT_CENTERY);
-    drawText(600, 225, LapCounter::getTime(), 31, OPT_CENTERY);
+    drawFormattedText(500, 225, "LAP %i", 31, OPT_CENTERY, lap_counter.getLapCount());
+    drawFormattedText(650, 225, "%ds", 31, OPT_CENTERY, lap_counter.getTime());
     // GLV
     draw_text(500, 275, "GLV", 31, OPT_CENTERY);
     draw_formatted_text(600, 275, "%d.%dV", 31, OPT_CENTERY, state.glv_voltage / 1000, state.glv_voltage % 1000);
