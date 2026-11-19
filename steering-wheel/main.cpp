@@ -29,22 +29,34 @@ uint32_t last_frame = 0;
 uint32_t curr_frame = 0;
 uint16_t FPS = 0;
 
+LapCounter lap_counter;
+uint64_t currentTime_ms;
+
 void read_layout_button();
 void read_dials();
 void draw_screen_layout();
 void process_CAN_message();
 void send_CAN_message();
 void read_FPS();
+void updateLapCounterGPS();
+void updateLapCounterTime();
 
 int main() {
     printf("Steering Wheel!!\n");
     screen.init(EvePresets::CFAF800480H0);
     screen.set_rotate(1); //Inverted Landscape since dash is mounted upsidedown
+    
+    currentTime_ms = uint64_t(Kernel::Clock::now().time_since_epoch().count());
+    lap_counter = LapCounter((double)vsm_state.vn_gps_lat * 1e-7, (double)vsm_state.vn_gps_long * 1e-7);
+
+
     queue.call_every(100ms, &read_layout_button);
     queue.call_every(100ms, &read_dials);
     queue.call_every(10ms, &draw_screen_layout);
     queue.call_every(100ms, []() { tick++; }); //Lambda expression to increase ticks every 100ms, or I hope it runs every 100ms
     queue.call_every(1s, &read_FPS);
+    queue.call_every(30ms, &updateLapCounterGPS);
+    queue.call_every(1s, &updateLapCounterTime);
     queue.dispatch_forever();
 
     while (true) {
@@ -409,4 +421,17 @@ void read_FPS() {
     FPS = curr_frame - last_frame;
     last_frame = curr_frame;
     // printf("FPS: %d", FPS);
+}
+
+void updateLapCounterGPS() {
+    lap_counter.updateLapCounter((double)vsm_state.vn_gps_lat * 1e-7,
+                                 (double)vsm_state.vn_gps_long * 1e-7,
+                                 currentTime_ms);
+    vsm_state.lapCount = lap_counter.getLapCount();
+    vsm_state.lapTime = lap_counter.getTime();
+}
+
+void updateLapCounterTime() {
+    currentTime_ms = uint64_t(Kernel::Clock::now().time_since_epoch().count());
+    lap_counter.update_time(currentTime_ms);
 }

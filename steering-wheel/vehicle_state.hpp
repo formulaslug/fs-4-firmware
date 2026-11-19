@@ -77,4 +77,7 @@ struct VehicleState{
     uint8_t regen_state = 0; 
 
     float lap_time = 0.0f;
+    double lapCount;
+    double lapTime;
+
 };
