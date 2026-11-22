@@ -7,7 +7,7 @@
 
 EventQueue queue = EventQueue{EVENTS_EVENT_SIZE * 32};
 SPI gauge(PIN_MOSI, PIN_MISO, PIN_SCK);
-DigitalOut cs(PIN_CS);
+DigitalOut cs(PIN_CS, 1); // testing setting to 1 to see if bad itself
 InterruptIn irq(PIN_IRQ);
 
 uint8_t dev_address = 0x0;
