@@ -55,8 +55,11 @@ int main() {
     queue.call_every(10ms, &draw_screen_layout);
     queue.call_every(100ms, []() { tick++; }); //Lambda expression to increase ticks every 100ms, or I hope it runs every 100ms
     queue.call_every(1s, &read_FPS);
+
+    // Lap Counter functions
     queue.call_every(30ms, &updateLapCounterGPS);
     queue.call_every(1s, &updateLapCounterTime);
+    
     queue.dispatch_forever();
 
     while (true) {
@@ -424,7 +427,8 @@ void read_FPS() {
 }
 
 void updateLapCounterGPS() {
-    lap_counter.updateLapCounter((double)vsm_state.vn_gps_lat * 1e-7,
+    // Can add functionality for flashing something on screen when lap finished
+    bool lap_finished = lap_counter.updateLapCounter((double)vsm_state.vn_gps_lat * 1e-7,
                                  (double)vsm_state.vn_gps_long * 1e-7,
                                  currentTime_ms);
     vsm_state.lapCount = lap_counter.getLapCount();
