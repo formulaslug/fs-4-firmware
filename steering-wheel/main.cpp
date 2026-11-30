@@ -59,8 +59,11 @@ int main() {
     queue.call_every(10ms, &drawScreenLayout);
     queue.call_every(100ms, []() { tick++; }); //Lambda expression to increase ticks every 100ms, or I hope it runs every 100ms
     queue.call_every(1s, &readFPS);
+
+    // Lap Counter functions
     queue.call_every(30ms, &updateLapCounterGPS);
     queue.call_every(1s, &updateLapCounterTime);
+    
     queue.dispatch_forever();
     return 0;
 }
@@ -340,6 +343,8 @@ void processCANMessage() {
                 // GPS Latitude: bits 32 - 63
                 vsm_state.vn_gps_long = ((int32_t)msg.data[7] << 24) | ((int32_t)msg.data[6] << 16)
                                         | ((int32_t)msg.data[5] << 8) | ((int32_t)msg.data[4]);
+                
+                // Maybe call update lap GPS here so that position data is updated at every CAN message
             } else if (msg.id == 0xa0001) { // VDM_GPS_DATA — Motorola/big-endian
                 // GPS speed: Motorola start-bit 7, 16-bit big-endian at bytes 0-1
                 // raw = speed * 100; display * 0.01 = km/h
@@ -462,7 +467,8 @@ void readFPS(){
 }
 
 void updateLapCounterGPS() {
-    lap_counter.updateLapCounter((double)vsm_state.vn_gps_lat * 1e-7,
+    // Can add functionality for flashing something on screen when lap finished
+    bool lap_finished = lap_counter.updateLapCounter((double)vsm_state.vn_gps_lat * 1e-7,
                                  (double)vsm_state.vn_gps_long * 1e-7,
                                  currentTime_ms);
     vsm_state.lapCount = lap_counter.getLapCount();

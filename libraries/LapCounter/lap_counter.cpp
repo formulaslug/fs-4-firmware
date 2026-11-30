@@ -31,7 +31,7 @@ void LapCounter::lat_lon_to_xy(double lat, double lon, double& x, double& y) con
 
 void LapCounter::update_time(uint64_t timestamp_ms) {
     if (lap_start_ms == 0) {
-        lap_start_ms = timestamp_ms;
+        lap_start_ms = timestamp_ms; // the first time updateLapCounter is called lap_start_ms = 0
     }
     if (timestamp_ms >= lap_start_ms) {
         data.lap_time = static_cast<double>(timestamp_ms - lap_start_ms) / 1000.0;
@@ -48,8 +48,8 @@ void LapCounter::learn_direction() {
     double dist_sq = data.lap_curr_x * data.lap_curr_x + data.lap_curr_y * data.lap_curr_y;
     if (dist_sq > 4.0) { // Driven > 2 meters from start
         double len = std::sqrt(dist_sq);
-        gate_nx = data.lap_curr_x / len;
-        gate_ny = data.lap_curr_y / len;
+        gate_nx = data.lap_curr_x / len; // x/sqrt(x^2 + y^2)
+        gate_ny = data.lap_curr_y / len; // y/sqrt(x^2 + y^2)
         direction_learned = true;
     }
 }
@@ -115,7 +115,7 @@ void LapCounter::store_prev_position(uint64_t timestamp_ms) {
 
 bool LapCounter::updateLapCounter(double lat, double lon, uint64_t timestamp_ms) {
     if (!armed) {
-        return false;
+        return false; // if at reset, lat & lon = 0, armed = false; make sure position data is arriving at reset
     }
     
     update_time(timestamp_ms);
