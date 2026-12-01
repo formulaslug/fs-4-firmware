@@ -48,8 +48,7 @@ int main() {
     screen.init(EvePresets::CFAF800480H0);
     screen.setRotate(1); //Inverted Landscape since dash is mounted upsidedown
     
-    currentTime_ms = uint64_t(Kernel::Clock::now().time_since_epoch().count());
-    lap_counter = LapCounter((double)vsm_state.vn_gps_lat * 1e-7, (double)vsm_state.vn_gps_long * 1e-7);
+    lap_counter = LapCounter();
 
 
     // debouncedLayoutBtn.set_valid_read_count(7);
@@ -61,8 +60,8 @@ int main() {
     queue.call_every(1s, &readFPS);
 
     // Lap Counter functions
-    queue.call_every(30ms, &updateLapCounterGPS);
-    queue.call_every(1s, &updateLapCounterTime);
+    // queue.call_every(30ms, &updateLapCounterGPS);
+    queue.call_every(1s, &updateLapCounterTime); // Update LapCounter time every second no matter what
     
     queue.dispatch_forever();
     return 0;
@@ -345,6 +344,7 @@ void processCANMessage() {
                                         | ((int32_t)msg.data[5] << 8) | ((int32_t)msg.data[4]);
                 
                 // Maybe call update lap GPS here so that position data is updated at every CAN message
+                updateLapCounterGPS();
             } else if (msg.id == 0xa0001) { // VDM_GPS_DATA — Motorola/big-endian
                 // GPS speed: Motorola start-bit 7, 16-bit big-endian at bytes 0-1
                 // raw = speed * 100; display * 0.01 = km/h
