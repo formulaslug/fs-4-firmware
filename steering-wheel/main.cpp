@@ -46,8 +46,7 @@ int main() {
     screen.init(EvePresets::CFAF800480H0);
     screen.set_rotate(1); //Inverted Landscape since dash is mounted upsidedown
     
-    currentTime_ms = uint64_t(Kernel::Clock::now().time_since_epoch().count());
-    lap_counter = LapCounter((double)vsm_state.vn_gps_lat * 1e-7, (double)vsm_state.vn_gps_long * 1e-7);
+    lap_counter = LapCounter();
 
 
     queue.call_every(100ms, &read_layout_button);
@@ -57,8 +56,8 @@ int main() {
     queue.call_every(1s, &read_FPS);
 
     // Lap Counter functions
-    queue.call_every(30ms, &updateLapCounterGPS);
-    queue.call_every(1s, &updateLapCounterTime);
+    // queue.call_every(30ms, &updateLapCounterGPS);
+    queue.call_every(1s, &updateLapCounterTime); // Update LapCounter time every second no matter what
     
     queue.dispatch_forever();
 
