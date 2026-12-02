@@ -6,10 +6,14 @@
 #include "data_log.h"
 
 // static ring buffer :D Declaring this here so it doesn't have to be passed into functions.
-static uint8_t buffer[NUM_BYTES_IN_BUFFER]; // yay
+static float buffer[NUM_BYTES_IN_BUFFER]; // yay
 
 // OTHER GLOBAL VARS
 const int NUM_BYTES_IN_BUFFER = 20000; // in BYTES
+
+// MCUBuffer(float& sjej)
+// ^^added by Jackson as an example
+
 
 // builds and returns each 64B packet using 6 "freeze frames" of 10 B data from the ring buffer
 // the extra 4B contain the timestamp of the chronologically first set of values in the packet.
@@ -28,7 +32,7 @@ CANMessage BuildPacket() {
 //      to read it in the correct groups later on.
 // TODO write this [~ naaira]
 void add_values_to_ring_buffer(int curr_pos) {
-
+    
 }
 
 
