@@ -30,11 +30,14 @@ public:
 
     void draw_debug_fault_layout(
             VehicleState& state,
-            uint16_t fps,
+            uint16_t FPS,
             int tick
     );
 
-    void draw_main_display(VehicleState& state);
+    void draw_main_display(
+            VehicleState& state,
+            int tick
+    );
 
     void debug_cell_temps(VehicleState& state);
 

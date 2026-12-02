@@ -7,11 +7,10 @@
 #include "mbed.h"
 #include "pin_config.hpp"
 #include "vehicle_state.hpp"
+#include <future>
 #include <map>
 
-DashScreen screen{
-    PIN_MOSI, PIN_MISO, PIN_SCK, PIN_CS, PIN_PDN, PIN_IRQ, EvePresets::CFAF800480H0
-};
+DashScreen screen{PIN_MOSI, PIN_MISO, PIN_SCK, PIN_CS, PIN_PDN, PIN_IRQ, EvePresets::CFAF800480H0};
 CAN can{PIN_CAN_RX, PIN_CAN_TX, CAN_FREQUENCY};
 CANMessage msg;
 bool last_layout_button_state;
@@ -43,11 +42,17 @@ int main() {
     screen.set_rotate(1); //Inverted Landscape since dash is mounted upsidedown
     queue.call_every(100ms, &read_layout_button);
     queue.call_every(100ms, &read_dials);
-    queue.call_every(5ms, &process_CAN_message);
     queue.call_every(10ms, &draw_screen_layout);
     queue.call_every(100ms, []() { tick++; }); //Lambda expression to increase ticks every 100ms, or I hope it runs every 100ms
     queue.call_every(1s, &read_FPS);
     queue.dispatch_forever();
+
+    while (true) {
+        if (can.read(msg)) {
+            process_CAN_message();
+        }
+    }
+
     return 0;
 }
 
@@ -124,7 +129,10 @@ void draw_screen_layout() {
 
     switch (current_screen) {
     case 0:
-        screen.draw_main_display(state);
+        screen.draw_main_display(
+                state,
+                tick
+        );
         break;
     case 1: {
         screen.draw_thermal_screen(state);
@@ -155,193 +163,228 @@ void draw_screen_layout() {
  *
  */
 void process_CAN_message() {
-    while (can.read(msg)) {
-        switch (msg.id) {
-        case 0x192:   // VCU_TPDO_PEDAL_TRAVEL (BPPS_HE, brake pedal travel)
-        case 0x193:   // VCU_TPDO_STATUS (RTD, precharge, brake pressures, implausibilities)
-        case 0x482:   // SME_TPDO_Torque_speed
-        case 0x682:   // SME_TPDO_Temperature
-        case 0x391:   // BATT_TPDO_STATUS
-        case 0x392:   // BATT_TPDO_POWER
-        case 0x393:   // BATT_TPDO_CELL_STATS
-        case 0xa0001: // VDM_GPS_DATA
-        case 0x1a5:   // TPERIPH_FL_TPDO_DATA
-        case 0x1a6:   // TPERIPH_FR_TPDO_DATA
-        case 0x1a7:   // TPERIPH_BL_TPDO_DATA
-        case 0x1a8:   // TPERIPH_BR_TPDO_DATA
-        case 0x2a5:   // TPERIPH_FL_TPDO_TIRETEMP
-        case 0x2a6:   // TPERIPH_FR_TPDO_TIRETEMP
-        case 0x2a7:   // TPERIPH_BL_TPDO_TIRETEMP
-        case 0x2a8:   // TPERIPH_BR_TPDO_TIRETEMP
-        case 0x494:   // BATT_TPDO_MOD0_VOLTS
-        case 0x497:   // BATT_TPDO_MOD1_VOLTS
-        case 0x49a:   // BATT_TPDO_MOD2_VOLTS
-        case 0x49d:   // BATT_TPDO_MOD3_VOLTS
-        case 0x4a0:   // BATT_TPDO_MOD4_VOLTS
-        case 0x495:   // BATT_TPDO_MOD0_TEMPS_A
-        case 0x496:   // BATT_TPDO_MOD0_TEMPS_B (cells 6-11, unused by display)
-        case 0x498:   // BATT_TPDO_MOD1_TEMPS_A
-        case 0x499:   // BATT_TPDO_MOD1_TEMPS_B
-        case 0x49b:   // BATT_TPDO_MOD2_TEMPS_A
-        case 0x49c:   // BATT_TPDO_MOD2_TEMPS_B
-        case 0x49e:   // BATT_TPDO_MOD3_TEMPS_A
-        case 0x49f:   // BATT_TPDO_MOD3_TEMPS_B
-        case 0x4a1:   // BATT_TPDO_MOD4_TEMPS_A
-        case 0x4a2:   // BATT_TPDO_MOD4_TEMPS_B
-        case 0x4c4:   // IZZE_BRAKETEMP_S1M1 (CH1-4)
-        case 0x4c5:   // IZZE_BRAKETEMP_S1M2 (CH5-8)
-        case 0x4c6:   // IZZE_BRAKETEMP_S1M3 (CH9-12)
-        case 0x4c7:   // IZZE_BRAKETEMP_S1M4 (CH13-16)
-        {
-            //printf("reading from CAN\n");
-            // Direct msg.data[] extraction — no dbcc/CANbus overhead.
-            // All signals are little-endian (Intel byte order) unless noted as Motorola.
-            if (false) {
-            } else if (msg.id == 0x192) {
-                state.BPPS_voltage   = msg.data[4]
-                                        | msg.data[5] << 8;
-                state.brake_pedal_travel = msg.data[7];
-            } else if (msg.id == 0x193) {
-                state.ETC_RTD                    = msg.data[0] & 0x01;
-                state.battery_precharge_done               = (msg.data[0] >> 3) & 0x01;
-                state.implaus_APPS_out_of_range  = (msg.data[0] >> 4) & 0x01;
-                state.implaus_BPPS_out_of_range  = (msg.data[0] >> 5) & 0x01;
-                state.implaus_APPS_deviation     = (msg.data[0] >> 6) & 0x01;
-                state.implaus_BSE_out_of_range   = (msg.data[0] >> 7) & 0x01;
-                state.implaus_brake_and_accel    = msg.data[1] & 0x01;
-                state.front_brake_pressure              = msg.data[2] 
-                                                                | msg.data[3] << 8;
-                state.rear_brake_pressure               = msg.data[4] 
-                                                                | msg.data[5] << 8;
-            } else if (msg.id == 0x482) {
-                state.speed                  = msg.data[0] 
-                                                        | msg.data[1] << 8;
-                state.controller_overtemp   = (msg.data[4] >> 6) & 0x01;
-                state.SME_running                = (msg.data[5] >> 1) & 0x01;
-                state.SME_powering_enabled       = (msg.data[5] >> 4) & 0x01;
-                state.SME_powering_ready         = (msg.data[5] >> 5) & 0x01;
-            } else if (msg.id == 0x682) {
-                // Motor/ctrl temps: raw byte has -40 offset in DBC; store physical °C, clamped to 0
-                state.motor_temp      = (msg.data[0] >= 40) ? msg.data[0] - 40 : 0;
-                state.controller_temp = (msg.data[1] >= 40) ? msg.data[1] - 40 : 0;
-                // DC Bus V: bits 16-31 (bytes 2-3), little-endian, raw = V*10; display divides by 10
-                state.DC_bus_voltage  = (uint16_t)msg.data[2] | ((uint16_t)msg.data[3] << 8);
-                state.SME_fault_code  = msg.data[4]; // bits 32-39
-                state.SME_fault_level = msg.data[5]; // bits 40-47
-            } else if (msg.id == 0x391) { // BATT_TPDO_STATUS
-                // Status flags in byte 0
-                state.battery_status_BMS_fault      = (msg.data[0] >> 0) & 0x01;
-                state.IMD_fault       = (msg.data[0] >> 1) & 0x01;
-                state.battery_status_shutdown_final  = (msg.data[0] >> 2) & 0x01;
-                state.shutdown_out    = (msg.data[0] >> 4) & 0x01;
-                state.precharging     = (msg.data[0] >> 5) & 0x01;
-                state.precharge_done  = (msg.data[0] >> 6) & 0x01;
-                state.charging        = (msg.data[0] >> 7) & 0x01;
-                // Fault index: byte 4 (bits 32-39)
-                state.battery_fault_index = msg.data[4];
-                // GLV voltage: bits 40-55 (bytes 5-6), little-endian, raw = mV (display * 0.001 = V)
-                state.glv_voltage = (uint16_t)msg.data[5] | ((uint16_t)msg.data[6] << 8);
-            } else if (msg.id == 0x392) { // BATT_TPDO_POWER
-                // Pack voltage: bits 0-15 (bytes 0-1), little-endian, raw = cV (display * 0.01 = V)
-                state.pack_voltage = (uint16_t)msg.data[0] | ((uint16_t)msg.data[1] << 8);
-                // SOC: bits 50-59, 10-bit little-endian spanning bytes 6-7
-                {
-                    uint16_t soc_raw = (uint16_t)(msg.data[6] >> 2) | ((uint16_t)(msg.data[7] & 0x0f) << 6);
-                    state.battery_power_SOC = (uint8_t)(soc_raw / 10); // scaling 0.1 → raw/10 = integer %
-                }
-            } else if (msg.id == 0x393) { // BATT_TPDO_CELL_STATS
-                // High cell temp: byte 1 (bits 8-15), scaling 0.25 → raw/4 = °C
-                state.high_cell_temp = msg.data[1] / 4;
-            } else if (msg.id == 0xa0001) { // VDM_GPS_DATA — Motorola/big-endian
-                // GPS speed: Motorola start-bit 7, 16-bit big-endian at bytes 0-1
-                // raw = speed * 100; display * 0.01 = km/h
-                state.GPS_speed = ((uint16_t)msg.data[0] << 8) | msg.data[1];
-            }
-            // Tire peripheral side temps + wheelspeed (little-endian)
-            else if (msg.id == 0x1a5) {
-                state.fl_side_temp = msg.data[6]; // bits 48-55 (byte 6)
-                { int16_t ws = (int16_t)((uint16_t)msg.data[0] | ((uint16_t)msg.data[1] << 8));
-                  state.fl_wheel_speed = (ws >= 0) ? (uint8_t)(ws / 10) : 0; }
-            } else if (msg.id == 0x1a6) {
-                state.fr_side_temp = msg.data[6];
-                { int16_t ws = (int16_t)((uint16_t)msg.data[0] | ((uint16_t)msg.data[1] << 8));
-                  state.fr_wheel_speed = (ws >= 0) ? (uint8_t)(ws / 10) : 0; }
-            } else if (msg.id == 0x1a7) {
-                state.bl_side_temp = msg.data[6];
-                { int16_t ws = (int16_t)((uint16_t)msg.data[0] | ((uint16_t)msg.data[1] << 8));
-                  state.bl_wheel_speed = (ws >= 0) ? (uint8_t)(ws / 10) : 0; }
-            } else if (msg.id == 0x1a8) {
-                state.br_side_temp = msg.data[6];
-                { int16_t ws = (int16_t)((uint16_t)msg.data[0] | ((uint16_t)msg.data[1] << 8));
-                  state.br_wheel_speed = (ws >= 0) ? (uint8_t)(ws / 10) : 0; }
-            }
-            // Tire surface temps: byte N = sensor N+1, raw °C direct
-            else if (msg.id == 0x2a5) {
-                for (int i = 0; i < 8 && i < msg.len; i++) state.fl_tire_temps[i] = msg.data[i];
-            } else if (msg.id == 0x2a6) {
-                for (int i = 0; i < 8 && i < msg.len; i++) state.fr_tire_temps[i] = msg.data[i];
-            } else if (msg.id == 0x2a7) {
-                for (int i = 0; i < 8 && i < msg.len; i++) state.bl_tire_temps[i] = msg.data[i];
-            } else if (msg.id == 0x2a8) {
-                for (int i = 0; i < 8 && i < msg.len; i++) state.br_tire_temps[i] = msg.data[i];
-            }
-            // Battery cell voltages: byte N = CELL_N raw (display: raw * 0.01 + 2.0 = V)
-            else if (msg.id == 0x494) {
-                for (int i = 0; i < 6; i++) state.batt_mod_volts[0][i] = msg.data[i];
-            } else if (msg.id == 0x497) {
-                for (int i = 0; i < 6; i++) state.batt_mod_volts[1][i] = msg.data[i];
-            } else if (msg.id == 0x49a) {
-                for (int i = 0; i < 6; i++) state.batt_mod_volts[2][i] = msg.data[i];
-            } else if (msg.id == 0x49d) {
-                for (int i = 0; i < 6; i++) state.batt_mod_volts[3][i] = msg.data[i];
-            } else if (msg.id == 0x4a0) {
-                for (int i = 0; i < 6; i++) state.batt_mod_volts[4][i] = msg.data[i];
-            }
-            // Battery cell temps A: byte N = CELL_N raw; scaling 0.25 → raw/4 = °C
-            else if (msg.id == 0x495) {
-                for (int i = 0; i < 6; i++) state.batt_mod_temps_A[0][i] = msg.data[i] / 4;
-            } else if (msg.id == 0x498) {
-                for (int i = 0; i < 6; i++) state.batt_mod_temps_A[1][i] = msg.data[i] / 4;
-            } else if (msg.id == 0x49b) {
-                for (int i = 0; i < 6; i++) state.batt_mod_temps_A[2][i] = msg.data[i] / 4;
-            } else if (msg.id == 0x49e) {
-                for (int i = 0; i < 6; i++) state.batt_mod_temps_A[3][i] = msg.data[i] / 4;
-            } else if (msg.id == 0x4a1) {
-                for (int i = 0; i < 6; i++) state.batt_mod_temps_A[4][i] = msg.data[i] / 4;
-            }
-            // Battery cell temps B (cells 6-11): byte N = CELL_(N+6) raw; scaling 0.25 → raw/4 = °C
-            else if (msg.id == 0x496) {
-                for (int i = 0; i < 6; i++) state.batt_mod_temps_B[0][i] = msg.data[i] / 4;
-            } else if (msg.id == 0x499) {
-                for (int i = 0; i < 6; i++) state.batt_mod_temps_B[1][i] = msg.data[i] / 4;
-            } else if (msg.id == 0x49c) {
-                for (int i = 0; i < 6; i++) state.batt_mod_temps_B[2][i] = msg.data[i] / 4;
-            } else if (msg.id == 0x49f) {
-                for (int i = 0; i < 6; i++) state.batt_mod_temps_B[3][i] = msg.data[i] / 4;
-            } else if (msg.id == 0x4a2) {
-                for (int i = 0; i < 6; i++) state.batt_mod_temps_B[4][i] = msg.data[i] / 4;
-            }
-            // IZZE brake disc temps: Motorola 16-bit at bytes 0-1; scaling * 0.1 - 100 = °C
-            // CH assignment: CH1=FL, CH5=FR, CH9=RL, CH13=RR (NOT SURE ABOUT THIS)
-            else if (msg.id == 0x4c4) {
-                uint16_t raw = ((uint16_t)msg.data[0] << 8) | msg.data[1];
-                state.izze_brake_fl = raw * 0.1f - 100.0f;
-            } else if (msg.id == 0x4c5) {
-                uint16_t raw = ((uint16_t)msg.data[0] << 8) | msg.data[1];
-                state.izze_brake_fr = raw * 0.1f - 100.0f;
-            } else if (msg.id == 0x4c6) {
-                uint16_t raw = ((uint16_t)msg.data[0] << 8) | msg.data[1];
-                state.izze_brake_rl = raw * 0.1f - 100.0f;
-            } else if (msg.id == 0x4c7) {
-                uint16_t raw = ((uint16_t)msg.data[0] << 8) | msg.data[1];
-                state.izze_brake_rr = raw * 0.1f - 100.0f;
-            }
-            break;
+    switch (msg.id) {
+    case 0x192:   // VCU_TPDO_PEDAL_TRAVEL (BPPS_HE, brake pedal travel)
+        state.BPPS_voltage          = msg.data[4]
+                                    | (msg.data[5] << 8);
+        state.brake_pedal_travel    = msg.data[7];
+        break;
+    case 0x193:   // VCU_TPDO_STATUS (RTD, precharge, brake pressures, implausibilities)
+        state.ready_to_drive            = msg.data[0] & 0x01;
+        state.precharge_done            = (msg.data[0] >> 3) & 0x01;
+        state.implaus_APPS_out_of_range = (msg.data[0] >> 4) & 0x01;
+        state.implaus_BPPS_out_of_range = (msg.data[0] >> 5) & 0x01;
+        state.implaus_APPS_deviation    = (msg.data[0] >> 6) & 0x01;
+        state.implaus_BSE_out_of_range  = (msg.data[0] >> 7) & 0x01;
+        state.implaus_brake_and_accel   = msg.data[1] & 0x01;
+        state.front_brake_pressure      = msg.data[2] 
+                                        | (msg.data[3] << 8);
+        state.rear_brake_pressure       = msg.data[4] 
+                                        | (msg.data[5] << 8);
+        break;
+    case 0x482:   // SME_TPDO_Torque_speed
+        state.SME_wheel_speed           = msg.data[0] 
+                                        | (msg.data[1] << 8);
+        state.SME_controller_overtemp   = (msg.data[4] >> 6) & 0x01;
+        state.SME_running               = (msg.data[5] >> 1) & 0x01;
+        state.SME_powering_enabled      = (msg.data[5] >> 4) & 0x01;
+        state.SME_powering_ready        = (msg.data[5] >> 5) & 0x01;
+        break;
+    case 0x682:   // SME_TPDO_Temperature
+        // Motor/ctrl temps: raw byte has -40 offset in DBC; store physical °C, clamped to 0
+        state.motor_temp        = msg.data[0] - 40;
+        state.controller_temp   = msg.data[1] - 40;
+        // DC Bus V: bits 16-31 (bytes 2-3), little-endian, raw = V*10; display divides by 10
+        state.DC_bus_voltage    = (msg.data[2] 
+                                | (msg.data[3] << 8)) * 0.1f;
+        state.SME_fault_code    = msg.data[4]; // bits 32-39
+        state.SME_fault_level   = msg.data[5]; // bits 40-47
+        break;
+    case 0x391:   // BATT_TPDO_STATUS
+        // Status flags in byte 0
+        state.BMS_fault             = (msg.data[0] >> 0) & 0x01;
+        state.IMD_fault             = (msg.data[0] >> 1) & 0x01;
+        state.shutdown_final        = (msg.data[0] >> 2) & 0x01;
+        state.shutdown_out          = (msg.data[0] >> 4) & 0x01;
+        state.precharging           = (msg.data[0] >> 5) & 0x01;
+        state.precharge_done        = (msg.data[0] >> 6) & 0x01;
+        state.charging              = (msg.data[0] >> 7) & 0x01;
+        // Fault index: byte 4 (bits 32-39)
+        state.battery_fault_index   = msg.data[4];
+        // GLV voltage: bits 40-55 (bytes 5-6), little-endian, raw = mV (display * 0.001 = V)
+        state.glv_voltage           = msg.data[5] 
+                                    | (msg.data[6] << 8);
+        break;
+    case 0x392: {  // BATT_TPDO_POWER
+        // Pack voltage: bits 0-15 (bytes 0-1), little-endian, raw = cV (display * 0.01 = V)
+        state.pack_voltage  = msg.data[0] 
+                            | (msg.data[1] << 8);
+        // SOC: bits 50-59, 10-bit little-endian spanning bytes 6-7
+        uint16_t soc_raw    = (msg.data[6] >> 2) 
+                            | ((msg.data[7] & 0x0f) << 6);
+        state.SOC           = soc_raw / 10; // scaling 0.1 → raw/10 = integer %
+        break;
+    }
+    case 0x393:   // BATT_TPDO_CELL_STATS
+        // High cell temp: byte 1 (bits 8-15), scaling 0.25 → raw/4 = °C
+        state.high_cell_temp    = msg.data[1] / 4;
+        break;
+    case 0xa0001: // VDM_GPS_DATA
+        // GPS speed: Motorola start-bit 7, 16-bit big-endian at bytes 0-1
+        // raw = speed * 100; display * 0.01 = km/h
+        state.GPS_speed = (msg.data[0] << 8) 
+                        | msg.data[1];
+        break;
+    case 0x1a5: {  // TPERIPH_FL_TPDO_DATA
+        state.fl_side_temp      = msg.data[6]; // bits 48-55 (byte 6)
+        int16_t wheel_speed     = msg.data[0] 
+                                | (msg.data[1] << 8);
+        state.fl_wheel_speed    = (wheel_speed >= 0) ? (wheel_speed / 10) : 0;
+        break;
+    }
+    case 0x1a6: {  // TPERIPH_FR_TPDO_DATA
+        state.fr_side_temp      = msg.data[6];
+        int16_t wheel_speed     = msg.data[0] 
+                                | (msg.data[1] << 8);
+        state.fr_wheel_speed    = (wheel_speed >= 0) ? (wheel_speed / 10) : 0;
+        break;
+    }
+    case 0x1a7: {  // TPERIPH_BL_TPDO_DATA
+        state.bl_side_temp      = msg.data[6];
+        int16_t wheel_speed     = msg.data[0] 
+                                | (msg.data[1] << 8);
+        state.bl_wheel_speed    = (wheel_speed >= 0) ? (wheel_speed / 10) : 0;
+        break;
+    }
+    case 0x1a8: {  // TPERIPH_BR_TPDO_DATA
+        state.br_side_temp      = msg.data[6];
+        int16_t wheel_speed     = msg.data[0] 
+                                | (msg.data[1] << 8);
+        state.br_wheel_speed    = (wheel_speed >= 0) ? (wheel_speed / 10) : 0;
+        break;
+    }
+    case 0x2a5:   // TPERIPH_FL_TPDO_TIRETEMP
+        for (int i = 0; i < 8 && i < msg.len; i++) {
+            state.fl_tire_temps[i] = msg.data[i];
         }
-        default:
-            break;
+        break;
+    case 0x2a6:   // TPERIPH_FR_TPDO_TIRETEMP
+        for (int i = 0; i < 8 && i < msg.len; i++) {
+            state.fr_tire_temps[i] = msg.data[i];
         }
-    } // while (can.read(msg))
+        break;
+    case 0x2a7:   // TPERIPH_BL_TPDO_TIRETEMP
+        for (int i = 0; i < 8 && i < msg.len; i++) {
+            state.bl_tire_temps[i] = msg.data[i];
+        }
+        break;
+    case 0x2a8:   // TPERIPH_BR_TPDO_TIRETEMP
+        for (int i = 0; i < 8 && i < msg.len; i++) {
+            state.br_tire_temps[i] = msg.data[i];
+        }
+        break;
+    case 0x494:   // BATT_TPDO_MOD0_VOLTS
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_voltages[0][i] = msg.data[i];
+        }
+        break;
+    case 0x497:   // BATT_TPDO_MOD1_VOLTS
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_voltages[1][i] = msg.data[i];
+        }
+        break;
+    case 0x49a:   // BATT_TPDO_MOD2_VOLTS
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_voltages[2][i] = msg.data[i];
+        }
+        break;
+    case 0x49d:   // BATT_TPDO_MOD3_VOLTS
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_voltages[3][i] = msg.data[i];
+        }
+        break;
+    case 0x4a0:   // BATT_TPDO_MOD4_VOLTS
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_voltages[4][i] = msg.data[i];
+        }
+        break;
+    case 0x495:   // BATT_TPDO_MOD0_TEMPS_A
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_temps_A[0][i] = msg.data[i] / 4;
+        }
+        break;
+    case 0x496:   // BATT_TPDO_MOD0_TEMPS_B (cells 6-11, unused by display)
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_temps_B[0][i] = msg.data[i] / 4;
+        }
+        break;
+    case 0x498:   // BATT_TPDO_MOD1_TEMPS_A
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_temps_A[1][i] = msg.data[i] / 4;
+        }
+        break;
+    case 0x499:   // BATT_TPDO_MOD1_TEMPS_B
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_temps_B[1][i] = msg.data[i] / 4;
+        }
+        break;
+    case 0x49b:   // BATT_TPDO_MOD2_TEMPS_A
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_temps_A[2][i] = msg.data[i] / 4;
+        }
+        break;
+    case 0x49c:   // BATT_TPDO_MOD2_TEMPS_B
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_temps_B[2][i] = msg.data[i] / 4;
+        }
+        break;
+    case 0x49e:   // BATT_TPDO_MOD3_TEMPS_A
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_temps_A[3][i] = msg.data[i] / 4;
+        }
+        break;
+    case 0x49f:   // BATT_TPDO_MOD3_TEMPS_B
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_temps_B[3][i] = msg.data[i] / 4;
+        }
+        break;
+    case 0x4a1:   // BATT_TPDO_MOD4_TEMPS_A
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_temps_A[4][i] = msg.data[i] / 4;
+        }
+        break;
+    case 0x4a2:   // BATT_TPDO_MOD4_TEMPS_B
+        for (int i = 0; i < 6; i++) {
+            state.battery_mod_temps_B[4][i] = msg.data[i] / 4;
+        }
+        break;
+    case 0x4c4: {  // IZZE_BRAKETEMP_S1M1 (CH1-4)
+        uint16_t raw                = (msg.data[0] << 8) 
+                                    | msg.data[1];
+        state.izze_fl_brake_temp    = raw * 0.1f - 100.0f;
+        break;
+    }
+    case 0x4c5: {  // IZZE_BRAKETEMP_S1M2 (CH5-8)
+        uint16_t raw                = (msg.data[0] << 8) 
+                                    | msg.data[1];
+        state.izze_fr_brake_temp    = raw * 0.1f - 100.0f;
+        break;
+    }
+    case 0x4c6: {  // IZZE_BRAKETEMP_S1M3 (CH9-12)
+        uint16_t raw                = (msg.data[0] << 8) 
+                                    | msg.data[1];
+        state.izze_bl_brake_temp    = raw * 0.1f - 100.0f;
+        break;
+    }
+    case 0x4c7: {  // IZZE_BRAKETEMP_S1M4 (CH13-16)
+        uint16_t raw                = (msg.data[0] << 8) 
+                                    | msg.data[1];
+        state.izze_br_brake_temp    = raw * 0.1f - 100.0f;
+        break;
+    }
+    default:
+        break;
+    }
 }
 
 /**
@@ -349,26 +392,21 @@ void process_CAN_message() {
  *
  */
 void send_CAN_message() {
-    // Manual Bit packing
-    uint8_t steering_data[] = {
-        static_cast<uint8_t>(
-            (driveState) |         // bits 0-1
-            (tractionState << 2) | // bits 2-3
-            (regenState << 4)      // bits 4-5
-        )
-    };
+    uint8_t steering_data[1] = {0};
+    steering_data[0]    = state.drive_state 
+                        | (state.traction_state << 2) 
+                        | (state.regen_state << 4);
 
     CANMessage steering_msg{0x1b0, steering_data, 1};
-    //printf("sending CAN message");
     can.write(steering_msg);
 }
 
 /**
  *  Called once every second
  */
-void read_FPS(){
+void read_FPS() {
     curr_frame = screen.read_frames();
-    FPS = curr_frame-last_frame;
+    FPS = curr_frame - last_frame;
     last_frame = curr_frame;
-    printf("fps: %d", FPS);
+    // printf("FPS: %d", FPS);
 }

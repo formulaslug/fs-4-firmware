@@ -53,7 +53,7 @@
 #define REG_PLAY               RAM_REG + 0x8cUL
 #define REG_SOUND              RAM_REG + 0x88UL
 #define REG_VOL_SOUND          RAM_REG + 0x84UL
-#define REG_VOL_PB             RAM_REG + 0x84UL
+#define REG_VOL_PB             RAM_REG + 0x84UL 
 #define REG_PLAYBACK_PLAY      RAM_REG + 0xCCUL
 #define REG_PLAYBACK_LOOP      RAM_REG + 0xC8UL
 #define REG_PLAYBACK_FORMAT    RAM_REG + 0xC4UL

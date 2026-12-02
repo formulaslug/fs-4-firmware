@@ -65,11 +65,11 @@ void DashScreen::draw_thermal_screen(VehicleState& state) {
     const int box_W = 120;
     const int box_H = 135;
     const int horizontal_gap = 140;
-    const int vertical_gap = 40;
+    // const int vertical_gap = 40;
     const int text_line_height = 35;
 
     int left_box_X = 400 - (horizontal_gap / 2) - box_W;
-    int right_box_X = 400 + (horizontal_gap / 2);
+    // int right_box_X = 400 + (horizontal_gap / 2);
 
     auto draw_wheel_pod = [&](int x, int y, float surface, float side, float brk,
                             const char* label, bool is_left) {
@@ -99,7 +99,7 @@ void DashScreen::draw_thermal_screen(VehicleState& state) {
     };
 
     int front_Y = 130;
-    int rear_Y = front_Y + box_H + vertical_gap;
+    // int rear_Y = front_Y + box_H + vertical_gap;
 
     auto avg_tire_temps = [](const uint8_t temps[8]) -> float {
         uint16_t sum = 0;
@@ -129,7 +129,7 @@ void DashScreen::draw_thermal_screen(VehicleState& state) {
     end_frame();
 }
 void DashScreen::draw_debug_fault_layout(
-        VehicleState& state
+        VehicleState& state,
         uint16_t FPS,
         int tick
 ) {
@@ -196,7 +196,7 @@ void DashScreen::draw_debug_fault_layout(
             }
         } else if (row == 6) {
             // GLV range checking
-            if (state.glv_voltage > GLV_LOW && glv < GLV_HIGH) {
+            if (state.glv_voltage > GLV_LOW && state.glv_voltage < GLV_HIGH) {
                 box_color = green;
             } else {
                 box_color = red;
@@ -304,34 +304,35 @@ void DashScreen::draw_debug_fault_layout(
     const uint16_t pos_X = 530;
     const uint16_t pos_Y = 430;
     draw_text(pos_X, 400, "MTR CTL: ", 23, OPT_CENTERY);
-    string fault_name = "";
+    char fault_name[32];
     if (state.SME_fault_code <= 0) {
-        fault_name = "No Faults";
+        snprintf(fault_name, sizeof(fault_name), "%s", "No Faults");
     } else {
         switch (state.SME_fault_code) {
             case 1:
-                fault_name = "Over Voltage";
+                snprintf(fault_name, sizeof(fault_name), "%s", "Over Voltage");
                 break;
             case 2:
-                fault_name = "Under Voltage";
+                snprintf(fault_name, sizeof(fault_name), "%s", "Over Voltage");
                 break;
             case 3:
-                fault_name = "User Over Voltage";
+                snprintf(fault_name, sizeof(fault_name), "%s", "User Over Voltage");
                 break;
             case 26:
-                fault_name = "High Voltage";
+                snprintf(fault_name, sizeof(fault_name), "%s", "High Voltage");
                 break;
             case 25:
-                fault_name = "Low Voltage";
+                snprintf(fault_name, sizeof(fault_name), "%s", "Low Voltage");
                 break;
             case 62:
-                fault_name = "Heartbeat Timeout";
+                snprintf(fault_name, sizeof(fault_name), "%s", "Heartbeat Timeout");
                 break;
             case 63:
-                fault_name = "RPDO Timeout";
+                snprintf(fault_name, sizeof(fault_name), "%s", "RPDO Timeout");
                 break;
             default:
-                fault_name = "String interpretation not added";
+                snprintf(fault_name, sizeof(fault_name), "%s", "String interpretation not added");
+                break;
         }
     }
     if (strstr(fault_name, "String interpretation not added")) {
@@ -347,60 +348,66 @@ void DashScreen::draw_debug_fault_layout(
     end_frame();
 }
 
-void DashScreen::draw_main_display(VehicleState& state) {
+void DashScreen::draw_main_display(VehicleState& state, int tick) {
     // init
     if (!start_frame()) return;
     clear(white.red, white.green, white.blue);
     load_fonts();
 
     // soc
-    if (SOC > 100) {
-        SOC = 100;
+    if (state.SOC > 100) {
+        state.SOC = 100;
     }
-    draw_progress_bar(Point{100, 25}, 600, 20, SOC, 100, Color{50, 50, 50}, SOC_to_color(SOC), true);
+    draw_progress_bar(Point{100, 25}, 600, 20, state.SOC, 100, Color{50, 50, 50}, SOC_to_color(state.SOC), true);
 
     // acc temp box
-    draw_rect(Point{100, 70}, Point{400, 170}, cell_temp_to_color(acc_temp), 32);
+    draw_rect(Point{100, 70}, Point{400, 170}, cell_temp_to_color(state.pack_voltage), 32);
     set_main_color(black);
-    draw_formatted_text(250, 120, "%d'C", 2, OPT_CENTER, acc_temp);
+    draw_formatted_text(250, 120, "%d'C", 2, OPT_CENTER, state.pack_voltage);
 
     // acc pack volt box
     // 	choose color
     Color volt_box_color = green;
-    if (acc_volt < PACK_FLASH_VOLT) {
+    if (state.pack_voltage < PACK_FLASH_VOLT) {
         if (tick % 2 == 0) {
             volt_box_color = red;
         } else {
             volt_box_color = yellow;
         }
-    } else if (acc_volt < PACK_WARNING_VOLT) {
+    } else if (state.pack_voltage < PACK_WARNING_VOLT) {
         volt_box_color = red;
-    } else if (acc_volt < PACK_STD_VOLT) {
+    } else if (state.pack_voltage < PACK_STD_VOLT) {
         volt_box_color = yellow;
     }
 
     //	draw box
     draw_rect(Point{400, 70}, Point{700, 170}, volt_box_color, 32);
-    draw_formatted_text(550, 120, "%d.%dV", 2, OPT_CENTER, acc_volt / 100, acc_volt % 100);
+    draw_formatted_text(550, 120, "%d.%dV", 2, OPT_CENTER, state.pack_voltage / 100, state.pack_voltage % 100);
 
     // speedometer: convert motor RPM to km/h (gear ratio 11:40, wheel radius 0.190 m)
-    float ground_speed = (11.0f / 40.0f) * (2.0f * M_PI * 0.190f) * speed * (60.0f / 1000.0f);
+    float ground_speed = (11.0f / 40.0f) * (2.0f * M_PI * 0.190f) * state.SME_wheel_speed * (60.0f / 1000.0f);
     draw_formatted_text(400, 315, "%d", 1, OPT_CENTER, static_cast<int>(ground_speed));
 
     // Non-fault bools
     // 	RTD
-    if (RTD) draw_rect(Point{100, 200}, Point{300, 250}, green, 32);
+    if (state.ready_to_drive) {
+        draw_rect(Point{100, 200}, Point{300, 250}, green, 32);
+    }
     draw_text(200, 225, "RTD", 31, OPT_CENTER);
     // 	fans
-    if (fans) draw_rect(Point{100, 250}, Point{300, 300}, green, 32);
+    if (state.fan_enabled) {
+        draw_rect(Point{100, 250}, Point{300, 300}, green, 32);
+    }
     draw_text(200, 275, "FANS", 31, OPT_CENTER);
     // 	precharge
-    if (precharged) draw_rect(Point{100, 300}, Point{300, 350}, green, 32);
+    if (state.ETC_precharge_done) {
+        draw_rect(Point{100, 300}, Point{300, 350}, green, 32);
+    }
     draw_text(200, 325, "PRECHGD", 31, OPT_CENTER);
 
     // Faults
     // 	shutdown circuit
-    if (shutdown) {
+    if (state.shutdown_final) {
         Color shutdown_color = yellow;
         if (tick % 2 == 0) {
             shutdown_color = red;
@@ -409,7 +416,7 @@ void DashScreen::draw_main_display(VehicleState& state) {
     }
     draw_text(200, 375, "SHDWN", 31, OPT_CENTER);
     // 	motor controller
-    if (motor_controller) {
+    if (state.SME_fault_level > 0 && state.SME_fault_code < 4) {
         Color motor_controller_color = yellow;
         if (tick % 2 == 0) {
             motor_controller_color = red;
@@ -422,19 +429,19 @@ void DashScreen::draw_main_display(VehicleState& state) {
     set_main_color(black);
     // LAP
     draw_text(500, 225, "LAP", 31, OPT_CENTERY);
-    draw_text(600, 225, lap_time, 31, OPT_CENTERY);
+    draw_formatted_text(600, 225, "%fs", 31, OPT_CENTERY, state.lap_time);
     // GLV
     draw_text(500, 275, "GLV", 31, OPT_CENTERY);
-    draw_formatted_text(600, 275, "%d.%dV", 31, OPT_CENTERY, glv / 1000, glv % 1000);
+    draw_formatted_text(600, 275, "%d.%dV", 31, OPT_CENTERY, state.glv_voltage / 1000, state.glv_voltage % 1000);
     // DC BUS
     draw_text(500, 325, "DC BUS", 31, OPT_CENTERY);
-    draw_formatted_text(675, 325, "%d.%dV", 31, OPT_CENTERY, dc_bus / 10, dc_bus % 10);
+    draw_formatted_text(675, 325, "%d.%dV", 31, OPT_CENTERY, state.DC_bus_voltage / 10, state.DC_bus_voltage % 10);
     // MOTR TEMP 
     draw_text(500, 375, "MOTR TEMP", 31, OPT_CENTERY);
-    draw_formatted_text(650, 375, "%d'C", 31, OPT_CENTERY, motor_temp);
+    draw_formatted_text(650, 375, "%d'C", 31, OPT_CENTERY, state.motor_temp);
     // CTRLR TEMP
     draw_text(500, 425, "CTRLR TEMP", 31, OPT_CENTERY);
-    draw_formatted_text(650, 425, "%d'C", 31, OPT_CENTERY, controller_temp);
+    draw_formatted_text(650, 425, "%d'C", 31, OPT_CENTERY, state.controller_temp);
     
     //Dials, Testing the Dials
     // drawText(500, 455, "Regen", 23, OPT_CENTERY);
@@ -445,7 +452,9 @@ void DashScreen::draw_main_display(VehicleState& state) {
 
 void DashScreen::debug_cell_temps(VehicleState& state) {
     // initialize frame
-    if (!start_frame()) return;
+    if (!start_frame()) {
+        return;
+    }
     clear(white.red, white.green, white.blue);
 
     // screen label
@@ -466,19 +475,19 @@ void DashScreen::debug_cell_temps(VehicleState& state) {
         // segment label
         draw_formatted_text(50, pos_Y + (CELL_HEIGHT / 2), "MOD%u", CELL_FONT, OPT_CENTER, segment);
         // cells
-        draw_temp_cell(100, pos_Y, segment_temps_A[segment][0]);
-        draw_temp_cell(150, pos_Y, segment_temps_A[segment][1]);
-        draw_temp_cell(200, pos_Y, segment_temps_A[segment][2]);
-        draw_temp_cell(250, pos_Y, segment_temps_A[segment][3]);
-        draw_temp_cell(300, pos_Y, segment_temps_A[segment][4]);
-        draw_temp_cell(350, pos_Y, segment_temps_A[segment][5]);
+        draw_temp_cell(100, pos_Y, state.battery_mod_temps_A[segment][0]);
+        draw_temp_cell(150, pos_Y, state.battery_mod_temps_A[segment][1]);
+        draw_temp_cell(200, pos_Y, state.battery_mod_temps_A[segment][2]);
+        draw_temp_cell(250, pos_Y, state.battery_mod_temps_A[segment][3]);
+        draw_temp_cell(300, pos_Y, state.battery_mod_temps_A[segment][4]);
+        draw_temp_cell(350, pos_Y, state.battery_mod_temps_A[segment][5]);
 
-        draw_temp_cell(400, pos_Y, segment_temps_B[segment][0]);
-        draw_temp_cell(450, pos_Y, segment_temps_B[segment][1]);
-        draw_temp_cell(500, pos_Y, segment_temps_B[segment][2]);
-        draw_temp_cell(550, pos_Y, segment_temps_B[segment][3]);
-        draw_temp_cell(600, pos_Y, segment_temps_B[segment][4]);
-        draw_temp_cell(650, pos_Y, segment_temps_B[segment][5]);
+        draw_temp_cell(400, pos_Y, state.battery_mod_temps_B[segment][0]);
+        draw_temp_cell(450, pos_Y, state.battery_mod_temps_B[segment][1]);
+        draw_temp_cell(500, pos_Y, state.battery_mod_temps_B[segment][2]);
+        draw_temp_cell(550, pos_Y, state.battery_mod_temps_B[segment][3]);
+        draw_temp_cell(600, pos_Y, state.battery_mod_temps_B[segment][4]);
+        draw_temp_cell(650, pos_Y, state.battery_mod_temps_B[segment][5]);
 
         pos_Y += CELL_HEIGHT;
     }
@@ -488,7 +497,9 @@ void DashScreen::debug_cell_temps(VehicleState& state) {
 
 void DashScreen::debug_cell_voltages(VehicleState& state) {
     // initialize frame
-    if (!start_frame()) return;
+    if (!start_frame()) {
+        return;
+    }
     clear(white.red, white.green, white.blue);
 
     // screen label
@@ -509,12 +520,12 @@ void DashScreen::debug_cell_voltages(VehicleState& state) {
         // segment label
         draw_formatted_text(50, pos_Y + (CELL_HEIGHT / 2), "MOD%u", CELL_FONT, OPT_CENTER, segment);
         // cells
-        draw_voltage_cell(100, pos_Y, (segment_voltages[segment][0] * 2550 / 255) + 2000);
-        draw_voltage_cell(200, pos_Y, (segment_voltages[segment][1] * 2550 / 255) + 2000);
-        draw_voltage_cell(300, pos_Y, (segment_voltages[segment][2] * 2550 / 255) + 2000);
-        draw_voltage_cell(400, pos_Y, (segment_voltages[segment][3] * 2550 / 255) + 2000);
-        draw_voltage_cell(500, pos_Y, (segment_voltages[segment][4] * 2550 / 255) + 2000);
-        draw_voltage_cell(600, pos_Y, (segment_voltages[segment][5] * 2550 / 255) + 2000);
+        draw_voltage_cell(100, pos_Y, (state.battery_mod_voltages[segment][0] * 2550 / 255) + 2000);
+        draw_voltage_cell(200, pos_Y, (state.battery_mod_voltages[segment][1] * 2550 / 255) + 2000);
+        draw_voltage_cell(300, pos_Y, (state.battery_mod_voltages[segment][2] * 2550 / 255) + 2000);
+        draw_voltage_cell(400, pos_Y, (state.battery_mod_voltages[segment][3] * 2550 / 255) + 2000);
+        draw_voltage_cell(500, pos_Y, (state.battery_mod_voltages[segment][4] * 2550 / 255) + 2000);
+        draw_voltage_cell(600, pos_Y, (state.battery_mod_voltages[segment][5] * 2550 / 255) + 2000);
         pos_Y += CELL_HEIGHT;
     }
 
