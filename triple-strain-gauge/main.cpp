@@ -7,6 +7,7 @@
 #include "address_mapping.hpp"
 
 EventQueue queue = EventQueue{EVENTS_EVENT_SIZE * 32};
+DigitalIn miso{PIN_MISO, PullDown};
 SPI gauge(PIN_MOSI, PIN_MISO, PIN_SCK);
 DigitalOut cs(PIN_CS, 1); // testing setting to 1 to see if bad itself
 InterruptIn irq(PIN_IRQ);
@@ -15,6 +16,7 @@ uint8_t dev_address = 0b01;
 
 void init();
 void pollADC();
+void irqEvent();
 
 void selectWriteAddress(uint8_t addr);
 void selectReadAddress(uint8_t addr);
@@ -34,7 +36,8 @@ void init() {
     printf("Initializing!\n");
 
     irq.mode(PullUp);
-    irq.fall(&pollADC);
+    irq.fall(&irqEvent);
+
 
     printf("Set IRQ!\n");
     
@@ -42,18 +45,21 @@ void init() {
     printf("Set CS!\n");
     gauge.format(8, 0);
     printf("Set format!\n");
-    gauge.frequency(20'000'000);
+    gauge.frequency(300'000);
     printf("Set freq!\n");
 
     cs = 0;
 
-    uint8_t check1 = read8(CONFIG0);
-    printf("%x vs %x\n", check1, 0b00100010);
-
     printf("Configuring!\n");
     // Ext Voltage Reference, Internal Clock with no output, No Current Source, ADC Standby Mode
-    write8(CONFIG0, 0b01100010); //01011100
+    uint8_t config0_val = 0b01100010; //01011100
+    write8(CONFIG0, config0_val);
     printf("CONFIG0!\n");
+
+    uint8_t check1 = read8(CONFIG0);
+    if (check1 != config0_val){
+        printf("CONFIG0 not correctly, %x instead of %x\n", check1, config0_val);
+    }
 
     // No Prescaler, OSR = 256
     write8(CONFIG1, 0b00001100);
@@ -75,13 +81,18 @@ void init() {
     write24(SCAN, 0b000000000000111100000000);
     printf("SCAN!\n");
 
-    uint8_t check = read8(CONFIG0);
-    printf("%x vs %x\n", check, 0b00100010);
+    // // Converstion start on device with address 00
+    // gauge.write(0b01101000);
 
-    // Converstion state on device with address 00
-    gauge.write(0b00101000);
+    uint8_t data = read32(ADCDATA);
+    printf("%x\n", data);
 
     cs = 1;
+}
+
+void irqEvent() {
+    // printf("IRQ");
+    queue.call(&pollADC);
 }
 
 void pollADC() {
@@ -105,20 +116,20 @@ void pollADC() {
     }
 }
 
-void selectWriteAddress(uint8_t addr) {
+void selectReadAddress(uint8_t addr) {
     const uint8_t txBuf[1] = {
       (uint8_t)(dev_address << 6
-        | (addr << 2 & 0b00111100)
-        | 0xA) // Incremental Read Mode (00000011)
+        | (addr << 2)
+        | 0b11) // Incremental Read Mode (00000011)
     };
     gauge.write(txBuf, sizeof(txBuf), nullptr, 0);
 }
 
-void selectReadAddress(uint8_t addr) {
-    const uint8_t txBuf[1] = {
+void selectWriteAddress(uint8_t addr) {
+    const uint8_t txBuf[1] = { // 01100010
       (uint8_t)(dev_address << 6 //0b01
-        | (addr << 2 & 0b00111100)
-        | 0xB) // Single Write Mode (00000010)
+        | (addr << 2)
+        | 0b10) // Single Write Mode (00000010)
     };
    gauge.write(txBuf, sizeof(txBuf), nullptr, 0);
 }
