@@ -51,8 +51,7 @@ float ETCController::interp_mu(float input) {
         return 0.39526131;
     }
 
-    float fraction = scaled_index - static_cast<float>(index);
-
+    float fraction = std::modf(scaled_index, &index);
     // Linear interpolation between table points
     return PAD_ROTOR_MU[index] + fraction * (PAD_ROTOR_MU[index + 1] - PAD_ROTOR_MU[index]);
     //not sure how the + 1 affects it. does it increment index + 1 or does it find next value in array
