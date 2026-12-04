@@ -1,0 +1,5013 @@
+Initializing!
+Set IRQ!
+Set CS!
+Set format!
+Set freq!
+Configuring!
+CONFIG0!
+CONFIG1!
+CONFIG2!
+CONFIG3!
+IRQ!
+SCAN!
+17
+Data from Radial Gauge: 1e5a3af
+Data from Radial Gauge: 1e5a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): aaa3af
+Data from unknown channel (2): aaa3af
+Data from unknown channel (7): 10aa98f
+Data from unknown channel (1): 1eba3af
+Data from unknown channel (d): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 3aab8f
+Data from unknown channel (e): 118ab8f
+Data from Right Gauge: 102a4af
+Data from Left Gauge: 18a4af
+Data from unknown channel (e): 12da4af
+Data from unknown channel (0): 41ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1cea3af
+Data from unknown channel (5): 16fab8f
+Data from unknown channel (2): 4bab8f
+Data from unknown channel (7): 1e7a3af
+Data from unknown channel (e): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 176a4af
+Data from Center Gauge: 1b2ab8f
+Data from Radial Gauge: d30090
+Data from unknown channel (3): 5fab8f
+Data from unknown channel (f): fca3af
+Data from unknown channel (6): d20090
+Data from Left Gauge: d60090
+Data from unknown channel (c): 185ab8f
+Data from unknown channel (c): 166ab8f
+Data from unknown channel (5): d70090
+Data from unknown channel (2): ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): e5a3af
+Data from unknown channel (d): 16aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d40090
+Data from unknown channel (5): 31ab8f
+Data from unknown channel (f): 12da4af
+Data from unknown channel (4): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1e9a3af
+Data from unknown channel (2): 157ab8f
+Data from unknown channel (7): 1c1ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): d10090
+Data from Radial Gauge: adab8f
+Data from Center Gauge: 117ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 12aa4af
+Data from unknown channel (3): a8ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1cd0090
+Data from unknown channel (1): 1d70090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 113a4af
+Data from Radial Gauge: 15aab8f
+Data from unknown channel (1): ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 177a4af
+Data from unknown channel (5): 190ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): cc0090
+Data from Left Gauge: 4bab8f
+Data from Left Gauge: 180ab8f
+Data from unknown channel (5): d10090
+Data from unknown channel (1): 115a4af
+Data from unknown channel (2): 1f1a3af
+Data from unknown channel (2): 187ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): d30090
+Data from Right Gauge: 16bab8f
+Data from unknown channel (6): c0ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1ce0090
+Data from unknown channel (2): 168ab8f
+Data from Left Gauge: 13a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): d60090
+Data from unknown channel (1): 75ab8f
+Data from unknown channel (1): 141ab8f
+Data from Radial Gauge: d00090
+Data from unknown channel (1): 1d00090
+Data from Right Gauge: 5dab8f
+Data from unknown channel (2): 1a3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d50090
+Data from Center Gauge: a1ab8f
+Data from unknown channel (c): 123ab8f
+Data from unknown channel (0): fba3af
+Data from Center Gauge: d00090
+Data from unknown channel (5): bcab8f
+Data from unknown channel (6): b9ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d20090
+Data from unknown channel (2): 99ab8f
+Data from unknown channel (7): fca3af
+Data from Right Gauge: ce0090
+Data from unknown channel (2): d40090
+Data from Radial Gauge: e1aa8f
+Data from unknown channel (3): 31ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d20090
+Data from unknown channel (0): 199ab8f
+Data from unknown channel (5): 14ea4af
+Data from Radial Gauge: 1cf0090
+Data from unknown channel (2): 1d60090
+Data from unknown channel (7): 1a8ab8f
+Data from unknown channel (3): 1c1a3af
+Data from unknown channel (5): 1d80090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 158ab8f
+Data from unknown channel (4): 19bab8f
+Data from unknown channel (d): eba3af
+Data from unknown channel (7): d10090
+Data from Left Gauge: 3dab8f
+Data from unknown channel (c): 175ab8f
+Data from unknown channel (0): 2a4af
+Data from unknown channel (c): 1d00090
+Data from unknown channel (7): 46ab8f
+Data from unknown channel (e): f6a3af
+Data from Right Gauge: 1f6a3af
+Data from Center Gauge: 1d40090
+Data from unknown channel (f): 164ab8f
+Data from unknown channel (2): 86ab8f
+Data from unknown channel (1): 18ba3af
+Data from unknown channel (5): 1d20090
+Data from unknown channel (d): 7dab8f
+Data from unknown channel (e): 4ea4af
+Data from Left Gauge: 1d30090
+Data from Radial Gauge: 1ce0090
+Data from unknown channel (e): 6dab8f
+Data from unknown channel (5): 98ab8f
+Data from unknown channel (1): f6a3af
+Data from Right Gauge: 1d30090
+Data from unknown channel (c): 16dab8f
+Data from unknown channel (1): a4ab8f
+Data from unknown channel (7): 1cc0090
+Data from unknown channel (2): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 119a4af
+Data from unknown channel (5): d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1ca0090
+Data from Right Gauge: 59ab8f
+Data from Center Gauge: d40090
+Data from unknown channel (c): 16eab8f
+Data from Right Gauge: 114a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d20090
+Data from unknown channel (3): 99ab8f
+Data from unknown channel (3): d6a3af
+Data from unknown channel (5): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 111a4af
+Data from unknown channel (0): 16aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): d40090
+Data from unknown channel (c): 122ab8f
+Data from unknown channel (f): 119a4af
+Data from Left Gauge: 1b4a3af
+Data from Center Gauge: d10090
+Data from unknown channel (0): 56ab8f
+Data from unknown channel (5): 90ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d10090
+Data from Right Gauge: 16fab8f
+Data from unknown channel (4): 127ab8f
+Data from Left Gauge: f0a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): fbaa8f
+Data from Center Gauge: adab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 41a4af
+Data from Radial Gauge: 148ab8f
+Data from unknown channel (3): 117ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 129a4af
+Data from unknown channel (6): 1a4ab8f
+Data from Left Gauge: 172ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): d20090
+Data from unknown channel (5): b5ab8f
+Data from unknown channel (4): ccab8f
+Data from unknown channel (7): 8a4af
+Data from Radial Gauge: 1d40090
+Data from unknown channel (4): 86ab8f
+Data from Center Gauge: cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): cca4af
+Data from unknown channel (1): 16aab8f
+Data from unknown channel (5): 65ab8f
+Data from unknown channel (5): 1d00090
+Data from unknown channel (1): 1cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 12fa4af
+Data from unknown channel (0): 86ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d30090
+Data from unknown channel (e): 1c1ab8f
+Data from unknown channel (f): 1eaa3af
+Data from unknown channel (d): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d2a3af
+Data from Radial Gauge: 178ab8f
+Data from Left Gauge: d00090
+Data from unknown channel (e): 122ab8f
+Data from unknown channel (2): 129a4af
+Data from unknown channel (3): 17a4af
+Data from unknown channel (2): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 10ca4af
+Data from unknown channel (f): 167ab8f
+Data from Right Gauge: 18fab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d10090
+Data from Left Gauge: 3cab8f
+Data from unknown channel (0): 1aeab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d00090
+Data from unknown channel (c): 1a6ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): cd0090
+Data from unknown channel (2): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): fba3af
+Data from unknown channel (6): 1b2ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 3a4af
+Data from Right Gauge: 169ab8f
+Data from unknown channel (d): 10cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1a8a3af
+Data from unknown channel (f): 1c6ab8f
+Data from unknown channel (2): 96ab8f
+Data from Left Gauge: 86a3af
+Data from unknown channel (6): dca3af
+Data from unknown channel (0): 9aab8f
+Data from Radial Gauge: 163ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d10090
+Data from Center Gauge: 1efa3af
+Data from Right Gauge: 1d40090
+Data from unknown channel (e): 1cf0090
+Data from unknown channel (6): 4fab8f
+Data from unknown channel (3): d3a3af
+Data from unknown channel (0): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: daa3af
+Data from unknown channel (d): 11da4af
+Data from unknown channel (d): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 127a4af
+Data from unknown channel (3): 14da4af
+Data from unknown channel (7): 177ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d30090
+Data from unknown channel (c): 1eaa3af
+Data from unknown channel (2): 1cab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d40090
+Data from unknown channel (4): d0a3af
+Data from unknown channel (7): 15aab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1cd0090
+Data from unknown channel (6): 1e6a3af
+Data from unknown channel (d): 179ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1cf0090
+Data from Left Gauge: 15eab8f
+Data from Right Gauge: 162ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 28a4af
+Data from unknown channel (c): 185ab8f
+Data from Right Gauge: 75ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1cda3af
+Data from Center Gauge: 1e1a3af
+Data from unknown channel (5): d10090
+Data from unknown channel (5): 1aaab8f
+Data from unknown channel (7): d5a3af
+Data from unknown channel (4): 1e0a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1d40090
+Data from unknown channel (f): 181ab8f
+Data from unknown channel (d): 34a4af
+Data from Center Gauge: d10090
+Data from unknown channel (0): 1d40090
+Data from Center Gauge: 176ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): d30090
+Data from Radial Gauge: 1cd0090
+Data from unknown channel (c): 1a3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d10090
+Data from unknown channel (2): cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): efa3af
+Data from unknown channel (1): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 17ba3af
+Data from unknown channel (1): 4bab8f
+Data from unknown channel (d): 177ab8f
+Data from unknown channel (c): 115a4af
+Data from unknown channel (c): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): dea3af
+Data from unknown channel (1): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1d50090
+Data from unknown channel (7): bdab8f
+Data from unknown channel (e): 1eca3af
+Data from unknown channel (4): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 113a4af
+Data from unknown channel (f): e2a3af
+Data from unknown channel (4): a4ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): d00090
+Data from unknown channel (e): 2dab8f
+Data from Left Gauge: 5fab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1d00090
+Data from unknown channel (2): 6bab8f
+Data from unknown channel (7): 72ab8f
+Data from Left Gauge: 1d40090
+Data from unknown channel (f): 106a4af
+Data from unknown channel (c): 199ab8f
+Data from unknown channel (5): 17dab8f
+Data from unknown channel (0): da0090
+Data from unknown channel (1): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1e3a3af
+Data from Left Gauge: 31ab8f
+Data from unknown channel (f): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1aa4af
+Data from unknown channel (f): 1aaab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 169ab8f
+Data from unknown channel (6): 16eab8f
+Data from Radial Gauge: 147a4af
+Data from Right Gauge: 1d10090
+Data from unknown channel (f): 19a4af
+Data from Center Gauge: 177ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 93ab8f
+Data from Radial Gauge: 87ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): cba3af
+Data from unknown channel (6): 4fab8f
+Data from unknown channel (f): 61ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d50090
+Data from unknown channel (c): 71ab8f
+Data from unknown channel (0): 3fa4af
+Data from unknown channel (1): 1fea3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d30090
+Data from unknown channel (5): 30ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d10090
+Data from unknown channel (6): d10090
+Data from unknown channel (c): aca3af
+Data from unknown channel (0): 1e6a3af
+Data from unknown channel (d): 142ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d00090
+Data from unknown channel (5): 1d3ab8f
+Data from unknown channel (3): 1c4ab8f
+Data from unknown channel (5): 1d00090
+Data from Left Gauge: d00090
+Data from unknown channel (f): 199ab8f
+Data from unknown channel (6): 73ab8f
+Data from Right Gauge: d20090
+Data from unknown channel (d): 3a4af
+Data from unknown channel (d): 9bab8f
+Data from unknown channel (f): 180ab8f
+Data from unknown channel (e): d60090
+Data from unknown channel (0): 1d00090
+Data from unknown channel (c): 18bab8f
+Data from unknown channel (5): 3da4af
+Data from Radial Gauge: d90090
+Data from Center Gauge: 1d30090
+Data from unknown channel (d): d2ab8f
+Data from unknown channel (2): 68ab8f
+Data from unknown channel (f): 1d10090
+Data from unknown channel (7): cd0090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 119a4af
+Data from unknown channel (7): 1d30090
+Data from Center Gauge: d70090
+Data from unknown channel (0): 62ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): d00090
+Data from unknown channel (7): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 14da4af
+Data from unknown channel (3): 149ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d50090
+Data from Radial Gauge: 114a4af
+Data from unknown channel (d): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 22ab8f
+Data from unknown channel (1): 185ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d60090
+Data from unknown channel (2): 1ccab8f
+Data from unknown channel (d): 1c8ab8f
+Data from unknown channel (4): f3a3af
+Data from unknown channel (f): cf0090
+Data from unknown channel (4): 60ab8f
+Data from unknown channel (c): 23a4af
+Data from unknown channel (f): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): d20090
+Data from Left Gauge: 167ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d40090
+Data from unknown channel (6): 180ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d10090
+Data from unknown channel (6): d00090
+Data from unknown channel (d): 9dab8f
+Data from unknown channel (3): 1eca3af
+Data from unknown channel (c): 1d40090
+Data from unknown channel (c): 1d00090
+Data from Right Gauge: 9ba3af
+Data from Radial Gauge: b9a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 48ab8f
+Data from Center Gauge: 1b7ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): d10090
+Data from unknown channel (c): 1a8ab8f
+Data from unknown channel (0): 15cab8f
+Data from unknown channel (e): 1d5a3af
+Data from Right Gauge: d10090
+Data from unknown channel (7): 125ab8f
+Data from Radial Gauge: aa4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d20090
+Data from unknown channel (0): 1acab8f
+Data from unknown channel (3): 15a4af
+Data from unknown channel (e): 1e4a3af
+Data from unknown channel (2): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 126a4af
+Data from unknown channel (6): 4ea4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d40090
+Data from unknown channel (4): 71ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: d10090
+Data from unknown channel (1): 1d40090
+Data from Radial Gauge: 15bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d20090
+Data from Center Gauge: 1d30090
+Data from unknown channel (6): 19aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): cf0090
+Data from Left Gauge: 1d40090
+Data from Center Gauge: 16fab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1ce0090
+Data from unknown channel (4): 165ab8f
+Data from unknown channel (6): 72a3af
+Data from Right Gauge: d30090
+Data from unknown channel (5): 1d20090
+Data from unknown channel (6): 134ab8f
+Data from unknown channel (d): 107a4af
+Data from Right Gauge: ce0090
+Data from unknown channel (d): 1d00090
+Data from Center Gauge: 4dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1d90090
+Data from unknown channel (f): 177ab8f
+Data from unknown channel (c): 109a4af
+Data from Left Gauge: 1d20090
+Data from Center Gauge: 17fab8f
+Data from unknown channel (3): 63ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): ce0090
+Data from unknown channel (7): 177ab8f
+Data from unknown channel (2): 1e3a3af
+Data from unknown channel (1): 136a4af
+Data from unknown channel (c): 1d60090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1cba3af
+Data from unknown channel (2): 157ab8f
+Data from unknown channel (2): 1baab8f
+Data from Right Gauge: 1d20090
+Data from unknown channel (d): d00090
+Data from Right Gauge: 65ab8f
+Data from unknown channel (2): 168ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d20090
+Data from Left Gauge: 23a4af
+Data from unknown channel (f): d40090
+Data from unknown channel (0): a0ab8f
+Data from Left Gauge: d3a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): d00090
+Data from Left Gauge: 169ab8f
+Data from unknown channel (6): c5ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d30090
+Data from unknown channel (f): 1fdaa8f
+Data from unknown channel (7): 14a4af
+Data from unknown channel (4): 1b3a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): cf0090
+Data from unknown channel (7): 6cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d80090
+Data from Left Gauge: 1d60090
+Data from unknown channel (1): 8aab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d00090
+Data from unknown channel (6): d30090
+Data from Right Gauge: 171ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d00090
+Data from unknown channel (2): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d10090
+Data from unknown channel (e): 2bab8f
+Data from unknown channel (7): 3a4af
+Data from Center Gauge: d10090
+Data from Left Gauge: d40090
+Data from unknown channel (3): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d10090
+Data from unknown channel (d): 1faab8f
+Data from unknown channel (d): 101a4af
+Data from unknown channel (4): d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 136a4af
+Data from Radial Gauge: 119a4af
+Data from unknown channel (1): d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 13fa4af
+Data from unknown channel (c): 4fab8f
+Data from unknown channel (7): 194ab8f
+Data from unknown channel (1): 1d50090
+Data from unknown channel (1): 1d50090
+Data from unknown channel (1): 4eab8f
+Data from unknown channel (f): 15aa4af
+Data from unknown channel (2): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 16aab8f
+Data from unknown channel (f): 17dab8f
+Data from Right Gauge: 4ba4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1aab8f
+Data from unknown channel (2): 1b5ab8f
+Data from unknown channel (5): ea4af
+Data from unknown channel (c): 1d00090
+Data from unknown channel (3): 14bab8f
+Data from unknown channel (5): e6a3af
+Data from unknown channel (1): d0a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d20090
+Data from unknown channel (6): 3eab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d30090
+Data from unknown channel (6): 1d10090
+Data from unknown channel (0): 8eab8f
+Data from Center Gauge: 15aa4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1d30090
+Data from Left Gauge: 12fab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d10090
+Data from unknown channel (c): 58ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d00090
+Data from Center Gauge: cca3af
+Data from unknown channel (f): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1f6a3af
+Data from unknown channel (7): a7ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1ce0090
+Data from unknown channel (f): d40090
+Data from Right Gauge: 103a4af
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d40090
+Data from unknown channel (7): 1d00090
+Data from unknown channel (4): 74ab8f
+Data from unknown channel (0): 1fba3af
+Data from Right Gauge: 1cf0090
+Data from unknown channel (5): 193ab8f
+Data from unknown channel (e): 91ab8f
+Data from unknown channel (4): 1e5a3af
+Data from unknown channel (e): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): fba3af
+Data from Center Gauge: 7ea4af
+Data from unknown channel (0): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 120a4af
+Data from Center Gauge: b4ab8f
+Data from unknown channel (2): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): b0a3af
+Data from Left Gauge: 68ab8f
+Data from unknown channel (4): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1ca4af
+Data from unknown channel (2): 9a4af
+Data from unknown channel (d): 1d60090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 17aa3af
+Data from Radial Gauge: 1aeab8f
+Data from Right Gauge: 5dab8f
+Data from Radial Gauge: 1bfab8f
+Data from unknown channel (c): 75ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d10090
+Data from Radial Gauge: 175ab8f
+Data from unknown channel (2): 112ab8f
+Data from unknown channel (e): dba3af
+Data from Right Gauge: 1cd0090
+Data from unknown channel (6): 83ab8f
+Data from unknown channel (e): 1fab8f
+Data from Radial Gauge: eba3af
+Data from unknown channel (f): f4a3af
+Data from unknown channel (1): 147ab8f
+Data from unknown channel (e): 17cab8f
+Data from unknown channel (4): d20090
+Data from Right Gauge: 1d20090
+Data from unknown channel (c): 1a3ab8f
+Data from Right Gauge: 83ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d70090
+Data from unknown channel (d): 1eaa3af
+Data from unknown channel (3): 182ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d20090
+Data from Left Gauge: 9eab8f
+Data from unknown channel (c): d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1fca3af
+Data from unknown channel (2): 5ba4af
+Data from Center Gauge: 59ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): b8a3af
+Data from unknown channel (0): 195a3af
+Data from unknown channel (f): 9eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1ce0090
+Data from unknown channel (4): 84ab8f
+Data from unknown channel (e): eea3af
+Data from unknown channel (5): d20090
+Data from unknown channel (3): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 64a4af
+Data from unknown channel (f): 7eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d00090
+Data from unknown channel (c): 148ab8f
+Data from unknown channel (3): 2ba4af
+Data from Left Gauge: dba3af
+Data from unknown channel (d): ce0090
+Data from unknown channel (6): 1d9ab8f
+Data from Right Gauge: 75ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d00090
+Data from unknown channel (3): 1dbab8f
+Data from unknown channel (2): 1ceab8f
+Data from Left Gauge: 4da4af
+Data from unknown channel (d): 12da4af
+Data from unknown channel (6): 129ab8f
+Data from Left Gauge: 6dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1a0a3af
+Data from unknown channel (d): 198ab8f
+Data from Left Gauge: 16ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1b2a3af
+Data from unknown channel (5): 1aaab8f
+Data from Right Gauge: 17cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d80090
+Data from unknown channel (c): 7cab8f
+Data from unknown channel (2): 39a4af
+Data from unknown channel (c): d40090
+Data from unknown channel (e): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: fda3af
+Data from unknown channel (2): ce0090
+Data from unknown channel (0): ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): cda3af
+Data from Center Gauge: 6cab8f
+Data from Center Gauge: 1d10090
+Data from unknown channel (d): 5dab8f
+Data from unknown channel (4): 35a4af
+Data from unknown channel (e): d50090
+Data from unknown channel (0): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1faa3af
+Data from unknown channel (7): 54ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1ce0090
+Data from unknown channel (0): 69ab8f
+Data from Left Gauge: 26ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): d10090
+Data from unknown channel (c): 131ab8f
+Data from unknown channel (5): a4ab8f
+Data from unknown channel (2): 44a4af
+Data from unknown channel (5): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1ba4af
+Data from unknown channel (4): ca4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d20090
+Data from unknown channel (d): 187ab8f
+Data from unknown channel (d): 1c0a3af
+Data from unknown channel (f): 1d60090
+Data from unknown channel (6): d10090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 39a4af
+Data from Right Gauge: d10090
+Data from Left Gauge: 1d70090
+Data from unknown channel (e): 10ca4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): d00090
+Data from unknown channel (e): b1ab8f
+Data from unknown channel (6): f2a3af
+Data from Right Gauge: 1d40090
+Data from unknown channel (7): 1d60090
+Data from unknown channel (f): 96ab8f
+Data from unknown channel (7): 2aa4af
+Data from unknown channel (4): d10090
+Data from unknown channel (c): 1d30090
+Data from unknown channel (3): bca3af
+Data from unknown channel (3): 124a4af
+Data from unknown channel (e): 7eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d50090
+Data from unknown channel (1): 87ab8f
+Data from Center Gauge: 73ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d20090
+Data from unknown channel (2): 14ea4af
+Data from Radial Gauge: 1c6ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 4aa4af
+Data from Radial Gauge: 111a4af
+Data from unknown channel (e): d20090
+Data from unknown channel (c): 7eab8f
+Data from Center Gauge: b5ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): d00090
+Data from Radial Gauge: 16bab8f
+Data from unknown channel (f): 1beab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d70090
+Data from unknown channel (e): 47ab8f
+Data from Center Gauge: 147ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 10dab8f
+Data from unknown channel (5): 81ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 8cab8f
+Data from unknown channel (1): 196ab8f
+Data from Center Gauge: 11aa4af
+Data from unknown channel (f): 1d40090
+Data from unknown channel (5): 1f1ab8f
+Data from unknown channel (4): f3a3af
+Data from unknown channel (2): 1b2a3af
+Data from Radial Gauge: 1d70090
+Data from unknown channel (3): 69ab8f
+Data from unknown channel (1): 2a4af
+Data from unknown channel (6): 2aa4af
+Data from Right Gauge: 1d30090
+Data from Center Gauge: 15aab8f
+Data from unknown channel (5): 182ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d10090
+Data from Radial Gauge: 2cab8f
+Data from unknown channel (1): d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 10ea4af
+Data from unknown channel (6): 73ab8f
+Data from Left Gauge: 180ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: e3a3af
+Data from unknown channel (1): f9a3af
+Data from unknown channel (4): d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 15aa4af
+Data from unknown channel (e): 1c6ab8f
+Data from unknown channel (f): 8cab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d30090
+Data from unknown channel (d): 7bab8f
+Data from Right Gauge: 139ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 128a4af
+Data from unknown channel (6): 18eab8f
+Data from unknown channel (2): 55ab8f
+Data from unknown channel (0): d50090
+Data from Center Gauge: d40090
+Data from unknown channel (3): 165ab8f
+Data from unknown channel (d): 179ab8f
+Data from unknown channel (1): d50090
+Data from unknown channel (6): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): dfa3af
+Data from unknown channel (2): 1d70090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 162ab8f
+Data from unknown channel (3): 182ab8f
+Data from unknown channel (6): bca3af
+Data from unknown channel (5): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1fda3af
+Data from unknown channel (5): 1a9ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d00090
+Data from unknown channel (f): 15dab8f
+Data from unknown channel (f): 145a4af
+Data from unknown channel (0): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 52a4af
+Data from unknown channel (c): 9aab8f
+Data from unknown channel (3): 178ab8f
+Data from Right Gauge: 7a4af
+Data from unknown channel (1): d1a3af
+Data from unknown channel (3): 191ab8f
+Data from unknown channel (6): 161ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d40090
+Data from unknown channel (4): 184ab8f
+Data from Radial Gauge: 135a4af
+Data from unknown channel (6): 1d20090
+Data from unknown channel (d): d00090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 16a4af
+Data from unknown channel (4): 1d80090
+Data from unknown channel (c): d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 117a4af
+Data from unknown channel (5): f2aa8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): d60090
+Data from unknown channel (e): 1b3ab8f
+Data from unknown channel (0): 11ca4af
+Data from unknown channel (e): d30090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 123a4af
+Data from unknown channel (d): bda3af
+Data from unknown channel (7): d40090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1f1a3af
+Data from unknown channel (6): 116a4af
+Data from Left Gauge: 1d10090
+Data from unknown channel (6): 188ab8f
+Data from unknown channel (4): 1fba3af
+Data from Radial Gauge: 1bfa3af
+Data from unknown channel (d): d50090
+Data from Left Gauge: cfab8f
+Data from Radial Gauge: c6ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1b3ab8f
+Data from unknown channel (c): 65ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d30090
+Data from Right Gauge: 7eab8f
+Data from unknown channel (5): 81ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d10090
+Data from Radial Gauge: 69ab8f
+Data from unknown channel (4): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 107a4af
+Data from unknown channel (0): 1bdab8f
+Data from unknown channel (3): 6cab8f
+Data from Radial Gauge: 14a4af
+Data from unknown channel (c): 25a4af
+Data from unknown channel (7): 8fab8f
+Data from unknown channel (2): 89ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d50090
+Data from unknown channel (4): 53ab8f
+Data from unknown channel (e): 168ab8f
+Data from unknown channel (4): 32a4af
+Data from unknown channel (2): 1d10090
+Data from Right Gauge: 7bab8f
+Data from unknown channel (7): ccab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): d40090
+Data from unknown channel (6): 14aab8f
+Data from unknown channel (3): 1faa3af
+Data from unknown channel (e): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d30090
+Data from Left Gauge: 1d0ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 69ab8f
+Data from unknown channel (3): 135ab8f
+Data from unknown channel (4): aca3af
+Data from Right Gauge: 1d50090
+Data from unknown channel (0): 1bdab8f
+Data from unknown channel (3): 14fab8f
+Data from Left Gauge: 1f2a3af
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 71ab8f
+Data from unknown channel (e): 162ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d00090
+Data from unknown channel (1): 5bab8f
+Data from Right Gauge: 15aab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d30090
+Data from Center Gauge: 1c7a3af
+Data from unknown channel (0): d00090
+Data from unknown channel (f): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1bda3af
+Data from unknown channel (f): 99ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): ca0090
+Data from unknown channel (e): 190ab8f
+Data from unknown channel (7): 1a4ab8f
+Data from unknown channel (c): da4af
+Data from unknown channel (e): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): f2a3af
+Data from unknown channel (7): 168ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1d10090
+Data from unknown channel (3): 1d40090
+Data from unknown channel (4): 17aab8f
+Data from unknown channel (7): 1d8a3af
+Data from unknown channel (0): ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 106a4af
+Data from unknown channel (1): 16aab8f
+Data from unknown channel (4): 77ab8f
+Data from Right Gauge: 18ea3af
+Data from unknown channel (5): 10ea4af
+Data from unknown channel (e): 18dab8f
+Data from unknown channel (e): e9ab8f
+Data from unknown channel (4): d40090
+Data from Left Gauge: d20090
+Data from unknown channel (f): 69ab8f
+Data from unknown channel (2): 1abab8f
+Data from unknown channel (d): 29a4af
+Data from unknown channel (0): d10090
+Data from unknown channel (d): 183ab8f
+Data from unknown channel (d): eba3af
+Data from unknown channel (3): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 4a4af
+Data from unknown channel (2): d40090
+Data from unknown channel (1): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1fea3af
+Data from unknown channel (f): 9bab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: d30090
+Data from Left Gauge: 1e9a3af
+Data from Center Gauge: 1d50090
+Data from unknown channel (c): cf0090
+Data from Right Gauge: 83ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d50090
+Data from unknown channel (e): 1da0090
+Data from unknown channel (6): 10aab8f
+Data from Radial Gauge: 1d7a3af
+Data from unknown channel (f): d00090
+Data from unknown channel (4): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 12fa4af
+Data from unknown channel (2): 51ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 15da4af
+Data from unknown channel (1): f7ab8f
+Data from unknown channel (0): 8bab8f
+Data from unknown channel (f): 123a4af
+Data from unknown channel (7): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1eea3af
+Data from unknown channel (2): d10090
+Data from Radial Gauge: 1cc0090
+Data from unknown channel (d): 80ab8f
+Data from unknown channel (c): e1a3af
+Data from unknown channel (4): ce0090
+Data from Left Gauge: 1d10090
+Data from unknown channel (c): 185ab8f
+Data from unknown channel (e): 81ab8f
+Data from unknown channel (3): d30090
+Data from unknown channel (1): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 30a4af
+Data from Right Gauge: 1d00090
+Data from unknown channel (5): 1cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1f1a3af
+Data from Right Gauge: afab8f
+Data from Center Gauge: d50090
+Data from Center Gauge: 18cab8f
+Data from unknown channel (5): 93ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d00090
+Data from unknown channel (1): e0a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d10090
+Data from unknown channel (0): 15dab8f
+Data from unknown channel (7): 24a4af
+Data from Center Gauge: cf0090
+Data from Left Gauge: d60090
+Data from Right Gauge: e2a3af
+Data from unknown channel (5): d20090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 57a4af
+Data from unknown channel (3): 1fa4af
+Data from unknown channel (c): d10090
+Data from unknown channel (3): 7bab8f
+Data from Radial Gauge: 139a4af
+Data from unknown channel (2): 1efa3af
+Data from unknown channel (2): d00090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d8a3af
+Data from unknown channel (d): 47a4af
+Data from unknown channel (f): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 11fa4af
+Data from Center Gauge: 55ab8f
+Data from unknown channel (2): d30090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 111a4af
+Data from unknown channel (c): b2a3af
+Data from unknown channel (3): 1cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 10ea4af
+Data from unknown channel (c): b5ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d30090
+Data from unknown channel (4): 1cb0090
+Data from unknown channel (e): 91ab8f
+Data from unknown channel (4): 12a4af
+Data from unknown channel (1): d70090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 108a4af
+Data from unknown channel (0): 15aab8f
+Data from unknown channel (f): 196ab8f
+Data from Left Gauge: 1fca3af
+Data from unknown channel (7): 11fa4af
+Data from Right Gauge: 156ab8f
+Data from unknown channel (4): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1c3a3af
+Data from Right Gauge: 81ab8f
+Data from unknown channel (0): 1adab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 145a4af
+Data from unknown channel (4): 1dab8f
+Data from unknown channel (6): f5ab8f
+Data from unknown channel (5): d30090
+Data from Right Gauge: d20090
+Data from unknown channel (e): 18fab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d20090
+Data from unknown channel (7): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 186a4af
+Data from unknown channel (c): 66ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1a3a3af
+Data from Center Gauge: 184ab8f
+Data from unknown channel (1): 4cab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d50090
+Data from unknown channel (5): 17a4af
+Data from unknown channel (f): 6fab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 10ca4af
+Data from unknown channel (e): 121a4af
+Data from Left Gauge: 16eab8f
+Data from unknown channel (6): 1d10090
+Data from unknown channel (3): 39a4af
+Data from Center Gauge: fda3af
+Data from unknown channel (5): cf0090
+Data from unknown channel (2): d80090
+Data from Left Gauge: 48a4af
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: cf0090
+Data from unknown channel (5): 195a3af
+Data from unknown channel (f): 52ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): cd0090
+Data from unknown channel (4): d20090
+Data from Left Gauge: 101a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d20090
+Data from unknown channel (f): 1d60090
+Data from unknown channel (3): b4a3af
+Data from Radial Gauge: 105a4af
+Data from unknown channel (6): d10090
+Data from unknown channel (c): d20090
+Data from unknown channel (4): 173a4af
+Data from unknown channel (7): 135a4af
+Data from unknown channel (2): 158ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d00090
+Data from unknown channel (6): 85ab8f
+Data from unknown channel (d): 8eab8f
+Data from unknown channel (0): 1d20090
+Data from unknown channel (3): 1d90090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 10aa4af
+Data from unknown channel (3): 57ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): d10090
+Data from unknown channel (0): a0ab8f
+Data from unknown channel (2): 195ab8f
+Data from Left Gauge: 1eda3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 175ab8f
+Data from unknown channel (7): 51ab8f
+Data from unknown channel (e): d5a3af
+Data from Left Gauge: 1d00090
+Data from unknown channel (c): 14aab8f
+Data from unknown channel (0): 9dab8f
+Data from unknown channel (c): 1eda3af
+Data from unknown channel (c): ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): f9a3af
+Data from unknown channel (c): fba3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d40090
+Data from unknown channel (2): 18dab8f
+Data from unknown channel (7): 189a3af
+Data from unknown channel (f): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 12aa4af
+Data from unknown channel (1): 170ab8f
+Data from unknown channel (e): 27ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d30090
+Data from Right Gauge: 79ab8f
+Data from unknown channel (c): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 2a4af
+Data from unknown channel (1): cba3af
+Data from unknown channel (2): 15cab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d20090
+Data from Right Gauge: 139a4af
+Data from unknown channel (6): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1dca3af
+Data from unknown channel (e): 81ab8f
+Data from unknown channel (1): 19aab8f
+Data from unknown channel (4): d40090
+Data from unknown channel (3): cf0090
+Data from unknown channel (7): 19bab8f
+Data from Left Gauge: faa3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): ce0090
+Data from unknown channel (0): 194ab8f
+Data from Right Gauge: 197a3af
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d30090
+Data from Right Gauge: 1caab8f
+Data from unknown channel (d): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1fa4af
+Data from unknown channel (5): 11a4af
+Data from unknown channel (1): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): d0a3af
+Data from unknown channel (0): 199ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ce0090
+Data from unknown channel (7): cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): c2a3af
+Data from Right Gauge: d60090
+Data from unknown channel (0): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): dfa3af
+Data from Left Gauge: d40090
+Data from unknown channel (5): d10090
+Data from unknown channel (f): 137ab8f
+Data from unknown channel (5): 1d9a3af
+Data from unknown channel (2): d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 136a4af
+Data from unknown channel (d): 17dab8f
+Data from unknown channel (e): d5ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: d20090
+Data from Right Gauge: 19dab8f
+Data from unknown channel (d): 7bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 20a4af
+Data from unknown channel (7): 31ab8f
+Data from unknown channel (1): 8dab8f
+Data from unknown channel (6): 116a4af
+Data from unknown channel (7): d00090
+Data from Center Gauge: 93ab8f
+Data from unknown channel (2): 170ab8f
+Data from Radial Gauge: 1d30090
+Data from unknown channel (4): eaa3af
+Data from unknown channel (d): d2ab8f
+Data from unknown channel (e): 8cab8f
+Data from unknown channel (6): cd0090
+Data from unknown channel (7): 1d60090
+Data from Left Gauge: 14aab8f
+Data from unknown channel (e): 50ab8f
+Data from unknown channel (e): d10090
+Data from Right Gauge: cf0090
+Data from unknown channel (c): 1aaab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1d10090
+Data from Right Gauge: 1cf0090
+Data from Center Gauge: 123ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1cf0090
+Data from unknown channel (6): 5aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): c80090
+Data from unknown channel (6): cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): b5a3af
+Data from unknown channel (d): 13cab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1cea3af
+Data from Radial Gauge: 1e9a3af
+Data from Left Gauge: 1d10090
+Data from unknown channel (3): 1d10090
+Data from unknown channel (4): 17dab8f
+Data from unknown channel (c): 1bca3af
+Data from unknown channel (4): ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): b7a3af
+Data from Center Gauge: 86ab8f
+Data from unknown channel (d): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1da4af
+Data from unknown channel (1): 7cab8f
+Data from unknown channel (2): 69ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1ce0090
+Data from unknown channel (1): 177ab8f
+Data from unknown channel (4): 9a4af
+Data from unknown channel (6): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1ce0090
+Data from unknown channel (6): 9dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1cc0090
+Data from unknown channel (d): 89ab8f
+Data from unknown channel (2): 5fa4af
+Data from unknown channel (0): 124a4af
+Data from unknown channel (f): 19bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 115a4af
+Data from unknown channel (0): 158ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1d30090
+Data from unknown channel (d): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 140a4af
+Data from unknown channel (1): 68ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d10090
+Data from unknown channel (d): 26a4af
+Data from unknown channel (f): 13aab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d10090
+Data from unknown channel (3): 1c9a3af
+Data from unknown channel (6): 1b6ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d40090
+Data from Radial Gauge: 94ab8f
+Data from unknown channel (7): 53ab8f
+Data from unknown channel (4): 103a4af
+Data from unknown channel (0): d30090
+Data from unknown channel (7): 42ab8f
+Data from Radial Gauge: 1a3a3af
+Data from unknown channel (2): 1d2a3af
+Data from Radial Gauge: 1d10090
+Data from unknown channel (0): 105ab8f
+Data from unknown channel (5): 1b4ab8f
+Data from unknown channel (4): 1a2a3af
+Data from Center Gauge: d80090
+Data from unknown channel (6): 19aab8f
+Data from unknown channel (e): 135a4af
+Data from unknown channel (4): 11ea4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): d9a3af
+Data from Center Gauge: 147ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1d10090
+Data from unknown channel (7): 132ab8f
+Data from unknown channel (d): 1f9a3af
+Data from Radial Gauge: d00090
+Data from unknown channel (2): d60090
+Data from Right Gauge: 180ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 89ab8f
+Data from unknown channel (f): 154ab8f
+Data from unknown channel (5): 1ca4af
+Data from Left Gauge: d70090
+Data from Center Gauge: 143ab8f
+Data from unknown channel (2): 9bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): f9ab8f
+Data from unknown channel (6): 3fab8f
+Data from Right Gauge: c3a3af
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: b6ab8f
+Data from Radial Gauge: 6eab8f
+Data from unknown channel (c): d10090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d6a3af
+Data from unknown channel (6): d20090
+Data from unknown channel (1): ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 14ca4af
+Data from unknown channel (5): 19eab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: d30090
+Data from unknown channel (7): 1e2a3af
+Data from unknown channel (1): 147ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d30090
+Data from unknown channel (f): 167ab8f
+Data from unknown channel (d): f2a3af
+Data from Right Gauge: 13a4af
+Data from Center Gauge: cf0090
+Data from unknown channel (e): 145ab8f
+Data from unknown channel (3): 157ab8f
+Data from Center Gauge: 2ca4af
+Data from unknown channel (1): 146a4af
+Data from unknown channel (c): 49ab8f
+Data from unknown channel (e): ebab8f
+Data from Radial Gauge: eca3af
+Data from unknown channel (2): ca4af
+Data from Radial Gauge: a0ab8f
+Data from Left Gauge: d80090
+Data from unknown channel (7): d30090
+Data from unknown channel (e): 187ab8f
+Data from unknown channel (1): 14a4af
+Data from unknown channel (4): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 13aa4af
+Data from unknown channel (2): f4a3af
+Data from unknown channel (0): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): cda3af
+Data from unknown channel (3): 92ab8f
+Data from unknown channel (7): 7cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d20090
+Data from unknown channel (7): 27ab8f
+Data from Left Gauge: 11ea4af
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d50090
+Data from unknown channel (f): a9ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1cb0090
+Data from unknown channel (1): 85ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d20090
+Data from unknown channel (2): 1d20090
+Data from unknown channel (6): 70ab8f
+Data from unknown channel (2): 10aa4af
+Data from unknown channel (2): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 100ac8f
+Data from unknown channel (6): 9aab8f
+Data from unknown channel (e): 188a3af
+Data from unknown channel (f): d50090
+Data from Left Gauge: 1eab8f
+Data from unknown channel (5): 9cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): d00090
+Data from Center Gauge: 50ab8f
+Data from unknown channel (0): 189ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d50090
+Data from Left Gauge: 80ab8f
+Data from unknown channel (7): 61ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1ce0090
+Data from unknown channel (c): 37ab8f
+Data from unknown channel (c): 19ba3af
+Data from Left Gauge: d10090
+Data from Left Gauge: 1d30090
+Data from Radial Gauge: 3aa4af
+Data from unknown channel (0): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d8a3af
+Data from unknown channel (d): 60a4af
+Data from unknown channel (4): d10090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 12ba4af
+Data from unknown channel (f): 22a4af
+Data from Right Gauge: 1d50090
+Data from Radial Gauge: 71ab8f
+Data from unknown channel (5): b7ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: cf0090
+Data from unknown channel (0): d2a3af
+Data from unknown channel (e): 51ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d50090
+Data from Center Gauge: 92ab8f
+Data from unknown channel (2): abab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d30090
+Data from unknown channel (4): 18aa4af
+Data from Radial Gauge: 1b5ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 142ab8f
+Data from unknown channel (5): 182ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d40090
+Data from unknown channel (1): 184ab8f
+Data from Center Gauge: ca4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1d20090
+Data from unknown channel (d): 44ab8f
+Data from unknown channel (e): 1f5a3af
+Data from Radial Gauge: fba3af
+Data from Right Gauge: d20090
+Data from unknown channel (0): 7eab8f
+Data from unknown channel (4): 6dab8f
+Data from unknown channel (d): 29a4af
+Data from unknown channel (3): 1d10090
+Data from unknown channel (f): 72ab8f
+Data from unknown channel (f): 28a4af
+Data from Center Gauge: d7a3af
+Data from unknown channel (0): 1cc0090
+Data from unknown channel (7): 1a1ab8f
+Data from unknown channel (c): 10ba4af
+Data from unknown channel (f): 103a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d40090
+Data from Right Gauge: 1cd0090
+Data from unknown channel (5): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 9a4af
+Data from unknown channel (f): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d20090
+Data from Radial Gauge: 186ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d50090
+Data from Center Gauge: 169ab8f
+Data from Center Gauge: 180ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 13ab8f
+Data from unknown channel (2): 196ab8f
+Data from unknown channel (5): 127a4af
+Data from unknown channel (0): d00090
+Data from unknown channel (0): 146ab8f
+Data from unknown channel (1): 7a4af
+Data from unknown channel (e): 1d4a3af
+Data from unknown channel (f): 8dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 3a4af
+Data from unknown channel (3): 34ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1ce0090
+Data from unknown channel (d): d00090
+Data from unknown channel (5): 62ab8f
+Data from unknown channel (c): 15a4af
+Data from Left Gauge: 1cd0090
+Data from unknown channel (4): d40090
+Data from Right Gauge: 194ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): d40090
+Data from unknown channel (4): 1d10090
+Data from unknown channel (4): caab8f
+Data from Center Gauge: 4da4af
+Data from unknown channel (3): d30090
+Data from unknown channel (0): d20090
+Data from Radial Gauge: 121ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d10090
+Data from Left Gauge: 1ce0090
+Data from unknown channel (2): 170ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d00090
+Data from unknown channel (4): 1d10090
+Data from unknown channel (5): 1f2a3af
+Data from unknown channel (c): a4a3af
+Data from Left Gauge: 1d30090
+Data from Right Gauge: d60090
+Data from unknown channel (d): dfab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d10090
+Data from unknown channel (7): 1d00090
+Data from unknown channel (e): a2a3af
+Data from Radial Gauge: 1e3a3af
+Data from unknown channel (0): 1d50090
+Data from Left Gauge: 1d10090
+Data from unknown channel (7): 157ab8f
+Data from unknown channel (c): b7a4af
+Data from unknown channel (e): d10090
+Data from unknown channel (d): 6eab8f
+Data from unknown channel (d): 1c3a3af
+Data from unknown channel (5): 1eea3af
+Data from unknown channel (4): 16ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: cba3af
+Data from unknown channel (0): 15ba4af
+Data from unknown channel (e): 42ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 11aa4af
+Data from unknown channel (d): 167a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d40090
+Data from unknown channel (d): 1d4ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): d10090
+Data from unknown channel (2): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 123a4af
+Data from unknown channel (2): 1d6ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): d30090
+Data from unknown channel (1): 175ab8f
+Data from unknown channel (4): 7aab8f
+Data from unknown channel (2): 19da3af
+Data from unknown channel (0): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 13a4af
+Data from unknown channel (1): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d10090
+Data from Left Gauge: 87ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d80090
+Data from unknown channel (f): 1ac8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): d40090
+Data from unknown channel (6): 1d30090
+Data from unknown channel (c): 1b3a3af
+Data from unknown channel (c): eea3af
+Data from unknown channel (d): 144ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d20090
+Data from unknown channel (0): fca3af
+Data from Left Gauge: 164ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 124a4af
+Data from unknown channel (c): 170ab8f
+Data from unknown channel (d): a3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1ce0090
+Data from unknown channel (5): 16cab8f
+Data from unknown channel (6): 14aa4af
+Data from unknown channel (7): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 129ab8f
+Data from unknown channel (2): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 73ab8f
+Data from unknown channel (2): 165ab8f
+Data from unknown channel (e): 194a3af
+Data from unknown channel (1): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 19da3af
+Data from unknown channel (f): f8a3af
+Data from unknown channel (4): d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): bca3af
+Data from unknown channel (f): 120a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d30090
+Data from unknown channel (6): d3ab8f
+Data from unknown channel (6): e0a3af
+Data from unknown channel (f): d40090
+Data from unknown channel (f): d60090
+Data from Left Gauge: 1bfa3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d20090
+Data from unknown channel (c): 1d10090
+Data from unknown channel (0): 28a4af
+Data from Left Gauge: 14fa4af
+Data from Left Gauge: d40090
+Data from unknown channel (2): d50090
+Data from unknown channel (f): 65ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d30090
+Data from unknown channel (f): 1d40090
+Data from unknown channel (e): aaa4af
+Data from unknown channel (4): 1dfa3af
+Data from unknown channel (c): 63ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: b9a3af
+Data from Right Gauge: 188a3af
+Data from unknown channel (6): d10090
+Data from unknown channel (d): daab8f
+Data from Left Gauge: 133a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): ce0090
+Data from unknown channel (2): 14cab8f
+Data from unknown channel (f): a4af
+Data from unknown channel (4): 16a4af
+Data from unknown channel (e): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 10fa4af
+Data from unknown channel (f): 1eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d50090
+Data from unknown channel (0): d70090
+Data from unknown channel (d): 48ab8f
+Data from Left Gauge: 10a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d90090
+Data from unknown channel (2): a4ab8f
+Data from unknown channel (7): 153a4af
+Data from unknown channel (2): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 28a4af
+Data from unknown channel (2): 1ca4af
+Data from unknown channel (7): 18fab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d10090
+Data from Radial Gauge: 144ab8f
+Data from unknown channel (7): 9cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1cf0090
+Data from unknown channel (3): deab8f
+Data from Center Gauge: 139a4af
+Data from Radial Gauge: 1fca3af
+Data from unknown channel (e): 132a4af
+Data from unknown channel (2): 130ab8f
+Data from unknown channel (2): 9aab8f
+Data from unknown channel (d): 1d20090
+Data from unknown channel (e): d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): eda3af
+Data from unknown channel (f): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d30090
+Data from unknown channel (c): 189ab8f
+Data from unknown channel (e): 1e5a3af
+Data from unknown channel (c): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d8a3af
+Data from unknown channel (1): d9a3af
+Data from unknown channel (0): 1d70090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: faa3af
+Data from unknown channel (2): 1d6a3af
+Data from unknown channel (6): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1ea4af
+Data from unknown channel (d): 1aaab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): d10090
+Data from unknown channel (c): d10090
+Data from unknown channel (1): 54ab8f
+Data from unknown channel (1): c5a3af
+Data from unknown channel (4): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): f7a3af
+Data from unknown channel (5): 194ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1cf0090
+Data from Center Gauge: 14cab8f
+Data from unknown channel (1): 1b7ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1dcab8f
+Data from unknown channel (3): 12eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): d30090
+Data from unknown channel (5): 185ab8f
+Data from unknown channel (f): 5aab8f
+Data from unknown channel (1): 13aa4af
+Data from unknown channel (0): 1d80090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): f6a3af
+Data from unknown channel (e): 6bab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d80090
+Data from unknown channel (4): 109a4af
+Data from unknown channel (5): 72ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d30090
+Data from unknown channel (1): d20090
+Data from unknown channel (3): 17eab8f
+Data from unknown channel (f): a3a3af
+Data from Radial Gauge: 1d30090
+Data from unknown channel (c): 1d30090
+Data from unknown channel (d): 1d7a3af
+Data from unknown channel (f): 15fa4af
+Data from unknown channel (3): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): ea4af
+Data from unknown channel (3): 18fab8f
+Data from unknown channel (4): 67ab8f
+Data from Left Gauge: d20090
+Data from unknown channel (1): 55a4af
+Data from unknown channel (5): edaa8f
+Data from Left Gauge: 181ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1dca3af
+Data from unknown channel (7): 178ab8f
+Data from Radial Gauge: 186ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: d9a3af
+Data from unknown channel (7): ca4af
+Data from Radial Gauge: d40090
+Data from unknown channel (5): 9cab8f
+Data from Center Gauge: 136a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d60090
+Data from unknown channel (c): 122ab8f
+Data from unknown channel (4): c7a3af
+Data from unknown channel (f): eea3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d30090
+Data from unknown channel (c): 1d6a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d50090
+Data from Radial Gauge: 20a4af
+Data from unknown channel (1): 1d80090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1f6a3af
+Data from Left Gauge: 163ab8f
+Data from unknown channel (6): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 140a4af
+Data from unknown channel (3): 1acab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d70090
+Data from unknown channel (c): 17a4af
+Data from unknown channel (d): 1aeab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): d40090
+Data from unknown channel (4): 1d40090
+Data from unknown channel (3): fa4af
+Data from unknown channel (7): 1e7a3af
+Data from Left Gauge: 1d40090
+Data from unknown channel (2): 1d80090
+Data from Right Gauge: 85ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d60090
+Data from unknown channel (3): 1bbab8f
+Data from unknown channel (4): 1e9a3af
+Data from unknown channel (1): 3ca4af
+Data from unknown channel (5): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): da4af
+Data from Center Gauge: 62ab8f
+Data from unknown channel (5): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 28a4af
+Data from unknown channel (4): 16dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d40090
+Data from unknown channel (d): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 16a4af
+Data from unknown channel (4): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 180ab8f
+Data from unknown channel (d): 1aaab8f
+Data from unknown channel (0): 1e6a3af
+Data from unknown channel (5): d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1ffa3af
+Data from unknown channel (5): c0ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): ce0090
+Data from unknown channel (0): 47ab8f
+Data from unknown channel (d): f9a3af
+Data from unknown channel (0): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 24a4af
+Data from unknown channel (f): daa3af
+Data from unknown channel (f): 9ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d40090
+Data from Left Gauge: 56ab8f
+Data from unknown channel (0): 52ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 12ea4af
+Data from unknown channel (5): 179ab8f
+Data from unknown channel (5): b4ab8f
+Data from Left Gauge: 1d00090
+Data from unknown channel (e): 1dba3af
+Data from Center Gauge: aaab8f
+Data from Left Gauge: 14cab8f
+Data from unknown channel (2): 1d30090
+Data from unknown channel (0): a4af
+Data from unknown channel (d): d1a3af
+Data from unknown channel (5): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1faa3af
+Data from unknown channel (d): 14fab8f
+Data from Radial Gauge: 15dab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d20090
+Data from Radial Gauge: d6a3af
+Data from unknown channel (2): d50090
+Data from unknown channel (4): 90ab8f
+Data from unknown channel (2): 1fba3af
+Data from unknown channel (c): 1ffa3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d10090
+Data from unknown channel (e): 115a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): cf0090
+Data from unknown channel (4): 56ab8f
+Data from unknown channel (f): 1dba3af
+Data from Left Gauge: d30090
+Data from unknown channel (c): 1d20090
+Data from unknown channel (c): 1acab8f
+Data from unknown channel (2): 107a4af
+Data from unknown channel (2): d20090
+Data from unknown channel (3): 1d40090
+Data from unknown channel (0): 129a4af
+Data from unknown channel (2): 102a4af
+Data from unknown channel (6): 1c1ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1d20090
+Data from unknown channel (f): 149ab8f
+Data from unknown channel (7): 1d6a3af
+Data from unknown channel (4): 12fa4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d00090
+Data from unknown channel (1): a0ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): d60090
+Data from unknown channel (7): d50090
+Data from unknown channel (1): 6a4af
+Data from Center Gauge: cba3af
+Data from unknown channel (4): d50090
+Data from unknown channel (c): 1d50090
+Data from unknown channel (3): 19ba3af
+Data from Right Gauge: 10a4af
+Data from unknown channel (7): 1d40090
+Data from unknown channel (1): 9bab8f
+Data from unknown channel (e): 104a4af
+Data from Radial Gauge: 10fa4af
+Data from Left Gauge: d40090
+Data from unknown channel (1): d00090
+Data from unknown channel (c): 11fab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1cd0090
+Data from unknown channel (7): 71ab8f
+Data from Center Gauge: 1cca3af
+Data from Center Gauge: 59a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 99ab8f
+Data from unknown channel (1): 177ab8f
+Data from unknown channel (0): 100a4af
+Data from Right Gauge: d30090
+Data from Center Gauge: 79ab8f
+Data from unknown channel (2): 64ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): d60090
+Data from unknown channel (4): a4ab8f
+Data from unknown channel (f): 79ab8f
+Data from unknown channel (d): fca3af
+Data from unknown channel (1): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 3fa4af
+Data from unknown channel (6): 1fba3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d40090
+Data from unknown channel (0): c6ab8f
+Data from unknown channel (d): 3ba4af
+Data from unknown channel (5): d40090
+Data from unknown channel (3): d30090
+Data from unknown channel (7): 12fa4af
+Data from unknown channel (5): 44a4af
+Data from unknown channel (7): 156ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d40090
+Data from unknown channel (d): a5ab8f
+Data from unknown channel (f): 17dab8f
+Data from unknown channel (0): d20090
+Data from unknown channel (e): d10090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: aa4af
+Data from unknown channel (c): 1d10090
+Data from unknown channel (7): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): aea3af
+Data from Radial Gauge: 99ab8f
+Data from Right Gauge: 1d30090
+Data from unknown channel (0): 6cab8f
+Data from unknown channel (7): 3ca4af
+Data from Radial Gauge: 1d40090
+Data from unknown channel (7): 1d00090
+Data from Left Gauge: 15eab8f
+Data from unknown channel (0): cac8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d40090
+Data from unknown channel (3): 197ab8f
+Data from unknown channel (6): 16aab8f
+Data from unknown channel (7): d10090
+Data from unknown channel (4): d30090
+Data from Right Gauge: 6eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d20090
+Data from Radial Gauge: 164ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1cf0090
+Data from unknown channel (6): d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 10aa4af
+Data from Right Gauge: c0ab8f
+Data from unknown channel (e): d30090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1faa3af
+Data from unknown channel (d): 1d80090
+Data from Left Gauge: d20090
+Data from Right Gauge: 170ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d40090
+Data from unknown channel (3): 9bab8f
+Data from unknown channel (6): 6a4af
+Data from Right Gauge: d30090
+Data from unknown channel (1): d50090
+Data from unknown channel (4): c3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d10090
+Data from unknown channel (1): d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 112a4af
+Data from unknown channel (0): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1e1a3af
+Data from Center Gauge: 92ab8f
+Data from Radial Gauge: 155ab8f
+Data from unknown channel (c): 1d30090
+Data from Center Gauge: 1f9a3af
+Data from unknown channel (c): 1faa3af
+Data from unknown channel (4): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1ca4af
+Data from Left Gauge: 137a4af
+Data from Radial Gauge: 1d50090
+Data from unknown channel (7): 1d50090
+Data from unknown channel (e): 1aaa3af
+Data from unknown channel (e): 1eda3af
+Data from unknown channel (6): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 18a4af
+Data from Left Gauge: 1ceab8f
+Data from unknown channel (6): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: a0a3af
+Data from Left Gauge: f5a3af
+Data from unknown channel (c): 1d70090
+Data from unknown channel (1): 70ab8f
+Data from unknown channel (d): e4a3af
+Data from unknown channel (4): 120a4af
+Data from Left Gauge: d00090
+Data from unknown channel (5): 16bab8f
+Data from unknown channel (6): a5ab8f
+Data from unknown channel (f): 27a4af
+Data from unknown channel (f): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1ffa3af
+Data from unknown channel (2): 196ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1d40090
+Data from unknown channel (3): cf0090
+Data from unknown channel (3): 62ab8f
+Data from unknown channel (d): dba3af
+Data from unknown channel (4): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1e5a3af
+Data from unknown channel (c): 15a4af
+Data from unknown channel (c): d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1c4a3af
+Data from unknown channel (6): 125ab8f
+Data from Left Gauge: 190ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 21a4af
+Data from unknown channel (6): beab8f
+Data from unknown channel (e): 1a8ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d10090
+Data from unknown channel (0): 74ab8f
+Data from unknown channel (e): 16ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1d40090
+Data from unknown channel (e): 5dab8f
+Data from unknown channel (c): 1f1a3af
+Data from unknown channel (7): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d70090
+Data from unknown channel (6): 174ab8f
+Data from unknown channel (c): 102a4af
+Data from Center Gauge: ce0090
+Data from unknown channel (6): 171ab8f
+Data from Left Gauge: 197ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 186ab8f
+Data from Radial Gauge: 174ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d30090
+Data from unknown channel (6): 13ab8f
+Data from unknown channel (5): 103a4af
+Data from unknown channel (1): 13aa4af
+Data from Left Gauge: d40090
+Data from unknown channel (1): 171ab8f
+Data from Center Gauge: 1f6a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): d50090
+Data from unknown channel (1): 179ab8f
+Data from unknown channel (1): cda3af
+Data from Radial Gauge: 11aa4af
+Data from unknown channel (4): d60090
+Data from unknown channel (7): 1aeab8f
+Data from unknown channel (c): c3a3af
+Data from unknown channel (d): 106a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): cf0090
+Data from unknown channel (5): 179ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: ce0090
+Data from unknown channel (2): d80090
+Data from Left Gauge: 1aeab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d40090
+Data from unknown channel (1): 4dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): cf0090
+Data from unknown channel (e): 1a4ab8f
+Data from Right Gauge: 151a4af
+Data from unknown channel (6): 1d00090
+Data from unknown channel (3): 1d30090
+Data from Center Gauge: 144ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1cd0090
+Data from unknown channel (f): d50090
+Data from unknown channel (5): 1cfa3af
+Data from unknown channel (1): 14ba4af
+Data from unknown channel (2): 50ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1faa3af
+Data from unknown channel (2): 5fab8f
+Data from unknown channel (7): 1d6ab8f
+Data from Radial Gauge: d00090
+Data from Left Gauge: 1d10090
+Data from unknown channel (3): faa3af
+Data from unknown channel (2): 6fab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): cba3af
+Data from Right Gauge: 87ab8f
+Data from unknown channel (e): 30ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 11ea4af
+Data from unknown channel (4): 56ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d40090
+Data from unknown channel (5): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1f1a3af
+Data from unknown channel (5): a9ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 185ab8f
+Data from unknown channel (3): 9bab8f
+Data from Left Gauge: 12da4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 51ab8f
+Data from unknown channel (4): 96ab8f
+Data from Radial Gauge: 28a4af
+Data from unknown channel (e): 1f2a3af
+Data from unknown channel (1): a2ab8f
+Data from Left Gauge: 191ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1eaa3af
+Data from unknown channel (2): 13ab8f
+Data from unknown channel (f): 154ab8f
+Data from unknown channel (c): 10ba4af
+Data from unknown channel (3): d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 2a4af
+Data from Right Gauge: 1d20090
+Data from unknown channel (e): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 5a4af
+Data from Left Gauge: 1cf0090
+Data from unknown channel (d): d40090
+Data from Center Gauge: a6ab8f
+Data from unknown channel (7): 67ab8f
+Data from unknown channel (0): 1fca3af
+Data from unknown channel (2): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 22a4af
+Data from Right Gauge: d30090
+Data from unknown channel (e): d00090
+Data from unknown channel (6): 126ab8f
+Data from unknown channel (5): 9aa3af
+Data from Left Gauge: 1d10090
+Data from unknown channel (4): d00090
+Data from Center Gauge: 1c0ab8f
+Data from unknown channel (7): 39ab8f
+Data from unknown channel (2): 1ce0090
+Data from unknown channel (d): d10090
+Data from Center Gauge: 137ab8f
+Data from unknown channel (2): 5fab8f
+Data from unknown channel (2): 1d40090
+Data from unknown channel (e): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): eaa3af
+Data from unknown channel (3): cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): fac8f
+Data from unknown channel (0): 69ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d40090
+Data from unknown channel (7): 50ab8f
+Data from unknown channel (e): 76ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d30090
+Data from unknown channel (f): 98ab8f
+Data from unknown channel (2): e6a3af
+Data from Right Gauge: 14da4af
+Data from unknown channel (f): 1d30090
+Data from unknown channel (4): 13bab8f
+Data from unknown channel (0): 1e5a3af
+Data from unknown channel (d): 121a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: d20090
+Data from unknown channel (f): 152ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d50090
+Data from unknown channel (d): a7ab8f
+Data from Right Gauge: 119a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1d40090
+Data from Right Gauge: b6ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1cf0090
+Data from unknown channel (2): eaa3af
+Data from unknown channel (6): 133ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1cf0090
+Data from unknown channel (e): ce0090
+Data from unknown channel (4): 11ca4af
+Data from unknown channel (4): 13a4af
+Data from unknown channel (5): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 10ca4af
+Data from unknown channel (4): 97ab8f
+Data from unknown channel (7): d1ab8f
+Data from unknown channel (d): dca3af
+Data from Right Gauge: 1d20090
+Data from unknown channel (2): 191ab8f
+Data from Center Gauge: 12aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1cba3af
+Data from unknown channel (3): 12cab8f
+Data from unknown channel (f): 1a4ab8f
+Data from unknown channel (1): 1d60090
+Data from unknown channel (0): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 8ba4af
+Data from Center Gauge: 7aab8f
+Data from Right Gauge: 1d20090
+Data from unknown channel (c): 15aab8f
+Data from Radial Gauge: 1eda3af
+Data from unknown channel (3): d30090
+Data from unknown channel (3): 1d60090
+Data from unknown channel (4): 9eab8f
+Data from Radial Gauge: 104a4af
+Data from unknown channel (1): 1d30090
+Data from unknown channel (e): d60090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1fa4af
+Data from Left Gauge: d40090
+Data from unknown channel (f): 1d10090
+Data from Left Gauge: 36ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d60090
+Data from Left Gauge: cf0090
+Data from Center Gauge: 64ab8f
+Data from unknown channel (f): 1cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): fca3af
+Data from unknown channel (f): 1a2ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d10090
+Data from unknown channel (6): 1d8a3af
+Data from unknown channel (c): c3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): d40090
+Data from unknown channel (2): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): d1a3af
+Data from unknown channel (f): cd0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 163a4af
+Data from unknown channel (6): 13eab8f
+Data from unknown channel (f): b6ab8f
+Data from unknown channel (4): 1d60090
+Data from unknown channel (5): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 100a4af
+Data from Left Gauge: 1cf0090
+Data from unknown channel (1): 1d50090
+Data from unknown channel (1): 186ab8f
+Data from unknown channel (6): 6aab8f
+Data from unknown channel (0): d50090
+Data from unknown channel (d): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 24a4af
+Data from unknown channel (c): 152ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d10090
+Data from unknown channel (1): 1dea3af
+Data from unknown channel (0): 189ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d60090
+Data from unknown channel (5): 163ab8f
+Data from unknown channel (6): 1eca3af
+Data from unknown channel (0): 25a4af
+Data from unknown channel (d): d3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): e5a3af
+Data from unknown channel (3): 180ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1d10090
+Data from Left Gauge: d40090
+Data from unknown channel (2): 180ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): cd0090
+Data from unknown channel (c): 1ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): fda3af
+Data from unknown channel (3): db0090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 87a3af
+Data from Center Gauge: 101a4af
+Data from Left Gauge: d30090
+Data from Right Gauge: faa3af
+Data from unknown channel (d): d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d10090
+Data from Right Gauge: d40090
+Data from unknown channel (e): 1ce0090
+Data from Center Gauge: 1a9ab8f
+Data from Right Gauge: 16aab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 22a4af
+Data from unknown channel (d): 1eca3af
+Data from unknown channel (5): 8cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d00090
+Data from unknown channel (5): 16fab8f
+Data from unknown channel (0): 1deab8f
+Data from Center Gauge: d90090
+Data from Right Gauge: 1cf0090
+Data from unknown channel (e): eaa3af
+Data from Left Gauge: 1aaab8f
+Data from Radial Gauge: 144ab8f
+Data from unknown channel (7): 30ab8f
+Data from Right Gauge: 26a4af
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 95ab8f
+Data from unknown channel (e): 179ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d40090
+Data from unknown channel (3): 2aa4af
+Data from unknown channel (e): 19aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1d40090
+Data from Right Gauge: 151ab8f
+Data from unknown channel (f): 171ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d30090
+Data from unknown channel (6): 184ab8f
+Data from unknown channel (2): 1d8a3af
+Data from unknown channel (c): dda3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d20090
+Data from unknown channel (6): 11ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d20090
+Data from Center Gauge: d40090
+Data from Left Gauge: 7aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): d40090
+Data from unknown channel (c): 8aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d40090
+Data from Radial Gauge: 1d30090
+Data from unknown channel (e): 74ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d50090
+Data from unknown channel (4): d40090
+Data from unknown channel (f): cea3af
+Data from Radial Gauge: 1a4af
+Data from Left Gauge: 1cf0090
+Data from unknown channel (0): 37a4af
+Data from unknown channel (5): b9ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1d60090
+Data from unknown channel (4): 7fab8f
+Data from unknown channel (c): 107a4af
+Data from unknown channel (f): 1b8a3af
+Data from Center Gauge: 1d60090
+Data from unknown channel (d): 141ab8f
+Data from unknown channel (1): eca3af
+Data from unknown channel (e): f5a3af
+Data from Center Gauge: a7ab8f
+Data from unknown channel (c): 1bbab8f
+Data from unknown channel (c): 13ba4af
+Data from unknown channel (7): 1faa3af
+Data from unknown channel (e): 19bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): ce0090
+Data from unknown channel (0): c4ab8f
+Data from unknown channel (5): 1a1ab8f
+Data from unknown channel (f): d10090
+Data from unknown channel (c): d60090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1f7a3af
+Data from unknown channel (2): 93ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 53ab8f
+Data from Radial Gauge: 1a7ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 2aab8f
+Data from unknown channel (c): 83ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d10090
+Data from unknown channel (0): a5ab8f
+Data from Radial Gauge: 108a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1d40090
+Data from Right Gauge: e7aa8f
+Data from unknown channel (0): 119ab8f
+Data from Left Gauge: 116a4af
+Data from Right Gauge: 13a4af
+Data from Radial Gauge: 106a4af
+Data from unknown channel (f): 1ce0090
+Data from unknown channel (d): d30090
+Data from unknown channel (5): 160a4af
+Data from unknown channel (c): f0a3af
+Data from unknown channel (6): 60ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 14ca4af
+Data from Right Gauge: b7ab8f
+Data from Left Gauge: a0ab8f
+Data from unknown channel (7): d30090
+Data from unknown channel (c): 8aab8f
+Data from unknown channel (3): aea3af
+Data from unknown channel (d): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 7ba3af
+Data from unknown channel (d): 13a4af
+Data from Radial Gauge: 93ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1dea3af
+Data from unknown channel (6): 12fab8f
+Data from unknown channel (0): 17ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d40090
+Data from unknown channel (4): 19fab8f
+Data from unknown channel (d): 47a4af
+Data from unknown channel (1): d60090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 152ab8f
+Data from unknown channel (e): 19cab8f
+Data from unknown channel (4): 1e8a3af
+Data from unknown channel (d): d10090
+Data from unknown channel (c): 168ab8f
+Data from unknown channel (c): 131a4af
+Data from Right Gauge: 44a4af
+Data from unknown channel (c): 1cb0090
+Data from unknown channel (f): 13eab8f
+Data from unknown channel (6): 1eca3af
+Data from Right Gauge: f0a3af
+Data from Left Gauge: 1ce0090
+Data from unknown channel (1): 17dab8f
+Data from unknown channel (d): e9ab8f
+Data from unknown channel (d): 1efa3af
+Data from unknown channel (0): 1ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1c3a3af
+Data from unknown channel (2): 73ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d30090
+Data from unknown channel (0): 72ab8f
+Data from Right Gauge: 29a4af
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d80090
+Data from unknown channel (c): a3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d10090
+Data from unknown channel (3): 6bab8f
+Data from unknown channel (5): 1d7a3af
+Data from Left Gauge: cc0090
+Data from unknown channel (0): 1ce0090
+Data from unknown channel (d): 198ab8f
+Data from unknown channel (0): 102a4af
+Data from unknown channel (6): 1cd0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 51a4af
+Data from Left Gauge: 1d7ab8f
+Data from unknown channel (e): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 55a4af
+Data from unknown channel (f): 51ab8f
+Data from unknown channel (7): 10bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1cd0090
+Data from Right Gauge: 62ab8f
+Data from Left Gauge: acab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 70a4af
+Data from unknown channel (2): 1ca4af
+Data from unknown channel (f): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 127a4af
+Data from unknown channel (1): bfa3af
+Data from unknown channel (1): cdab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d00090
+Data from Radial Gauge: 1f0a3af
+Data from unknown channel (f): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1c4a3af
+Data from unknown channel (7): 16eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d20090
+Data from unknown channel (d): d30090
+Data from Left Gauge: 180ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d50090
+Data from unknown channel (f): 126a4af
+Data from unknown channel (6): fbaa8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: d20090
+Data from unknown channel (0): 1d30090
+Data from Center Gauge: 17eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d30090
+Data from unknown channel (f): 160ab8f
+Data from unknown channel (f): 13ca4af
+Data from unknown channel (f): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 118a4af
+Data from unknown channel (6): fa4af
+Data from unknown channel (1): 117ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1d10090
+Data from unknown channel (e): 189ab8f
+Data from unknown channel (d): efa3af
+Data from unknown channel (d): d50090
+Data from unknown channel (1): d30090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 145a4af
+Data from unknown channel (4): d20090
+Data from unknown channel (e): d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 28a4af
+Data from unknown channel (3): 197ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d00090
+Data from unknown channel (c): ce0090
+Data from unknown channel (4): 98ab8f
+Data from Right Gauge: 14ba4af
+Data from unknown channel (5): d10090
+Data from Left Gauge: d40090
+Data from Right Gauge: 5dab8f
+Data from unknown channel (e): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1a9a3af
+Data from unknown channel (5): 26ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): d20090
+Data from Center Gauge: 86ab8f
+Data from unknown channel (e): 19dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): cf0090
+Data from unknown channel (0): 166ab8f
+Data from unknown channel (5): 2ba4af
+Data from unknown channel (c): c5a3af
+Data from Center Gauge: 1d30090
+Data from Right Gauge: 88ab8f
+Data from Center Gauge: 67ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 52ab8f
+Data from unknown channel (0): 3eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d20090
+Data from unknown channel (c): 141ab8f
+Data from unknown channel (0): dda3af
+Data from unknown channel (2): 140a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d00090
+Data from unknown channel (7): 187ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1d40090
+Data from unknown channel (5): d10090
+Data from Center Gauge: 1ca4af
+Data from unknown channel (7): 26a4af
+Data from Right Gauge: 1d70090
+Data from unknown channel (4): 1d20090
+Data from unknown channel (2): 12eab8f
+Data from unknown channel (c): 108a4af
+Data from unknown channel (1): d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 2ca4af
+Data from unknown channel (7): 109a4af
+Data from unknown channel (e): 26ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d30090
+Data from Right Gauge: 191ab8f
+Data from Left Gauge: 60ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1c3a3af
+Data from unknown channel (1): 55a4af
+Data from unknown channel (e): 13fab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d00090
+Data from unknown channel (e): 1b1ab8f
+Data from unknown channel (3): bca3af
+Data from unknown channel (1): 1cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): cf0090
+Data from Right Gauge: 15cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1acab8f
+Data from Right Gauge: 27ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: c2ab8f
+Data from Right Gauge: 1d20090
+Data from unknown channel (4): d30090
+Data from unknown channel (d): 165ab8f
+Data from unknown channel (0): 14aa4af
+Data from Left Gauge: 1d50090
+Data from unknown channel (7): 1d60090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: f6a3af
+Data from unknown channel (2): ce0090
+Data from Center Gauge: 1d40090
+Data from Radial Gauge: adab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): cf0090
+Data from unknown channel (6): c8ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1cd0090
+Data from unknown channel (f): 1d30090
+Data from Radial Gauge: 183ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d30090
+Data from unknown channel (f): 16bab8f
+Data from unknown channel (d): 14a4af
+Data from Radial Gauge: d00090
+Data from unknown channel (7): d60090
+Data from unknown channel (e): 96ab8f
+Data from unknown channel (3): 1da4af
+Data from Right Gauge: 1cf0090
+Data from Radial Gauge: d00090
+Data from Left Gauge: b2ab8f
+Data from unknown channel (6): cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1aa4af
+Data from unknown channel (1): f7ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 168ab8f
+Data from unknown channel (0): afab8f
+Data from Right Gauge: 183a3af
+Data from unknown channel (d): 1cc0090
+Data from unknown channel (2): 63ab8f
+Data from Radial Gauge: 161ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d20090
+Data from unknown channel (f): 134ab8f
+Data from Radial Gauge: 10a4af
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d30090
+Data from unknown channel (e): 19dab8f
+Data from unknown channel (d): 176ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: ce0090
+Data from Center Gauge: 55ab8f
+Data from unknown channel (3): ce0090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 4da4af
+Data from unknown channel (7): 38a4af
+Data from unknown channel (2): d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1f4aa8f
+Data from Radial Gauge: 161ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 12fa4af
+Data from unknown channel (6): cba3af
+Data from unknown channel (c): 1abab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: aea3af
+Data from unknown channel (1): caa3af
+Data from unknown channel (0): 107ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): da4af
+Data from Left Gauge: 1ceab8f
+Data from unknown channel (5): ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d7a3af
+Data from unknown channel (c): 2dab8f
+Data from unknown channel (c): 17eab8f
+Data from unknown channel (c): 136a4af
+Data from Right Gauge: d00090
+Data from unknown channel (4): 17fab8f
+Data from unknown channel (5): 16eab8f
+Data from unknown channel (c): d10090
+Data from Center Gauge: d00090
+Data from unknown channel (6): 35ab8f
+Data from Radial Gauge: 16ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1e9a3af
+Data from unknown channel (f): 166ab8f
+Data from unknown channel (0): bcab8f
+Data from Right Gauge: ce0090
+Data from unknown channel (f): 1fea3af
+Data from unknown channel (6): 1a2ab8f
+Data from Radial Gauge: 15eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1d10090
+Data from unknown channel (4): a0ab8f
+Data from Left Gauge: 142a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): cf0090
+Data from unknown channel (2): 1eab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1cd0090
+Data from unknown channel (0): 1d20090
+Data from unknown channel (d): a6ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: cf0090
+Data from unknown channel (e): 1d20090
+Data from unknown channel (d): 51ab8f
+Data from unknown channel (f): e2a3af
+Data from unknown channel (5): 1d20090
+Data from unknown channel (3): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d5a3af
+Data from Left Gauge: 1d20090
+Data from unknown channel (c): ce0090
+Data from unknown channel (5): 18dab8f
+Data from unknown channel (3): 164a4af
+Data from Center Gauge: 1d10090
+Data from unknown channel (6): 1ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): d9a3af
+Data from unknown channel (f): cf0090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1e1a3af
+Data from unknown channel (5): 10ea4af
+Data from unknown channel (5): 160ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 10ca4af
+Data from unknown channel (e): 1cdab8f
+Data from unknown channel (f): 16eab8f
+Data from Right Gauge: d20090
+Data from unknown channel (c): 1d40090
+Data from unknown channel (0): 183ab8f
+Data from unknown channel (c): 3ca4af
+Data from unknown channel (7): d20090
+Data from unknown channel (e): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: eaa3af
+Data from Right Gauge: 1d40090
+Data from Left Gauge: 1d30090
+Data from unknown channel (1): 13fa4af
+Data from unknown channel (c): 143ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): cd0090
+Data from unknown channel (6): 1c1ab8f
+Data from unknown channel (f): eda3af
+Data from Right Gauge: 1d00090
+Data from unknown channel (2): d10090
+Data from unknown channel (f): 193ab8f
+Data from unknown channel (6): bda3af
+Data from unknown channel (5): 1d60090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 19eab8f
+Data from unknown channel (d): a0ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1cf0090
+Data from unknown channel (4): 66ab8f
+Data from unknown channel (d): 41a4af
+Data from unknown channel (f): 10ba4af
+Data from Radial Gauge: 121ab8f
+Data from unknown channel (7): 8eab8f
+Data from Left Gauge: 1f3a3af
+Data from unknown channel (d): 10aa4af
+Data from Left Gauge: 1d50090
+Data from unknown channel (5): 1b2ab8f
+Data from Left Gauge: b2ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1f7a3af
+Data from unknown channel (7): 6dab8f
+Data from unknown channel (6): c9ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d30090
+Data from Radial Gauge: 179ab8f
+Data from unknown channel (f): 23ac8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1f4a3af
+Data from unknown channel (6): 50ab8f
+Data from Center Gauge: 93ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d10090
+Data from unknown channel (4): 1baa3af
+Data from unknown channel (d): 138ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d40090
+Data from unknown channel (c): 19ab8f
+Data from Center Gauge: 1acab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d10090
+Data from Center Gauge: 165ab8f
+Data from unknown channel (5): a8ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d30090
+Data from unknown channel (2): 153ab8f
+Data from unknown channel (c): 78ab8f
+Data from unknown channel (5): 1d40090
+Data from unknown channel (e): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1a7a3af
+Data from unknown channel (d): 1cf0090
+Data from Radial Gauge: 1d00090
+Data from unknown channel (f): c3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): cf0090
+Data from unknown channel (0): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1b7a3af
+Data from unknown channel (0): d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1dea3af
+Data from unknown channel (5): 15eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d00090
+Data from unknown channel (6): 75ab8f
+Data from unknown channel (c): b1a3af
+Data from unknown channel (6): 1dba3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1eca3af
+Data from unknown channel (6): ca4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1d10090
+Data from unknown channel (0): bdab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d40090
+Data from unknown channel (4): 1d40090
+Data from unknown channel (c): 18a4af
+Data from unknown channel (4): 131a4af
+Data from unknown channel (e): 98ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 42a4af
+Data from unknown channel (4): 17fab8f
+Data from unknown channel (7): 7dab8f
+Data from unknown channel (c): d10090
+Data from Radial Gauge: 1cd0090
+Data from unknown channel (4): 5bab8f
+Data from Right Gauge: 15cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d00090
+Data from Right Gauge: 164ab8f
+Data from unknown channel (d): 19fab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d20090
+Data from unknown channel (6): 69ab8f
+Data from Right Gauge: 125ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d60090
+Data from unknown channel (3): 187ab8f
+Data from unknown channel (6): 1d0a3af
+Data from Center Gauge: d10090
+Data from unknown channel (4): d20090
+Data from unknown channel (7): 15fab8f
+Data from Radial Gauge: bda3af
+Data from unknown channel (7): 1d50090
+Data from Left Gauge: 1cf0090
+Data from unknown channel (6): 81ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d60090
+Data from Left Gauge: d40090
+Data from unknown channel (4): 58ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d40090
+Data from unknown channel (e): 68ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1d50090
+Data from Left Gauge: d20090
+Data from unknown channel (7): 78ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1cf0090
+Data from Right Gauge: 172ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: cf0090
+Data from unknown channel (5): 108a4af
+Data from Radial Gauge: 8aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d70090
+Data from Right Gauge: 8cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1cf0090
+Data from unknown channel (4): 76ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d50090
+Data from Radial Gauge: 75ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d20090
+Data from unknown channel (2): 1d20090
+Data from unknown channel (4): 16eab8f
+Data from unknown channel (2): 14ca4af
+Data from unknown channel (4): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 199a3af
+Data from unknown channel (0): 133ab8f
+Data from Left Gauge: 17bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): b2a3af
+Data from unknown channel (2): 19bab8f
+Data from unknown channel (e): 9bab8f
+Data from unknown channel (d): cd0090
+Data from Left Gauge: 1d00090
+Data from unknown channel (0): 182ab8f
+Data from unknown channel (4): bcab8f
+Data from Center Gauge: d10090
+Data from unknown channel (4): 194a3af
+Data from unknown channel (6): 29ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): d30090
+Data from unknown channel (c): d00090
+Data from unknown channel (1): 115ac8f
+Data from unknown channel (e): 1cda3af
+Data from Left Gauge: 1cf0090
+Data from unknown channel (7): ce0090
+Data from unknown channel (7): 187ab8f
+Data from unknown channel (7): 2ca4af
+Data from unknown channel (1): 1cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 27a4af
+Data from unknown channel (4): a9ab8f
+Data from Center Gauge: 99ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1b0a3af
+Data from unknown channel (5): 135ab8f
+Data from Center Gauge: 5dab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 123a4af
+Data from unknown channel (d): c5a3af
+Data from unknown channel (3): 1b3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: cf0090
+Data from unknown channel (e): 186a4af
+Data from unknown channel (4): 198ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1d40090
+Data from unknown channel (c): 122ab8f
+Data from Right Gauge: c3a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d20090
+Data from unknown channel (6): 17eab8f
+Data from unknown channel (3): 12da4af
+Data from unknown channel (5): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d30090
+Data from unknown channel (4): 7cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): d00090
+Data from Center Gauge: 6dab8f
+Data from unknown channel (1): 162ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d40090
+Data from unknown channel (e): 182ab8f
+Data from unknown channel (3): 170ab8f
+Data from unknown channel (7): 11aa4af
+Data from unknown channel (d): cc0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1fca3af
+Data from unknown channel (5): 4cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d40090
+Data from unknown channel (2): 16aab8f
+Data from Center Gauge: fca3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1d40090
+Data from Left Gauge: 12eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d40090
+Data from unknown channel (2): 1d30090
+Data from unknown channel (e): b0ab8f
+Data from Right Gauge: e7a3af
+Data from unknown channel (d): ce0090
+Data from unknown channel (5): 1d40090
+Data from unknown channel (e): 70ab8f
+Data from unknown channel (e): f4a3af
+Data from unknown channel (7): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 24a4af
+Data from unknown channel (d): 12ca4af
+Data from Radial Gauge: 93ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 2aa4af
+Data from unknown channel (4): 1a0ab8f
+Data from Center Gauge: 93ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1cca3af
+Data from Right Gauge: 2aa4af
+Data from unknown channel (e): 1d30090
+Data from unknown channel (4): ce0090
+Data from unknown channel (6): 99a3af
+Data from unknown channel (5): 10a4af
+Data from unknown channel (5): cf0090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1c1a3af
+Data from Radial Gauge: 12ba4af
+Data from Right Gauge: 1d30090
+Data from unknown channel (0): d20090
+Data from unknown channel (6): fab8f
+Data from unknown channel (6): 1c4a3af
+Data from Right Gauge: 1d20090
+Data from unknown channel (f): 17aab8f
+Data from unknown channel (7): b0ab8f
+Data from unknown channel (c): 1e8a3af
+Data from unknown channel (7): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): f9a3af
+Data from unknown channel (e): 35a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d10090
+Data from unknown channel (f): 18a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): cf0090
+Data from Left Gauge: 159ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1ce0090
+Data from Radial Gauge: 190ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d30090
+Data from unknown channel (6): ce0090
+Data from unknown channel (d): bfab8f
+Data from unknown channel (4): 135a4af
+Data from Right Gauge: d20090
+Data from unknown channel (d): d20090
+Data from unknown channel (3): 16bab8f
+Data from unknown channel (1): c2a3af
+Data from Left Gauge: d30090
+Data from Center Gauge: 1d20090
+Data from unknown channel (f): 18eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1cf0090
+Data from unknown channel (c): 78ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): d30090
+Data from unknown channel (1): d10090
+Data from unknown channel (5): d5aa8f
+Data from unknown channel (0): c2a3af
+Data from unknown channel (f): d10090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 9ba3af
+Data from Left Gauge: 163a4af
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d00090
+Data from unknown channel (4): 173ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d00090
+Data from Left Gauge: 189a4af
+Data from unknown channel (4): d30090
+Data from Right Gauge: d40090
+Data from unknown channel (f): 89ab8f
+Data from unknown channel (6): 47ab8f
+Data from unknown channel (7): 1d30090
+Data from unknown channel (0): d60090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 122a4af
+Data from unknown channel (c): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 192ab8f
+Data from unknown channel (1): 15dab8f
+Data from unknown channel (7): 1efa3af
+Data from unknown channel (2): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 31a4af
+Data from unknown channel (1): 137ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d10090
+Data from Center Gauge: 25a4af
+Data from unknown channel (f): fca3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1dda3af
+Data from unknown channel (c): 68ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1d40090
+Data from Center Gauge: cd0090
+Data from unknown channel (d): 79ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d20090
+Data from Right Gauge: d10090
+Data from unknown channel (5): 163ab8f
+Data from Left Gauge: b9a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1d30090
+Data from unknown channel (c): 147ab8f
+Data from unknown channel (1): 192a3af
+Data from unknown channel (5): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 11ca4af
+Data from Center Gauge: dea3af
+Data from unknown channel (7): 1d10090
+Data from unknown channel (d): d20090
+Data from unknown channel (3): 6cab8f
+Data from unknown channel (5): 1caa3af
+Data from unknown channel (f): 1cb0090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: b6a3af
+Data from Radial Gauge: 85a4af
+Data from unknown channel (4): d20090
+Data from unknown channel (f): 1cf0090
+Data from Radial Gauge: 178ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d80090
+Data from unknown channel (f): 109a4af
+Data from unknown channel (e): 18dab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d60090
+Data from unknown channel (f): 1d00090
+Data from unknown channel (0): 5fab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: cf0090
+Data from unknown channel (3): 168ab8f
+Data from unknown channel (5): 14eab8f
+Data from unknown channel (d): 114a4af
+Data from unknown channel (7): d00090
+Data from Radial Gauge: 17bab8f
+Data from unknown channel (3): 61ab8f
+Data from unknown channel (7): eea3af
+Data from Right Gauge: d00090
+Data from unknown channel (e): 4fab8f
+Data from Center Gauge: 168ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 17cab8f
+Data from unknown channel (e): aaab8f
+Data from unknown channel (c): e9a3af
+Data from unknown channel (f): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1eca3af
+Data from Radial Gauge: 116a4af
+Data from unknown channel (e): d40090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 10ea4af
+Data from Right Gauge: 3a4af
+Data from Right Gauge: d40090
+Data from unknown channel (5): 10da4af
+Data from unknown channel (3): 91ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d70090
+Data from Radial Gauge: a4ab8f
+Data from Radial Gauge: 153ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1dba3af
+Data from Radial Gauge: 1d6ab8f
+Data from unknown channel (1): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): c3a3af
+Data from unknown channel (6): 135ab8f
+Data from unknown channel (f): 4eab8f
+Data from unknown channel (c): fca3af
+Data from Center Gauge: d00090
+Data from Center Gauge: 30ab8f
+Data from unknown channel (f): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1c8a3af
+Data from unknown channel (e): 15aab8f
+Data from unknown channel (3): 1a8ab8f
+Data from unknown channel (0): 1cf0090
+Data from Radial Gauge: 1d20090
+Data from unknown channel (6): 23ab8f
+Data from unknown channel (5): f0a3af
+Data from unknown channel (c): 1d50090
+Data from unknown channel (6): cb0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 158a4af
+Data from unknown channel (d): 90ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d50090
+Data from Center Gauge: 6fab8f
+Data from unknown channel (1): 17aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): d10090
+Data from Right Gauge: 65ab8f
+Data from unknown channel (4): 1bab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: ce0090
+Data from unknown channel (6): e3a3af
+Data from Right Gauge: 1a5ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: e5a3af
+Data from unknown channel (d): 6ca4af
+Data from unknown channel (6): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1ca4af
+Data from unknown channel (7): 1d6a3af
+Data from unknown channel (5): d60090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1f8a3af
+Data from unknown channel (3): 119ab8f
+Data from unknown channel (4): 19bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1d10090
+Data from Right Gauge: 34ab8f
+Data from unknown channel (5): 180ab8f
+Data from unknown channel (c): 183a3af
+Data from unknown channel (4): 1d60090
+Data from unknown channel (2): 113ab8f
+Data from unknown channel (d): 1dca3af
+Data from Left Gauge: 1d70090
+Data from unknown channel (4): d40090
+Data from unknown channel (d): 139ab8f
+Data from unknown channel (e): c9a3af
+Data from Left Gauge: 1d10090
+Data from unknown channel (e): d40090
+Data from unknown channel (c): 81ab8f
+Data from unknown channel (1): 48a4af
+Data from unknown channel (d): d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d40090
+Data from Center Gauge: 6aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 19fab8f
+Data from unknown channel (3): 1fdab8f
+Data from unknown channel (4): 1dca3af
+Data from unknown channel (0): d80090
+Data from unknown channel (c): 77ab8f
+Data from unknown channel (c): 4fa4af
+Data from unknown channel (6): 12da4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d00090
+Data from unknown channel (c): 35ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d60090
+Data from Left Gauge: 167ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): d20090
+Data from unknown channel (4): 161ab8f
+Data from unknown channel (e): 117a4af
+Data from unknown channel (7): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): c8a3af
+Data from unknown channel (6): eea3af
+Data from unknown channel (7): 142ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d10090
+Data from unknown channel (1): 6fab8f
+Data from unknown channel (e): 72ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): d00090
+Data from Radial Gauge: a0ab8f
+Data from unknown channel (f): 70ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d30090
+Data from unknown channel (f): 1e4a3af
+Data from unknown channel (3): 34ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): cd0090
+Data from unknown channel (0): 75ab8f
+Data from Radial Gauge: 5bab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d20090
+Data from unknown channel (5): fa4af
+Data from unknown channel (7): 193ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d00090
+Data from Right Gauge: 1f0a3af
+Data from unknown channel (3): d10090
+Data from unknown channel (3): 165ab8f
+Data from unknown channel (5): 1efa3af
+Data from unknown channel (e): 3aa4af
+Data from Center Gauge: 18bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1e1a3af
+Data from Right Gauge: 18ea3af
+Data from unknown channel (4): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1e0a3af
+Data from unknown channel (3): 156ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1cc0090
+Data from unknown channel (1): 1e3a3af
+Data from unknown channel (6): 150ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): d40090
+Data from Center Gauge: d50090
+Data from unknown channel (c): 7dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d20090
+Data from unknown channel (0): cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): dea3af
+Data from unknown channel (6): ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 12ea4af
+Data from unknown channel (f): 8eab8f
+Data from unknown channel (d): 1cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): d10090
+Data from unknown channel (6): 5bab8f
+Data from Radial Gauge: a1a3af
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1cf0090
+Data from unknown channel (f): 55ab8f
+Data from unknown channel (4): a0ab8f
+Data from unknown channel (0): 105a4af
+Data from Left Gauge: d10090
+Data from unknown channel (d): 161ab8f
+Data from Right Gauge: 1adab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 6a4af
+Data from unknown channel (7): 80ab8f
+Data from unknown channel (d): 18dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): d40090
+Data from Center Gauge: afab8f
+Data from unknown channel (1): 3cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): ca0090
+Data from unknown channel (c): 6bab8f
+Data from unknown channel (2): b5a3af
+Data from unknown channel (0): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): d50090
+Data from unknown channel (5): 1bcab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d00090
+Data from Center Gauge: 8cab8f
+Data from unknown channel (5): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 17eab8f
+Data from Center Gauge: 136ab8f
+Data from unknown channel (d): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 67a4af
+Data from unknown channel (2): 14bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d30090
+Data from unknown channel (7): 57ab8f
+Data from Left Gauge: 17eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1d20090
+Data from unknown channel (c): 18fab8f
+Data from unknown channel (3): acab8f
+Data from unknown channel (f): e3a3af
+Data from unknown channel (3): d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1e5a3af
+Data from unknown channel (6): 124ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: ce0090
+Data from unknown channel (4): 53ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1cf0090
+Data from unknown channel (2): 118ab8f
+Data from Center Gauge: 1c3a3af
+Data from unknown channel (5): d20090
+Data from Center Gauge: d20090
+Data from unknown channel (d): 3cab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: cf0090
+Data from unknown channel (f): 1a4af
+Data from unknown channel (2): 191ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): d00090
+Data from unknown channel (d): 115ab8f
+Data from Center Gauge: c8ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): ce0090
+Data from unknown channel (2): 39ab8f
+Data from unknown channel (1): e1a3af
+Data from Left Gauge: da4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 4bab8f
+Data from unknown channel (c): 167ab8f
+Data from unknown channel (5): d5a3af
+Data from unknown channel (2): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 35a4af
+Data from unknown channel (6): 27a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1ce0090
+Data from unknown channel (c): 15a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: ce0090
+Data from unknown channel (6): 16eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d40090
+Data from unknown channel (1): 1ccab8f
+Data from unknown channel (3): 129a4af
+Data from Radial Gauge: 1d40090
+Data from unknown channel (2): d60090
+Data from Radial Gauge: 103a4af
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d10090
+Data from unknown channel (6): d00090
+Data from Right Gauge: 173ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): cf0090
+Data from unknown channel (0): 195ab8f
+Data from unknown channel (3): 101a4af
+Data from unknown channel (c): d30090
+Data from Center Gauge: d00090
+Data from unknown channel (7): afab8f
+Data from unknown channel (3): 114a4af
+Data from unknown channel (f): 1ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): f5a3af
+Data from unknown channel (7): 12da4af
+Data from unknown channel (e): 1e2ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1d30090
+Data from Right Gauge: 82ab8f
+Data from Left Gauge: 167ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1aca3af
+Data from unknown channel (5): f7a3af
+Data from unknown channel (0): d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): e1a3af
+Data from unknown channel (f): 1f3a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d50090
+Data from unknown channel (4): 138ab8f
+Data from unknown channel (5): d8a3af
+Data from unknown channel (4): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 166ab8f
+Data from unknown channel (3): 14eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): cf0090
+Data from unknown channel (0): 165ab8f
+Data from unknown channel (4): fda3af
+Data from unknown channel (6): 5a4af
+Data from unknown channel (e): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 2a4af
+Data from unknown channel (6): 72ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d10090
+Data from unknown channel (5): 88ab8f
+Data from Right Gauge: 1f7a3af
+Data from unknown channel (d): 1d60090
+Data from unknown channel (f): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1aba3af
+Data from unknown channel (3): 1cd0090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 24a4af
+Data from unknown channel (0): 112a4af
+Data from unknown channel (1): ca0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): e7a3af
+Data from unknown channel (2): 86ab8f
+Data from unknown channel (6): 1c3ab8f
+Data from unknown channel (4): f0a3af
+Data from unknown channel (3): d40090
+Data from unknown channel (6): 18bab8f
+Data from Radial Gauge: fea3af
+Data from unknown channel (e): 1e4a3af
+Data from Left Gauge: 1cf0090
+Data from unknown channel (e): 13dab8f
+Data from Center Gauge: efab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 13a4af
+Data from unknown channel (6): 43ab8f
+Data from unknown channel (6): 78ab8f
+Data from Center Gauge: d10090
+Data from Radial Gauge: 128a4af
+Data from unknown channel (d): 3a4af
+Data from Left Gauge: 75ab8f
+Data from unknown channel (3): 4aab8f
+Data from unknown channel (3): 9a4af
+Data from unknown channel (c): 1f5a3af
+Data from unknown channel (f): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 28a4af
+Data from Left Gauge: 16aab8f
+Data from unknown channel (e): 1cb0090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 49a4af
+Data from unknown channel (5): eaa3af
+Data from unknown channel (3): d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 100a4af
+Data from Left Gauge: 5aab8f
+Data from unknown channel (3): 1cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): f4a3af
+Data from unknown channel (1): 107a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d20090
+Data from unknown channel (d): b5ab8f
+Data from unknown channel (0): 3da4af
+Data from unknown channel (1): 1ce0090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 4da4af
+Data from unknown channel (4): 1f7a3af
+Data from Left Gauge: 1d70090
+Data from Center Gauge: 1d50090
+Data from unknown channel (7): 95ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): ce0090
+Data from Center Gauge: ce0090
+Data from Left Gauge: 15aab8f
+Data from Radial Gauge: 1cf0090
+Data from unknown channel (0): 195ab8f
+Data from unknown channel (0): e4a3af
+Data from Left Gauge: d00090
+Data from Center Gauge: 1d00090
+Data from unknown channel (c): 98ab8f
+Data from unknown channel (2): 28ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d20090
+Data from Radial Gauge: d3ab8f
+Data from unknown channel (6): 185ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d10090
+Data from unknown channel (1): 64ab8f
+Data from Center Gauge: 1bda3af
+Data from unknown channel (3): 1d20090
+Data from unknown channel (2): 1d30090
+Data from unknown channel (d): 7fab8f
+Data from unknown channel (1): 43a4af
+Data from unknown channel (f): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 68ab8f
+Data from unknown channel (5): 19aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d60090
+Data from unknown channel (7): 150ab8f
+Data from unknown channel (3): 1da4af
+Data from unknown channel (1): 1cfa3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d30090
+Data from unknown channel (f): 1c7ab8f
+Data from unknown channel (e): c1a3af
+Data from unknown channel (2): d20090
+Data from unknown channel (4): d60090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): eea3af
+Data from unknown channel (e): 1a3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: f3a3af
+Data from unknown channel (4): f6a3af
+Data from unknown channel (1): 135ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d00090
+Data from unknown channel (3): 44ab8f
+Data from unknown channel (3): 178ab8f
+Data from unknown channel (4): eaa3af
+Data from unknown channel (2): cd0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1ba4af
+Data from unknown channel (d): d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d10090
+Data from unknown channel (1): d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d10090
+Data from unknown channel (3): 48ab8f
+Data from unknown channel (6): 1efa3af
+Data from unknown channel (5): 1ca0090
+Data from Radial Gauge: 1d10090
+Data from unknown channel (0): 70ab8f
+Data from unknown channel (6): 20a4af
+Data from Radial Gauge: 1d50090
+Data from unknown channel (5): 1d20090
+Data from unknown channel (4): 5aab8f
+Data from unknown channel (5): 18ea3af
+Data from unknown channel (6): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 3ea4af
+Data from Center Gauge: 127ab8f
+Data from Radial Gauge: 1d30090
+Data from Center Gauge: 1c7ab8f
+Data from Left Gauge: 63ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 195ab8f
+Data from unknown channel (d): 41ab8f
+Data from Radial Gauge: 1d0a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): b3ab8f
+Data from unknown channel (f): 1aaab8f
+Data from Radial Gauge: 17ea3af
+Data from Left Gauge: 1d00090
+Data from unknown channel (f): 1a4af
+Data from unknown channel (7): 6aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 17eab8f
+Data from unknown channel (4): 188ab8f
+Data from Center Gauge: 12ba4af
+Data from unknown channel (4): 1d10090
+Data from unknown channel (d): 1b6ab8f
+Data from unknown channel (0): 7ca4af
+Data from unknown channel (e): e7a3af
+Data from unknown channel (7): 1cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 37a4af
+Data from unknown channel (5): 73ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1cc0090
+Data from unknown channel (7): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1aea3af
+Data from unknown channel (6): 49ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: e1a3af
+Data from unknown channel (5): eea3af
+Data from unknown channel (2): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 102a4af
+Data from unknown channel (c): 27ab8f
+Data from unknown channel (1): 112ab8f
+Data from unknown channel (f): d00090
+Data from unknown channel (3): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: e9a3af
+Data from Right Gauge: cd0090
+Data from unknown channel (c): dea3af
+Data from unknown channel (7): 162ab8f
+Data from unknown channel (5): a4ab8f
+Data from unknown channel (4): 5a4af
+Data from unknown channel (2): d50090
+Data from unknown channel (c): 41ab8f
+Data from Left Gauge: f6a3af
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d20090
+Data from unknown channel (5): 12ea4af
+Data from unknown channel (d): 4eab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d20090
+Data from unknown channel (7): 120a4af
+Data from unknown channel (1): 154ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): cd0090
+Data from unknown channel (c): 17fab8f
+Data from unknown channel (2): a4af
+Data from unknown channel (c): cf0090
+Data from unknown channel (e): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): ba4af
+Data from unknown channel (7): 187ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d30090
+Data from unknown channel (7): 29ab8f
+Data from Center Gauge: 77ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d00090
+Data from unknown channel (e): 20ab8f
+Data from unknown channel (7): a0ab8f
+Data from unknown channel (0): c9a3af
+Data from unknown channel (c): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 11ea4af
+Data from unknown channel (0): 181ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d50090
+Data from unknown channel (6): d20090
+Data from unknown channel (5): ab8f
+Data from unknown channel (f): 13aa4af
+Data from unknown channel (d): 1d30090
+Data from Radial Gauge: d70090
+Data from unknown channel (0): 169ab8f
+Data from unknown channel (5): 4fa4af
+Data from unknown channel (c): cf0090
+Data from Right Gauge: ca0090
+Data from Right Gauge: b5ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d10090
+Data from unknown channel (c): 84ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d60090
+Data from unknown channel (1): 1d00090
+Data from Right Gauge: 152ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d00090
+Data from unknown channel (d): 1d20090
+Data from Radial Gauge: 1ada3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): ce0090
+Data from unknown channel (c): cc0090
+Data from unknown channel (5): 25a4af
+Data from unknown channel (6): 30a4af
+Data from unknown channel (5): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: b5a3af
+Data from unknown channel (4): a2a3af
+Data from unknown channel (6): a7ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 129a4af
+Data from Right Gauge: a6ab8f
+Data from Radial Gauge: 50ab8f
+Data from unknown channel (7): 147ab8f
+Data from unknown channel (d): 1d9a3af
+Data from Left Gauge: 4fa4af
+Data from unknown channel (4): 1d20090
+Data from unknown channel (3): 188ab8f
+Data from Center Gauge: f0a3af
+Data from unknown channel (4): d3a3af
+Data from unknown channel (1): 1d00090
+Data from unknown channel (2): a9ab8f
+Data from unknown channel (d): 1ea4af
+Data from unknown channel (c): c9a3af
+Data from Radial Gauge: 164ab8f
+Data from unknown channel (6): 18dab8f
+Data from unknown channel (d): 147a4af
+Data from unknown channel (d): 1dca3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): d20090
+Data from unknown channel (1): 185ab8f
+Data from unknown channel (2): 1dfa3af
+Data from Right Gauge: cf0090
+Data from unknown channel (f): 1d20090
+Data from unknown channel (0): 155ab8f
+Data from unknown channel (3): 1b8a3af
+Data from unknown channel (0): cf0090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d7a3af
+Data from Left Gauge: 15a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 1d00090
+Data from unknown channel (6): 188ab8f
+Data from Left Gauge: 84a4af
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d40090
+Data from unknown channel (d): 96ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d30090
+Data from unknown channel (d): 1cd0090
+Data from unknown channel (7): 165ab8f
+Data from unknown channel (f): e1a3af
+Data from unknown channel (f): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1e0a3af
+Data from unknown channel (3): 6cab8f
+Data from unknown channel (3): 169ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): d40090
+Data from unknown channel (7): b0ab8f
+Data from unknown channel (e): 141a4af
+Data from Right Gauge: 1d20090
+Data from unknown channel (f): 1cf0090
+Data from unknown channel (e): 1aab8f
+Data from unknown channel (6): 130a4af
+Data from Right Gauge: cf0090
+Data from unknown channel (e): d10090
+Data from unknown channel (2): d0ab8f
+Data from unknown channel (4): 1e9a3af
+Data from unknown channel (0): cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d50090
+Data from unknown channel (4): 7bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d50090
+Data from unknown channel (0): 16fab8f
+Data from unknown channel (7): 1ba4af
+Data from unknown channel (3): 34a4af
+Data from unknown channel (3): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d0a3af
+Data from Radial Gauge: 9fab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d00090
+Data from unknown channel (d): 38ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d30090
+Data from Right Gauge: d40090
+Data from unknown channel (d): 1c5a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1ce0090
+Data from Center Gauge: 197ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d20090
+Data from unknown channel (d): 1d50090
+Data from unknown channel (4): 170ab8f
+Data from unknown channel (7): 128a4af
+Data from unknown channel (1): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 13ca4af
+Data from unknown channel (0): b7ab8f
+Data from unknown channel (3): 16aab8f
+Data from unknown channel (c): 9a4af
+Data from unknown channel (5): 1d00090
+Data from unknown channel (c): 2dab8f
+Data from Right Gauge: 109a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d30090
+Data from unknown channel (f): 65ab8f
+Data from unknown channel (5): fca3af
+Data from Center Gauge: cd0090
+Data from Left Gauge: d40090
+Data from unknown channel (f): d9ab8f
+Data from Center Gauge: 1adab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 18da3af
+Data from Center Gauge: 18bab8f
+Data from unknown channel (2): 1a2ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): d10090
+Data from unknown channel (0): 72ab8f
+Data from unknown channel (5): 66ab8f
+Data from unknown channel (1): 1d40090
+Data from Left Gauge: 1d30090
+Data from unknown channel (7): 4aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d50090
+Data from unknown channel (e): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1bea3af
+Data from unknown channel (1): 169ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 6eab8f
+Data from unknown channel (5): 165ab8f
+Data from unknown channel (7): dea3af
+Data from unknown channel (5): 1ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 12da4af
+Data from unknown channel (2): 169ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: cd0090
+Data from unknown channel (0): c8a3af
+Data from unknown channel (4): 125ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d30090
+Data from unknown channel (d): ce0090
+Data from unknown channel (e): d8ab8f
+Data from unknown channel (2): 119a4af
+Data from unknown channel (f): d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 11a4af
+Data from unknown channel (4): 1daa3af
+Data from unknown channel (0): 14aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d30090
+Data from unknown channel (7): cfab8f
+Data from unknown channel (0): 3fa4af
+Data from unknown channel (6): 1d30090
+Data from unknown channel (d): cf0090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 17a4af
+Data from Left Gauge: 1d50090
+Data from unknown channel (e): 1d10090
+Data from unknown channel (1): 132ab8f
+Data from Right Gauge: 40a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d00090
+Data from unknown channel (0): 59ab8f
+Data from unknown channel (0): 3fa4af
+Data from unknown channel (2): d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: f9a3af
+Data from unknown channel (f): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d00090
+Data from unknown channel (4): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 120ab8f
+Data from Right Gauge: 94ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 179ab8f
+Data from unknown channel (d): 8bab8f
+Data from unknown channel (f): 1f3a3af
+Data from unknown channel (f): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): ba4af
+Data from unknown channel (e): 119a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d40090
+Data from Right Gauge: 73ab8f
+Data from Left Gauge: d10090
+Data from unknown channel (f): b9ab8f
+Data from unknown channel (2): 44ab8f
+Data from unknown channel (0): 1f9a3af
+Data from unknown channel (d): 1d80090
+Data from unknown channel (5): 76ab8f
+Data from unknown channel (2): 14ca4af
+Data from unknown channel (f): 13aa4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d50090
+Data from unknown channel (4): 3eab8f
+Data from unknown channel (2): baa3af
+Data from unknown channel (c): d10090
+Data from unknown channel (0): d10090
+Data from unknown channel (c): 1fda3af
+Data from unknown channel (2): 14a4af
+Data from Right Gauge: a6ab8f
+Data from unknown channel (d): 1d00090
+Data from unknown channel (f): 9a4af
+Data from unknown channel (4): 1f1a3af
+Data from unknown channel (d): d00090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1e9a3af
+Data from unknown channel (1): 14ea4af
+Data from unknown channel (1): 153ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d10090
+Data from unknown channel (d): 48ab8f
+Data from unknown channel (4): adab8f
+Data from unknown channel (3): d00090
+Data from unknown channel (d): 1ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): bea3af
+Data from Radial Gauge: 7bab8f
+Data from Right Gauge: d10090
+Data from unknown channel (1): 91ab8f
+Data from Center Gauge: a8ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): d20090
+Data from unknown channel (2): 1b7ab8f
+Data from unknown channel (f): 22ab8f
+Data from Radial Gauge: 1d40090
+Data from unknown channel (c): d00090
+Data from unknown channel (0): 16cab8f
+Data from unknown channel (d): dda3af
+Data from unknown channel (4): 1d00090
+Data from unknown channel (e): d60090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 109a4af
+Data from unknown channel (4): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): baa3af
+Data from unknown channel (f): 4bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d00090
+Data from unknown channel (2): 14dab8f
+Data from unknown channel (4): f3a3af
+Data from unknown channel (2): e8a3af
+Data from unknown channel (3): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 6a4af
+Data from unknown channel (c): 4ac8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d40090
+Data from unknown channel (0): 5dab8f
+Data from unknown channel (5): dfa3af
+Data from Left Gauge: d00090
+Data from Left Gauge: d00090
+Data from unknown channel (f): 13a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d30090
+Data from unknown channel (e): 65ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d50090
+Data from unknown channel (5): 1d40090
+Data from unknown channel (7): 7eab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d00090
+Data from unknown channel (7): d50090
+Data from unknown channel (4): 8cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d30090
+Data from Left Gauge: 147ab8f
+Data from Radial Gauge: b3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: cc0090
+Data from Right Gauge: d30090
+Data from unknown channel (d): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): aa4af
+Data from unknown channel (e): 1cd0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 88ab8f
+Data from unknown channel (1): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 192ab8f
+Data from Radial Gauge: 19cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 3cab8f
+Data from unknown channel (7): 19ab8f
+Data from unknown channel (7): 5a4af
+Data from unknown channel (d): d00090
+Data from unknown channel (0): 85ab8f
+Data from unknown channel (5): 11ba4af
+Data from unknown channel (d): f5a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d20090
+Data from unknown channel (d): ffa3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d00090
+Data from Radial Gauge: c7ab8f
+Data from Radial Gauge: 1cf0090
+Data from unknown channel (4): 180ab8f
+Data from Radial Gauge: 1cea3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1cf0090
+Data from Right Gauge: 65ab8f
+Data from unknown channel (3): 181ab8f
+Data from unknown channel (0): 1f1a3af
+Data from unknown channel (4): d20090
+Data from unknown channel (6): 142ab8f
+Data from Right Gauge: 2ca4af
+Data from Radial Gauge: cc0090
+Data from unknown channel (3): fa4af
+Data from unknown channel (5): 172ab8f
+Data from Left Gauge: 6eab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: dfa3af
+Data from unknown channel (f): 16a4af
+Data from unknown channel (7): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1ea4af
+Data from unknown channel (c): 18aab8f
+Data from unknown channel (5): 182ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d00090
+Data from Center Gauge: 1b7ab8f
+Data from unknown channel (1): 72ab8f
+Data from unknown channel (0): d30090
+Data from Left Gauge: 1d20090
+Data from unknown channel (1): 13bab8f
+Data from Radial Gauge: a4ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1caa3af
+Data from unknown channel (6): 5fab8f
+Data from unknown channel (2): b0ab8f
+Data from unknown channel (6): 1ce0090
+Data from unknown channel (6): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1e5a3af
+Data from unknown channel (d): 1cf0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 7aab8f
+Data from unknown channel (4): 171ab8f
+Data from unknown channel (c): e1a3af
+Data from unknown channel (f): d10090
+Data from Left Gauge: 117ab8f
+Data from unknown channel (4): 7fab8f
+Data from Center Gauge: 199a3af
+Data from unknown channel (5): d1a3af
+Data from Center Gauge: dab8f
+Data from Center Gauge: 152ab8f
+Data from Radial Gauge: 1d10090
+Data from unknown channel (6): 95ab8f
+Data from unknown channel (f): 2ca4af
+Data from Center Gauge: d30090
+Data from unknown channel (e): d30090
+Data from unknown channel (e): 4eab8f
+Data from Left Gauge: 1fba3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d00090
+Data from unknown channel (d): 71ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): d50090
+Data from unknown channel (3): 1ce0090
+Data from Radial Gauge: 2fa4af
+Data from unknown channel (7): 126a4af
+Data from unknown channel (6): ce0090
+Data from Left Gauge: 1d10090
+Data from unknown channel (d): 13fab8f
+Data from unknown channel (4): f5a3af
+Data from unknown channel (f): d20090
+Data from unknown channel (f): 168ab8f
+Data from unknown channel (2): 1f9a3af
+Data from unknown channel (6): 1fca3af
+Data from unknown channel (e): 15aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): d20090
+Data from unknown channel (3): 124ab8f
+Data from Center Gauge: daa3af
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d00090
+Data from Radial Gauge: 83ab8f
+Data from unknown channel (c): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1b9a3af
+Data from unknown channel (c): 180ab8f
+Data from unknown channel (2): 141ab8f
+Data from unknown channel (7): 1d30090
+Data from unknown channel (f): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1e9a3af
+Data from Center Gauge: 1d30090
+Data from unknown channel (d): d20090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 43a4af
+Data from unknown channel (0): 1d50090
+Data from Left Gauge: 1cf0090
+Data from Center Gauge: 145ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1d10090
+Data from unknown channel (0): 31ab8f
+Data from unknown channel (1): cda3af
+Data from unknown channel (7): d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d3a3af
+Data from Radial Gauge: 187ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1f9a3af
+Data from unknown channel (5): 1ca4af
+Data from Right Gauge: 16dab8f
+Data from Center Gauge: cd0090
+Data from unknown channel (6): 82ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d00090
+Data from Center Gauge: d10090
+Data from Left Gauge: acab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): d40090
+Data from unknown channel (5): 151ab8f
+Data from unknown channel (7): 112a4af
+Data from unknown channel (4): d40090
+Data from unknown channel (5): 1d40090
+Data from unknown channel (c): fea3af
+Data from unknown channel (2): 1cca3af
+Data from Center Gauge: 55ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 169a3af
+Data from unknown channel (f): 199a3af
+Data from Right Gauge: 18aab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 16ea4af
+Data from Radial Gauge: 186a4af
+Data from Center Gauge: d10090
+Data from unknown channel (0): d50090
+Data from unknown channel (3): 1aab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d40090
+Data from Right Gauge: d40090
+Data from unknown channel (5): 1d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): b3ab8f
+Data from Radial Gauge: 94ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 159ab8f
+Data from Left Gauge: 8eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 91ab8f
+Data from unknown channel (f): 1eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d30090
+Data from unknown channel (c): 99ab8f
+Data from unknown channel (1): 1f8a3af
+Data from unknown channel (3): f4a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d00090
+Data from unknown channel (f): 6aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d00090
+Data from unknown channel (e): 1d40090
+Data from unknown channel (f): 141a4af
+Data from unknown channel (3): 4aa4af
+Data from unknown channel (7): 67ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1fea3af
+Data from Left Gauge: ada3af
+Data from unknown channel (2): 1d40090
+Data from unknown channel (c): cf0090
+Data from unknown channel (7): 1c8a3af
+Data from unknown channel (5): f8a3af
+Data from unknown channel (0): 50ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): c80090
+Data from unknown channel (e): aeab8f
+Data from unknown channel (3): 1c3ab8f
+Data from Right Gauge: 47a4af
+Data from unknown channel (2): f2a3af
+Data from unknown channel (7): aeab8f
+Data from Left Gauge: 88ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): fba3af
+Data from Center Gauge: 19eab8f
+Data from unknown channel (2): aaab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: f2a3af
+Data from unknown channel (f): 6da4af
+Data from Radial Gauge: 83ab8f
+Data from unknown channel (e): 140ab8f
+Data from unknown channel (1): 11a4af
+Data from unknown channel (7): 1afa3af
+Data from Right Gauge: 67ab8f
+Data from unknown channel (1): 6dab8f
+Data from unknown channel (e): 149a4af
+Data from unknown channel (d): b9a3af
+Data from unknown channel (0): 1b6ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 12ba4af
+Data from Center Gauge: 8eab8f
+Data from unknown channel (6): 48ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d40090
+Data from unknown channel (1): 82ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): ce0090
+Data from Radial Gauge: d30090
+Data from unknown channel (3): 90ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d10090
+Data from unknown channel (6): d10090
+Data from Radial Gauge: 81ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d40090
+Data from unknown channel (d): 170ab8f
+Data from Left Gauge: 1cfa3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d20090
+Data from Right Gauge: 14aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): d40090
+Data from Radial Gauge: 1cf0090
+Data from unknown channel (2): 95ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1ce0090
+Data from unknown channel (3): 1ce0090
+Data from unknown channel (e): 134a4af
+Data from unknown channel (0): 1f5a3af
+Data from unknown channel (c): d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 168a3af
+Data from unknown channel (7): 82ab8f
+Data from unknown channel (f): ccab8f
+Data from Center Gauge: 1f1a3af
+Data from unknown channel (2): 3ba4af
+Data from Left Gauge: 13aab8f
+Data from unknown channel (0): 13aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): c1a3af
+Data from unknown channel (0): 62ab8f
+Data from unknown channel (f): 65ab8f
+Data from Radial Gauge: 1cc0090
+Data from unknown channel (c): 3ca4af
+Data from unknown channel (7): 178ab8f
+Data from unknown channel (2): 16eab8f
+Data from unknown channel (2): 1d10090
+Data from Right Gauge: 1d60090
+Data from Left Gauge: 172ab8f
+Data from unknown channel (2): 193ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d00090
+Data from unknown channel (c): b8ab8f
+Data from Radial Gauge: f2a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): d10090
+Data from unknown channel (0): 14aab8f
+Data from unknown channel (3): 1fda3af
+Data from unknown channel (c): d40090
+Data from unknown channel (e): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): c4a3af
+Data from unknown channel (6): 4cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d00090
+Data from unknown channel (1): 180ab8f
+Data from unknown channel (5): 1c6a3af
+Data from Right Gauge: 1e4a3af
+Data from unknown channel (f): 1d20090
+Data from unknown channel (7): 1a6ab8f
+Data from unknown channel (d): dfa3af
+Data from unknown channel (c): 12aa4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d00090
+Data from Center Gauge: 17bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d50090
+Data from unknown channel (c): 94ab8f
+Data from unknown channel (d): c7a3af
+Data from Center Gauge: d40090
+Data from Center Gauge: cb0090
+Data from Right Gauge: 160ab8f
+Data from Center Gauge: 1cf0090
+Data from Left Gauge: 8cab8f
+Data from Center Gauge: 90ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d5a3af
+Data from unknown channel (3): 1e2a3af
+Data from unknown channel (c): 1cd0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1dda3af
+Data from unknown channel (6): 19eab8f
+Data from unknown channel (4): 1b8ab8f
+Data from unknown channel (5): 159a4af
+Data from unknown channel (2): 1d40090
+Data from unknown channel (d): 15bab8f
+Data from Center Gauge: cda3af
+Data from Left Gauge: d10090
+Data from Right Gauge: 1d7a3af
+Data from unknown channel (7): 1bfa3af
+Data from Right Gauge: 7aab8f
+Data from unknown channel (f): 164ab8f
+Data from unknown channel (3): 1aaa3af
+Data from Center Gauge: 147a4af
+Data from unknown channel (f): d00090
+Data from unknown channel (3): 135ab8f
+Data from unknown channel (4): 12aa4af
+Data from unknown channel (1): 17ba4af
+Data from Right Gauge: afab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 12ca4af
+Data from unknown channel (4): 1fda3af
+Data from Radial Gauge: 63ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1cba3af
+Data from unknown channel (4): 1b6ab8f
+Data from unknown channel (0): 46ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1d30090
+Data from unknown channel (2): 61ab8f
+Data from Radial Gauge: 11aa4af
+Data from unknown channel (7): cf0090
+Data from unknown channel (6): d40090
+Data from Radial Gauge: 176ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1ce0090
+Data from Right Gauge: d50090
+Data from unknown channel (1): 155ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 1d10090
+Data from Left Gauge: d60090
+Data from Center Gauge: 169ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1cf0090
+Data from unknown channel (3): 47ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d40090
+Data from unknown channel (2): 70ab8f
+Data from unknown channel (f): 14ca4af
+Data from Center Gauge: d30090
+Data from unknown channel (7): d20090
+Data from unknown channel (6): 190ab8f
+Data from Radial Gauge: 12ca4af
+Data from unknown channel (4): cf0090
+Data from unknown channel (2): 1d20090
+Data from Right Gauge: da4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1d20090
+Data from unknown channel (0): d30090
+Data from unknown channel (0): 6dab8f
+Data from Radial Gauge: 1dda3af
+Data from Right Gauge: cd0090
+Data from unknown channel (0): d3a3af
+Data from Left Gauge: 16bab8f
+Data from unknown channel (e): d40090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: f7a3af
+Data from unknown channel (7): 1cd0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): c6a3af
+Data from unknown channel (c): 4eab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d10090
+Data from unknown channel (5): 11a4af
+Data from unknown channel (3): d6ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): cf0090
+Data from Right Gauge: 80ab8f
+Data from Center Gauge: 1adab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1f3a3af
+Data from unknown channel (e): 57ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d30090
+Data from unknown channel (5): 7aab8f
+Data from Radial Gauge: e9a3af
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: d10090
+Data from Right Gauge: c4ab8f
+Data from unknown channel (f): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 7bab8f
+Data from unknown channel (6): 14eab8f
+Data from unknown channel (5): bba3af
+Data from unknown channel (3): 1cf0090
+Data from unknown channel (7): 48ab8f
+Data from unknown channel (7): d9a3af
+Data from unknown channel (d): 1d7a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d20090
+Data from unknown channel (7): 1d2ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): d50090
+Data from Radial Gauge: d00090
+Data from unknown channel (0): 19eab8f
+Data from unknown channel (f): 117a4af
+Data from unknown channel (5): d20090
+Data from unknown channel (6): 1ce0090
+Data from Left Gauge: 11da4af
+Data from unknown channel (f): 1c7a3af
+Data from unknown channel (e): 1cf0090
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: a0a3af
+Data from unknown channel (f): fca3af
+Data from Center Gauge: d50090
+Data from Radial Gauge: 1d10090
+Data from unknown channel (e): bbab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d20090
+Data from unknown channel (2): fa4af
+Data from unknown channel (7): aeab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: a6ab8f
+Data from Radial Gauge: 13eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): d00090
+Data from unknown channel (c): 155ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: ce0090
+Data from Radial Gauge: d40090
+Data from unknown channel (7): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 98ab8f
+Data from Right Gauge: 63ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: ecab8f
+Data from unknown channel (4): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 7dab8f
+Data from unknown channel (d): 1a3ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d20090
+Data from Radial Gauge: 174ab8f
+Data from unknown channel (7): 1c0ab8f
+Data from Radial Gauge: c8a3af
+Data from unknown channel (1): b6a3af
+Data from unknown channel (4): 7dab8f
+Data from Right Gauge: 7bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1b6a3af
+Data from unknown channel (f): 1aab8f
+Data from Right Gauge: 72ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): eca3af
+Data from unknown channel (d): 50ab8f
+Data from Right Gauge: 150ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1fda3af
+Data from unknown channel (3): f0ab8f
+Data from Right Gauge: 8dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 4a4af
+Data from Left Gauge: 128ab8f
+Data from Center Gauge: d10090
+Data from unknown channel (e): d20090
+Data from Radial Gauge: eda3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): 1d50090
+Data from unknown channel (e): d40090
+Data from Center Gauge: 144a4af
+Data from Center Gauge: 108a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 51ab8f
+Data from unknown channel (0): 14eab8f
+Data from unknown channel (e): 11ba4af
+Data from unknown channel (1): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 11aa4af
+Data from unknown channel (c): e8a3af
+Data from Radial Gauge: 1d40090
+Data from Radial Gauge: 194ab8f
+Data from unknown channel (5): 1a8ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d20090
+Data from Left Gauge: 161ab8f
+Data from unknown channel (2): 177ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d10090
+Data from unknown channel (1): 88ab8f
+Data from unknown channel (6): bfa3af
+Data from unknown channel (e): e4a3af
+Data from unknown channel (2): 53ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 11a4af
+Data from unknown channel (6): 133a4af
+Data from Left Gauge: 6ab8f
+Data from unknown channel (d): 14eab8f
+Data from unknown channel (5): 1b4a3af
+Data from Radial Gauge: 1e0a3af
+Data from unknown channel (3): 1d50090
+Data from unknown channel (4): 144ab8f
+Data from unknown channel (2): 1cea3af
+Data from unknown channel (6): 110a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d40090
+Data from unknown channel (3): 54ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d70090
+Data from unknown channel (1): d40090
+Data from unknown channel (2): c3a3af
+Data from unknown channel (e): a7a3af
+Data from Left Gauge: 1d30090
+Data from unknown channel (6): 1d50090
+Data from unknown channel (6): c1a3af
+Data from unknown channel (f): 12ca4af
+Data from unknown channel (2): d60090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1d6a3af
+Data from unknown channel (d): 151ab8f
+Data from unknown channel (f): 76ab8f
+Data from unknown channel (7): 1d50090
+Data from unknown channel (7): 1ce0090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 118a4af
+Data from Left Gauge: 1d20090
+Data from Center Gauge: 159a4af
+Data from Left Gauge: 142a4af
+Data from unknown channel (3): 1d40090
+Data from unknown channel (5): d50090
+Data from unknown channel (0): 19a4af
+Data from Right Gauge: 107a4af
+Data from Right Gauge: d00090
+Data from unknown channel (c): 1d30090
+Data from Radial Gauge: 151ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d70090
+Data from unknown channel (f): 143a4af
+Data from unknown channel (d): 99ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 4cab8f
+Data from unknown channel (2): 18bab8f
+Data from unknown channel (3): 110a4af
+Data from Radial Gauge: 1d10090
+Data from Right Gauge: 176ab8f
+Data from unknown channel (c): 73ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 1d50090
+Data from unknown channel (5): 164ab8f
+Data from unknown channel (6): 2a4af
+Data from Right Gauge: 1e5a3af
+Data from Right Gauge: 1d20090
+Data from unknown channel (e): dba3af
+Data from unknown channel (4): 120ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 1d00090
+Data from unknown channel (6): 1b6ab8f
+Data from unknown channel (3): 1fba3af
+Data from unknown channel (5): 132a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: 1d00090
+Data from unknown channel (7): 136a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 1d20090
+Data from unknown channel (e): 9bab8f
+Data from unknown channel (7): 131a4af
+Data from Left Gauge: d10090
+Data from unknown channel (f): 1d00090
+Data from Center Gauge: 12aab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): cf0090
+Data from unknown channel (6): d60090
+Data from unknown channel (7): 168ab8f
+Data from unknown channel (1): d2a3af
+Data from Right Gauge: d40090
+Data from unknown channel (c): d00090
+Data from unknown channel (4): 18bab8f
+Data from Center Gauge: 138a4af
+Data from Right Gauge: 1d40090
+Data from unknown channel (5): 1daa3af
+Data from Radial Gauge: 18cab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): cf0090
+Data from unknown channel (5): 36ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 1d30090
+Data from unknown channel (d): 70ab8f
+Data from unknown channel (0): 1cba3af
+Data from Center Gauge: 1f4a3af
+Data from unknown channel (1): d60090
+Data from unknown channel (f): 139ab8f
+Data from unknown channel (4): 12ba4af
+Data from Right Gauge: 1d6a3af
+Data from unknown channel (0): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: e6a3af
+Data from Left Gauge: 4ba4af
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 75ab8f
+Data from unknown channel (0): 5dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 60ab8f
+Data from unknown channel (f): 6eab8f
+Data from unknown channel (6): 11ba4af
+Data from unknown channel (5): d00090
+Data from unknown channel (2): d8ab8f
+Data from unknown channel (4): 1c8a3af
+Data from unknown channel (d): 1eda3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): cb0090
+Data from unknown channel (d): 182ab8f
+Data from unknown channel (e): 131a4af
+Data from unknown channel (2): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): c8a3af
+Data from unknown channel (3): efa3af
+Data from unknown channel (e): 1e9ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1cd0090
+Data from unknown channel (7): 1aab8f
+Data from unknown channel (4): 1cea3af
+Data from unknown channel (7): 151a4af
+Data from unknown channel (1): d50090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): 107a4af
+Data from unknown channel (3): 7bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d00090
+Data from unknown channel (e): 1d20090
+Data from unknown channel (0): 1c0a3af
+Data from unknown channel (4): 45a4af
+Data from unknown channel (e): cc0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): 131a4af
+Data from unknown channel (3): 57ab8f
+Data from unknown channel (c): 14ab8f
+Data from unknown channel (f): 1e0a3af
+Data from unknown channel (e): 1d00090
+Data from unknown channel (5): 156ab8f
+Data from Left Gauge: bfa3af
+Data from unknown channel (5): 145a4af
+Data from Radial Gauge: 1cf0090
+Data from unknown channel (7): 22ab8f
+Data from Right Gauge: 15bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 2ba4af
+Data from unknown channel (6): 86ab8f
+Data from unknown channel (3): 51ab8f
+Data from unknown channel (2): 1d30090
+Data from unknown channel (c): 1ce0090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): e9a3af
+Data from unknown channel (1): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 6fab8f
+Data from unknown channel (3): 77ab8f
+Data from unknown channel (4): f1a3af
+Data from Center Gauge: d10090
+Data from Right Gauge: 184ab8f
+Data from Radial Gauge: d00090
+Data from unknown channel (e): d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 15ba4af
+Data from Center Gauge: 98ab8f
+Data from unknown channel (c): d60090
+Data from unknown channel (5): 1dfa3af
+Data from unknown channel (7): bea3af
+Data from unknown channel (5): 39ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 6fab8f
+Data from Radial Gauge: 1a1ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): efa3af
+Data from Radial Gauge: 5bab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 113a4af
+Data from Right Gauge: 1dda3af
+Data from unknown channel (2): 1d10090
+Data from Center Gauge: d30090
+Data from unknown channel (f): 147ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d10090
+Data from unknown channel (3): 1d20090
+Data from Right Gauge: 10ba4af
+Data from unknown channel (c): e9a3af
+Data from Center Gauge: d50090
+Data from unknown channel (5): 1d60090
+Data from Radial Gauge: 161ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: d30090
+Data from unknown channel (1): 10a4af
+Data from unknown channel (7): 18dab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d40090
+Data from unknown channel (1): 1d20090
+Data from Center Gauge: 165ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d20090
+Data from unknown channel (d): 1ce0090
+Data from unknown channel (d): 1eea3af
+Data from unknown channel (2): 11fa4af
+Data from Center Gauge: 150ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (e): 11a4af
+Data from unknown channel (c): ffa3af
+Data from Radial Gauge: 8bab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 11ca4af
+Data from unknown channel (2): 119a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): d50090
+Data from unknown channel (7): 156ab8f
+Data from unknown channel (6): 18fa3af
+Data from unknown channel (7): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 5cab8f
+Data from unknown channel (e): d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): 188ab8f
+Data from unknown channel (3): 7bab8f
+Data from unknown channel (f): 11fa4af
+Data from unknown channel (c): d00090
+Data from Right Gauge: b9ab8f
+Data from unknown channel (e): 190ab8f
+Data from Center Gauge: 1eca3af
+Data from Center Gauge: 1e7a3af
+Data from Radial Gauge: c7a3af
+Data from unknown channel (0): d10090
+Data from unknown channel (4): d70090
+Data from unknown channel (d): f2a3af
+Data from unknown channel (0): 14fa4af
+Data from unknown channel (2): 13bab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d20090
+Data from unknown channel (6): 9aab8f
+Data from unknown channel (7): 154ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): ce0090
+Data from unknown channel (5): 167ab8f
+Data from Center Gauge: 14ba4af
+Data from unknown channel (2): 1f7a3af
+Data from Right Gauge: ce0090
+Data from Right Gauge: bbab8f
+Data from unknown channel (c): d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): ffa3af
+Data from unknown channel (7): 8aab8f
+Data from unknown channel (3): 120ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d00090
+Data from unknown channel (0): 83ab8f
+Data from unknown channel (e): 1aaab8f
+Data from unknown channel (d): d20090
+Data from unknown channel (4): d30090
+Data from unknown channel (6): 9eab8f
+Data from unknown channel (c): 8a4af
+Data from unknown channel (3): 1d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d10090
+Data from unknown channel (f): 51ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d10090
+Data from Radial Gauge: d00090
+Data from unknown channel (7): d40090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1acab8f
+Data from Right Gauge: 141ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (d): 13bab8f
+Data from unknown channel (f): 1a4ab8f
+Data from unknown channel (d): b4a3af
+Data from unknown channel (6): 1d30090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (1): 94a3af
+Data from unknown channel (0): a4a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (0): d30090
+Data from unknown channel (e): e3ab8f
+Data from Center Gauge: f3a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1da0090
+Data from unknown channel (4): 85ab8f
+Data from unknown channel (5): 2ea4af
+Data from unknown channel (e): d20090
+Data from Left Gauge: d50090
+Data from unknown channel (1): 172ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: d30090
+Data from unknown channel (f): 1d30090
+Data from unknown channel (d): 1aeab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d30090
+Data from unknown channel (7): 1d70090
+Data from unknown channel (f): 10ea4af
+Data from unknown channel (3): 1c0a3af
+Data from unknown channel (0): 59ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (5): d40090
+Data from unknown channel (6): 180ab8f
+Data from unknown channel (2): 1eba3af
+Data from unknown channel (2): d10090
+Data from unknown channel (2): 1d10090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1e6a3af
+Data from unknown channel (c): 15eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): cc0090
+Data from Center Gauge: 59ab8f
+Data from unknown channel (6): 147ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: d30090
+Data from Radial Gauge: d60090
+Data from unknown channel (1): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (3): d20090
+Data from unknown channel (f): 85ab8f
+Data from unknown channel (1): 110a4af
+Data from unknown channel (6): d10090
+Data from unknown channel (5): 49ab8f
+Data from unknown channel (7): 12aa4af
+Data from unknown channel (2): 1b8a3af
+Data from Radial Gauge: 49ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d7a3af
+Data from unknown channel (e): 5a4af
+Data from unknown channel (c): d30090
+Data from unknown channel (c): 1b9ab8f
+Data from unknown channel (d): 127a4af
+Data from unknown channel (2): 177a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): d20090
+Data from Radial Gauge: 1abab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (c): 1d50090
+Data from unknown channel (4): 177ab8f
+Data from unknown channel (6): c5a3af
+Data from Right Gauge: 1d20090
+Data from unknown channel (1): cf0090
+Data from unknown channel (0): 5dab8f
+Data from Left Gauge: a4a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (4): d10090
+Data from unknown channel (2): 1fdaa8f
+Data from unknown channel (2): 167a4af
+Data from unknown channel (e): 1d20090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): fa4af
+Data from Left Gauge: da4af
+Data from unknown channel (f): cd0090
+Data from Center Gauge: d50090
+Data from unknown channel (e): 29ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): cf0090
+Data from unknown channel (3): 1ce0090
+Data from unknown channel (6): 28a4af
+Data from unknown channel (e): 9a4af
+Data from unknown channel (2): 1d70090
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (2): 1bda3af
+Data from unknown channel (3): 61ab8f
+Data from unknown channel (5): 26ab8f
+Data from Right Gauge: d00090
+Data from unknown channel (d): 189a3af
+Data from unknown channel (e): 27ab8f
+Data from unknown channel (4): 198ab8f
+Data from unknown channel (1): d40090
+Data from unknown channel (7): 1d20090
+Data from unknown channel (1): 188ab8f
+Data from Center Gauge: 12ca4af
+Data from unknown channel (5): cf0090
+Data from unknown channel (f): 1d00090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 101a4af
+Data from unknown channel (2): d40090
+Data from unknown channel (e): cb0090
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: cea3af
+Data from unknown channel (0): 1d40090
+Data from Center Gauge: d30090
+Data from unknown channel (d): 42ab8f
+Data from Left Gauge: a5a3af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (7): 1d30090
+Data from unknown channel (0): 2bab8f
+Data from Right Gauge: e6a3af
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: d70090
+Data from unknown channel (3): 1a9ab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Radial Gauge: 1d00090
+Data from unknown channel (6): 114ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Center Gauge: 1d20090
+Data from unknown channel (d): d10090
+Data from unknown channel (3): 65ab8f
+Data from unknown channel (f): 1ffffb0
+Data from Left Gauge: 1d40090
+Data from unknown channel (4): 1b1a3af
+Data from Center Gauge: 13eab8f
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from Right Gauge: d70090
+Data from unknown channel (4): 138a4af
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (f): 1ffffb0
+Data from unknown channel (6): 1d40090
+Data from unknown channel (1): 87ab8f
+Data from Center Gauge: 1e3a3af
+Data from Left Gauge: 1d80090
+Data from unknown channel (7): 11ba4af
+Data from Left Gauge: 75ab8f
