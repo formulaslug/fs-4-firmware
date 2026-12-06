@@ -6,6 +6,9 @@
 inline constexpr uint16_t analogInThreshold = 3.3 * 1000;
 inline constexpr uint16_t glvVoltageScaling = 3.3 * 1000 * 3.94 * 2;
 
+// Max precharge time before assuming precharging has a problem
+constexpr std::chrono::seconds PRECHARGE_TIMEOUT = 10s;
+
 Mutex TelemetryLock;
 
 CAN canPowertrain = CAN(PA_11, PA_12, 500000);
@@ -29,6 +32,11 @@ PwmOut Fan_PWM = PwmOut(PC_8);
 
 bool prechargeDone = false;
 bool precharging = false;
+// Stopwatch: how long the DC bus has been charging
+Timer prechargeTimer;
+// Set true if precharge takes longer than PRECHARGE_TIMEOUT (bus stuck, CAN lost, or other problems)
+// Stays true until board restarts
+bool prechargeTimedOut = false;
 // This MUST be set to 0 by default, otherwise precharge will not occur at all
 // and there will be a massive current spike that blows the pack fuse. It is
 // IMPERATIVE that this only becomes 1 once precharge is _finished_.
@@ -223,7 +231,7 @@ uint16_t glvVoltageMv() { return (uint16_t)(GLV_Voltage.read() * glvVoltageScali
 // Intented to be called repeatedly throughout entire runtime of the car.
 void updatePrecharge() {
     // printf("dcBusVoltageMv %d mv, packVoltageMv %d mv\n", dcBusVoltageMv, bms.packVoltageMv);
-    if (dcBusVoltageMv > 0.9 * bms.packVoltageMv) {
+    if (dcBusVoltageMv > 0.9 * bms.packVoltageMv && !prechargeTimedOut) {
         // printf("Precharge Finished!\n");
         nPrechargeControl = 1;
         precharging = false;
@@ -241,6 +249,20 @@ void updatePrecharge() {
         precharging = true;
         prechargeDone = false;
         TS_READY = 0;
+    }
+    if (precharging && shutdownClosed()) {
+        prechargeTimer.start();
+        if (prechargeTimer.elapsed_time() > PRECHARGE_TIMEOUT) {
+            // printf("Precharge timed out!\n")
+            prechargeTimedOut = true;
+            // Resetting precharging variables below as a safety net, even though its redundant
+            nPrechargeControl = 0;
+            prechargeDone = false;
+            TS_READY = 0;
+        }
+    } else {
+        prechargeTimer.stop();
+        prechargeTimer.reset();
     }
 }
 
