@@ -253,7 +253,7 @@ void updatePrecharge() {
     if (precharging && shutdownClosed()) {
         prechargeTimer.start();
         if (prechargeTimer.elapsed_time() > PRECHARGE_TIMEOUT) {
-            // printf("Precharge timed out!\n")
+            // printf("Precharge timed out!\n");
             prechargeTimedOut = true;
             // Resetting precharging variables below as a safety net, even though its redundant
             nPrechargeControl = 0;
