@@ -116,6 +116,8 @@
 
 #define TAG_MASK(mask) ((0x14UL << 24) + (mask & 0x1UL))
 
+// #define TRACK(x, y, w, h, tag)
+
 #define VERTEX2II(x, y, handle, cell)                                          \
 	((0x2UL << 30) + ((x << 21) & 0x3FE00000UL) + ((y << 12) & 0x1FF000UL) +     \
 	 ((handle << 7) & 0xF80) + (cell & 0x7F))

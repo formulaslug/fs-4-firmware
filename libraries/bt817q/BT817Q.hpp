@@ -20,15 +20,15 @@
 struct EvePanel {
   uint16_t width;   // active width  (pixels)
   uint16_t height;  // active height (pixels)
-  uint16_t hCycle;  // total clocks per line (incl. porch + sync)
-  uint16_t hOffset; // back‑porch length (clocks) before active area
-  uint16_t hSync0;  // HSYNC start  (clocks)
-  uint16_t hSync1;  // HSYNC end    (clocks)  — width = hSync1-hSync0
-  uint16_t vCycle;  // total lines per frame
-  uint16_t vOffset; // back‑porch lines  before active area
-  uint16_t vSync0;  // VSYNC start  (lines)
-  uint16_t vSync1;  // VSYNC end    (lines)   — height = vSync1-vSync0
-  uint8_t pclk;     // pixel‑clock divisor (0 = off, n = PLL/n)
+  uint16_t h_cycle;  // total clocks per line (incl. porch + sync)
+  uint16_t h_offset; // back‑porch length (clocks) before active area
+  uint16_t h_sync0;  // HSYNC start  (clocks)
+  uint16_t h_sync1;  // HSYNC end    (clocks)  — width = hSync1-hSync0
+  uint16_t v_cycle;  // total lines per frame
+  uint16_t v_offset; // back‑porch lines  before active area
+  uint16_t v_sync0;  // VSYNC start  (lines)
+  uint16_t v_sync1;  // VSYNC end    (lines)   — height = vSync1-vSync0
+  uint8_t pixel_clk;     // pixel‑clock divisor (0 = off, n = PLL/n)
 };
 
 #define success true
@@ -105,30 +105,30 @@ public:
 
   // Public facing API
   void init(const EvePanel &panel);
-  Result startFrame();                         // CMD_DLSTART + CLEAR
+  Result start_frame();                         // CMD_DLSTART + CLEAR
   void clear(uint8_t r, uint8_t g, uint8_t b); // CLEAR_COLOR + CLEAR
 
-  void drawText(int16_t x,
+  void draw_text(int16_t x,
                 int16_t y,
                 const char *s,
                 uint8_t font = 31,
                 uint16_t options = OPT_CENTER);
 
-  void drawText(int16_t x,
+  void draw_text(int16_t x,
                 int16_t y,
                 const char *s,
                 Color color,
                 uint8_t font = 31,
                 uint16_t options = OPT_CENTER);
 
-  void drawFormattedText(int16_t x,
+  void draw_formatted_text(int16_t x,
                          int16_t y,
                          const char *s,
                          uint8_t font = 31,
                          uint16_t options = OPT_CENTER,
                          ...);
 
-  void drawFormattedText(int16_t x,
+  void draw_formatted_text(int16_t x,
                          int16_t y,
                          const char *s,
                          Color color,
@@ -146,7 +146,7 @@ public:
    * @param width number 1-9 setting fixed number of digits
    * @param options Text Options or signed
    */
-  void drawNumber(int16_t x,
+  void draw_number(int16_t x,
                   int16_t y,
                   uint32_t n,
                   int16_t font = 31,
@@ -164,7 +164,7 @@ public:
    * @param width number 1-9 setting fixed number of digits
    * @param options Text Options or signed
    */
-  void drawNumber(int16_t x,
+  void draw_number(int16_t x,
                   int16_t y,
                   uint32_t n,
                   Color color,
@@ -172,9 +172,9 @@ public:
                   uint8_t width = 0,
                   uint16_t options = OPT_CENTER);
 
-  void setMainColor(Color color);
-  void setBackgroundColor(Color color);
-  void setForegroundColor(Color color);
+  void set_main_color(Color color);
+  void set_background_color(Color color);
+  void set_foreground_color(Color color);
 
   /**
     * Rotates the screen
@@ -188,7 +188,7 @@ public:
     * 6 Mirrored Portrait
     * 7 Mirrored inverted portrait
     */
-  void setRotate(uint8_t rotation);
+  void set_rotate(uint8_t rotation);
 
   /**
    *Draws a circular point at (x,y) with specified radius and color
@@ -196,29 +196,28 @@ public:
    * @param radius radius of point in 1/16px, range 0-8191 (0-511 px)
    * @param color RGB(A) value of point
    */
-  void drawPoint(uint16_t radius, uint16_t x, uint16_t y, Color color);
+  void draw_point(uint16_t radius, uint16_t x, uint16_t y, Color color);
 
   /**
    * Draws a circular point at (x, y) with specified radius and current main
    * color
    * @param radius radius of point in 1/16px, range 0-8191 (0-511 px)
    */
-  void drawPoint(uint16_t radius, uint16_t x, uint16_t y);
+  void draw_point(uint16_t radius, uint16_t x, uint16_t y);
 
   /**
    * Draw a rectangle with the top left and bottom right corners at specified
    * points
    * @param corner_radius rounded radius around corners, in 16ths of a pixel
    */
-  void
-  drawRect(Point top_left, Point bottom_right, uint16_t corner_radius = 16);
+  void draw_rect(Point top_left, Point bottom_right, uint16_t corner_radius = 16);
 
   /**
    * Draw a rectangle with the top left and bottom right corners at specified
    * points
    * @param corner_radius rounded radius around corners, in 16ths of a pixel
    */
-  void drawRect(Point top_left,
+  void draw_rect(Point top_left,
                 Point bottom_right,
                 Color color,
                 uint16_t corner_radius = 16);
@@ -229,7 +228,7 @@ public:
    * @param end - end coordinate
    * @param width - width, in 16ths of a pixel (default = 16 = 1px)
    */
-  void drawLine(Point start, Point end, uint16_t width = 16);
+  void draw_line(Point start, Point end, uint16_t width = 16);
 
   /**
    * Draws a line from (start.x, start.y) to (end.x, end.y)
@@ -238,7 +237,7 @@ public:
    * @param width - width, in 16ths of a pixel (default = 16 = 1px)
    * @param color - Color of line
    */
-  void drawLine(Point start, Point end, Color color, uint16_t width = 16);
+  void draw_line(Point start, Point end, Color color, uint16_t width = 16);
 
   /**
    *   * @param pos Point of gauge center (in pixels)
@@ -250,7 +249,7 @@ public:
    * @param options OPT_FLAT, OPT_NOTICKS, OPT_NOBACK, OPT_NOPOINTER, default
    * OPT_FLAT
    */
-  void drawGauge(Point pos,
+  void draw_gauge(Point pos,
                  int16_t r,
                  uint16_t val,
                  uint16_t range,
@@ -271,7 +270,7 @@ public:
    * @param bg color of background of gauge
    * @param fg color of needle and ticks
    */
-  void drawGauge(Point pos,
+  void draw_gauge(Point pos,
                  int16_t r,
                  uint16_t val,
                  uint16_t range,
@@ -296,26 +295,26 @@ public:
    * @param minorTick color of the minor division tick marks
    * @param needle color of the gauge needle
    */
-  void drawGauge(Point pos,
+  void draw_gauge(Point pos,
                  int16_t r,
                  uint16_t val,
                  uint16_t range,
                  Color bg,
-                 Color majorTick,
-                 Color minorTick,
+                 Color major_tick,
+                 Color minor_tick,
                  Color needle,
                  uint16_t major = 10,
                  uint16_t minor = 10,
                  uint16_t options = OPT_FLAT);
 
-  void drawProgressBar(Point pos,
+  void draw_progress_bar(Point pos,
                        int16_t w,
                        int16_t h,
                        uint16_t val,
                        uint16_t range,
                        bool flat = true);
 
-  void drawProgressBar(Point pos,
+  void draw_progress_bar(Point pos,
                        int16_t w,
                        int16_t h,
                        uint16_t val,
@@ -324,30 +323,60 @@ public:
                        Color bar = white,
                        bool flat = true);
 
-  void endFrame(); // DISPLAY + CMD_SWAP
-  void setBacklight(bool on);
+  void draw_slider(Point pos,
+                       int16_t w,
+                       int16_t h,
+                       uint16_t val,
+                       uint16_t range,
+                       bool flat = true);
+
+  void draw_slider(Point pos,
+                       int16_t w,
+                       int16_t h,
+                       uint16_t val,
+                       uint16_t range,
+                       Color bg,
+                       Color bar = white,
+                       bool flat = true);
+
+  // void place_tracker(Point pos,
+  //                      int16_t w,
+  //                      int16_t h,
+  //                      uint8_t tag);
+  //
+  // uint8_t draw_adjustable_slider(Point pos,
+  //                      int16_t w,
+  //                      int16_t h,
+  //                      uint16_t val,
+  //                      uint16_t range,
+  //                      Color bg,
+  //                      Color bar = white,
+  //                      bool flat = true);
+
+  void end_frame(); // DISPLAY + CMD_SWAP
+  void set_backlight(bool on);
   /**
    *  Reads the frame register which is 32bits and increments every screen frame
    *  If at 60Hz, will wrap up until 828 days after reset
    */
-  uint32_t readFrames();
-  void loadFonts();
+  uint32_t read_frames();
+  void load_fonts();
+  uint32_t read32(uint32_t addr); // need to read touchscreen values!
 
 private:
   // Low‑level internal helpers
-  void hostCmd(uint8_t cmd, uint8_t param);
-  void selectWriteAddress(uint32_t addr);
-  void selectReadAddress(uint32_t addr);
+  void host_cmd(uint8_t cmd, uint8_t param);
+  void select_write_address(uint32_t addr);
+  void select_read_address(uint32_t addr);
   void write8(uint32_t addr, uint8_t data);
   void write16(uint32_t addr, uint16_t data);
   void write32(uint32_t addr, uint32_t data);
   uint8_t read8(uint32_t addr);
   uint16_t read16(uint32_t addr);
-  uint32_t read32(uint32_t addr);
   void cmd(uint32_t word);
-  void cmdString(const char *s);
-  Result cmdWait(); // success = true
-  void cmdLoadRomFonts(uint8_t handle, uint8_t font);
+  void cmd_string(const char *s);
+  Result cmd_wait(); // success = true
+  void cmd_load_ROM_fonts(uint8_t handle, uint8_t font);
 
   // Internal data
   SPI _spi;
@@ -361,6 +390,7 @@ private:
   uint16_t _cmd_wp = 0;
 
   uint8_t _current_alpha = 255;
+  uint8_t _latest_tag = 0;
 
   // Display list RAM
   // static constexpr uint32_t RAM_DL        = 0x300000UL;  // end is 0x301FFFUL
@@ -416,8 +446,8 @@ private:
   static constexpr uint32_t CMD_GAUGE = 0xFFFFFF13;
   static constexpr uint32_t CMD_SETROTATE = 0xFFFFFF36;
   static constexpr uint32_t CMD_ROMFONT = 0xFFFFFF3F;
-
   static constexpr uint32_t CMD_PROGRESS = 0xFFFFFF0F;
+  static constexpr uint32_t CMD_SLIDER = 0xFFFFFF10;
 
   // Display‑list macros (see BT81x Programming Guide)
   static constexpr uint32_t DISPLAY = 0x00000000UL;
