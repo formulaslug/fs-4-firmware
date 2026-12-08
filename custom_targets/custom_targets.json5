@@ -7,8 +7,8 @@
 
     // Maps from a target in Mbed OS to a device in a CMSIS Pack - helps some IDEs
     // Targets STM32G431 because STM32G441 is not in mbed-os/targets/cmsis_mcu_descrpitions.json5
-    "device_name": "STM32G431KBTx", 
-  
+    "device_name": "STM32G431KBTx",
+
     "overrides": {
       "stdio_uart_tx": "PA_2",
       "stdio_uart_rx": "PA_3",
@@ -68,12 +68,12 @@
       //"hse_value": 24000000,
     },
   },
-  
+
   // Config for tractive battery board f4, based off STM32F446
   "TRACTIVE_BATTERY_BOARD": {
     "inherits": [
         "MCU_STM32F446xE"
-    ],  
+    ],
 
     "device_name": "STM32F446RETx",
 
@@ -118,10 +118,10 @@
   "VEHICLE_CONTROL_UNIT": {
     "inherits": [
         "MCU_STM32F446xE"
-    ],  
+    ],
 
     "device_name": "STM32F446RETx",
-    
+
     "overrides": {
       "stdio_uart_tx": "PC_10",
       "stdio_uart_rx": "PC_11",
@@ -152,4 +152,3 @@
   //  }
   //},
 }
-

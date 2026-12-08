@@ -2,8 +2,7 @@
 #include "vectornav_imu.h"
 #include <cstdio>
 
-VectorNavIMU imu{PC_12, PD_2, PA_8, PB_10}; // TX = PC_12, RX = PD_2, RESTORE = PA_8 (D7), POWER = PB_10 (D6)
-DigitalOut status_led{LED1};
+VectorNavIMU imu{PA_10, PA_9, PA_0, PB_5}; // TX = PC_12, RX = PD_2, RESTORE = PA_8 (D7), POWER = PB_10 (D6)
 VectornavState vn_state;
 
 void print_state();
@@ -24,7 +23,6 @@ int main() {
         auto now = Kernel::Clock::now();
         if (now >= next_print) {
             print_state();
-            status_led = (imu.link() == VectornavLink::Streaming) ? 1 : !status_led;
             next_print = now + PRINT_PERIOD;
         }
 
