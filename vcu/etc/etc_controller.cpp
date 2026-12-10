@@ -43,8 +43,8 @@ ETCController::ETCController(
     rtd_button.rise(callback(this, &ETCController::rtd_button_irq));
 }
 
-float ETCController::interp_mu(float input) {
-    float scaled_index = (10 * clamp((input - 100) / 10)) + (75 * clamp((input - 110) / 75)) + (315 * clamp((input - 185)) / 315) + 100;
+float ETCController::interp_mu(float temp) {
+    float scaled_index = (10 * clamp((temp - 100) / 10)) + (75 * clamp((temp - 110) / 75)) + (315 * clamp((temp - 185)) / 315) + 100;
     int index = static_cast<int>((45 * (scaled_index - 100)) / 400); //converts input from 100 to 500 to 0-45
 
     if (index >= 500) {

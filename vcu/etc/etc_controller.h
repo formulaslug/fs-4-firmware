@@ -94,6 +94,8 @@ public:
 
     float current_limit(float voltage, float current);
 
+    float interp_mu(float temp);
+
 private:
     AnalogIn unfiltered_APPS1_input;
     FilteredAnalogIn APPS1_input;
