@@ -84,7 +84,7 @@ public:
 
     void update_regen_state(float speed);
 
-    void set_regen_torque(bool is_regening, bool solenoid_open, int16_t regen_torque);
+    void set_regen_torque(bool is_regening, bool solenoid_open, int16_t regen_torque, float break_temp, float brake_pressure);
 
     void update_mbb_alive();
 
@@ -155,6 +155,10 @@ private:
 
     static constexpr int16_t MAX_TORQUE = 32767 * 0.65;
     static constexpr int16_t MAX_REGEN_TORQUE = 32767 * 0.65;
+    static constexpr float gear_ratio = 1;
+    static constexpr float rotor_rad = 1;
+    static constexpr float caliper_area = 1; //front caliper area
+    static constexpr float brake_balance = 1;
 
     static constexpr bool REGEN_FORCE_DISABLE = false;
     static constexpr bool TRACTION_CONTROL_FORCE_DISABLE = true;
