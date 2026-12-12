@@ -132,9 +132,9 @@ void ETCController::update_state() {
     state.APPS_position_avg = accelerator_mapping(state.APPS_position_avg);
 
     if (state.regen_allowed) {
-        state.unfiltered_motor_torque =
-            static_cast<int16_t>(state.APPS_position_avg * MAX_TORQUE)
-            - static_cast<int16_t>(state.BPPS_position * MAX_REGEN_TORQUE);
+        state.solenoid_open = false;
+        state.unfiltered_motor_torque = set_regen_torque(state.solenoid_open, state.brake_temp, state.brake_pressure); 
+
     } else {
         state.unfiltered_motor_torque = static_cast<int16_t>(state.APPS_position_avg * MAX_TORQUE);
     }
@@ -293,13 +293,14 @@ void ETCController::update_regen_state(float speed_kph) {
 }
 
 // todo: this function is not called?
-void ETCController::set_regen_torque(bool is_regening, bool solenoid_open, int16_t regen_torque, float break_temp, float brake_pressure) {
+int16_t ETCController::set_regen_torque(bool solenoid_open, float break_temp, float brake_pressure) {
     float mu = interp_mu(break_temp);
-    regen_torque = (mu * 2 * rotor_rad * caliper_area * brake_pressure * ((1 / brake_balance) - 1)) / gear_ratio; //equation taken from MIT paper
+    int16_t regen_torque = static_cast<int16_t>((mu * 2 * rotor_rad * caliper_area * brake_pressure * ((1 / brake_balance) - 1)) / gear_ratio); //equation taken from MIT paper
     
     // state.is_regening = is_regening;
     // state.solenoid_open = solenoid_open;
     // state.regen_torque = is_regening ? regen_torque : 0.0f;  
+    return regen_torque;
 }
 
 float ETCController::current_limit(float voltage, float current) {
