@@ -132,10 +132,10 @@ void ETCController::update_state() {
     state.APPS_position_avg = accelerator_mapping(state.APPS_position_avg);
 
     if (state.regen_allowed) {
-        state.solenoid_open = false;
+        state.solenoid_open = false; //not sure how to physically set solenoid to open
         state.unfiltered_motor_torque = set_regen_torque(state.solenoid_open, state.brake_temp, state.brake_pressure); 
-
     } else {
+        state.solenoid_open = true;
         state.unfiltered_motor_torque = static_cast<int16_t>(state.APPS_position_avg * MAX_TORQUE);
     }
 
