@@ -51,6 +51,7 @@ struct ETCState {
     float wheel_rpm_br = 0.0f;
     float brake_temp = 150; //i think this is recorded somewhere but not sure where. this would need to be C
     float brake_pressure = 130; // i think this is recorded somwehre, but not sure where. this is the pressure in the brake lines
+    float driver_pref = 1; //can scale this from 0 - 1 and it can be set by driver. 0 is no regen, 1 is max regen
     float tc_torque_reduction_factor = 1.0f;
     VectornavState vectornav;
     uint8_t drive_mode = 0;
@@ -86,7 +87,7 @@ public:
 
     void update_regen_state(float speed);
 
-    int16_t set_regen_torque(bool solenoid_open, float break_temp, float brake_pressure);
+    int16_t set_regen_torque(bool solenoid_open, float break_temp, float brake_pressure, float driver_pref);
 
     void update_mbb_alive();
 

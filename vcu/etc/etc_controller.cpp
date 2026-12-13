@@ -293,9 +293,9 @@ void ETCController::update_regen_state(float speed_kph) {
 }
 
 // todo: this function is not called?
-int16_t ETCController::set_regen_torque(bool solenoid_open, float break_temp, float brake_pressure) {
+int16_t ETCController::set_regen_torque(bool solenoid_open, float break_temp, float brake_pressure, float driver_pref) {
     float mu = interp_mu(break_temp);
-    int16_t regen_torque = static_cast<int16_t>((mu * 2 * rotor_rad * caliper_area * brake_pressure * ((1 / brake_balance) - 1)) / gear_ratio); //equation taken from MIT paper
+    int16_t regen_torque = static_cast<int16_t>(driver_pref * (mu * 2 * rotor_rad * caliper_area * brake_pressure * ((1 / brake_balance) - 1)) / gear_ratio); //equation taken from MIT paper
     
     // state.is_regening = is_regening;
     // state.solenoid_open = solenoid_open;
