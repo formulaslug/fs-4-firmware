@@ -83,11 +83,11 @@ public:
         PinName brakelight_pin
     ); // add ref to imu at end
 
-    void update_state();
+    void update_state(float regen_const);
 
     void update_regen_state(float speed);
 
-    int16_t set_regen_torque(bool solenoid_open, float break_temp, float brake_pressure, float driver_pref);
+    int16_t set_regen_torque(float break_temp, float brake_pressure, float driver_pref);
 
     void update_mbb_alive();
 
@@ -98,6 +98,8 @@ public:
     float current_limit(float voltage, float current);
 
     float interp_mu(float temp);
+    
+    float set_regen_const(float driver_pref);
 
 private:
     AnalogIn unfiltered_APPS1_input;

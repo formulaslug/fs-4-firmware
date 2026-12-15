@@ -100,7 +100,7 @@ float ETCController::accelerator_mapping(float pedal_travel) {
     return p1_power + p2_power + p3_power;
 }
 
-void ETCController::update_state() {
+void ETCController::update_state(float regen_const) {
     state.APPS1_voltage = APPS1_input.read_voltage();
     state.APPS2_voltage = APPS2_input.read_voltage();
     state.BPPS_voltage = BPPS_input.read_voltage();
@@ -133,7 +133,7 @@ void ETCController::update_state() {
 
     if (state.regen_allowed) {
         state.solenoid_open = false; //not sure how to physically set solenoid to open
-        state.unfiltered_motor_torque = set_regen_torque(state.solenoid_open, state.brake_temp, state.brake_pressure); 
+        state.unfiltered_motor_torque = set_regen_torque(state.brake_temp, state.brake_pressure, regen_const); 
     } else {
         state.solenoid_open = true;
         state.unfiltered_motor_torque = static_cast<int16_t>(state.APPS_position_avg * MAX_TORQUE);
@@ -293,14 +293,18 @@ void ETCController::update_regen_state(float speed_kph) {
 }
 
 // todo: this function is not called?
-int16_t ETCController::set_regen_torque(bool solenoid_open, float break_temp, float brake_pressure, float driver_pref) {
+int16_t ETCController::set_regen_torque(float break_temp, float brake_pressure, float regen_const) {
     float mu = interp_mu(break_temp);
-    int16_t regen_torque = static_cast<int16_t>(driver_pref * (mu * 2 * rotor_rad * caliper_area * brake_pressure * ((1 / brake_balance) - 1)) / gear_ratio); //equation taken from MIT paper
+    int16_t regen_torque = static_cast<int16_t>(regen_const * mu * brake_pressure); //equation taken from MIT paper
     
     // state.is_regening = is_regening;
     // state.solenoid_open = solenoid_open;
     // state.regen_torque = is_regening ? regen_torque : 0.0f;  
     return regen_torque;
+}
+
+float ETCController::set_regen_const(float driver_pref) {
+    return (driver_pref * 2 * rotor_rad * caliper_area * ((1 / brake_balance) - 1) / gear_ratio);
 }
 
 float ETCController::current_limit(float voltage, float current) {

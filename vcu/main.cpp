@@ -41,6 +41,7 @@ static constexpr float STEERING_MAX_ANGLE = 75.82; // Degrees
 
 int main() {
     printf("Hello World!!\n");
+    float regen_const = etc.set_regen_const(etc.state.driver_pref);
 
     etc_queue.call_every(50ms, &send_etc_CAN_messages);
     etc_queue.call_every(40ms, &send_sme_CAN_messages_powertrain);
@@ -115,7 +116,7 @@ int main() {
             }
         }
 
-        etc.update_state();
+        etc.update_state(regen_const);
     }
 
     // imu.disconnect();
