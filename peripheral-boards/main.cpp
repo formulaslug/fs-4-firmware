@@ -8,7 +8,7 @@
 // #include "strain_gauge_235sl.h" // TODO: Uncomment when StrainGuage PR is merged
 
 CAN can{PIN_CAN1_RX, PIN_CAN1_TX, CAN_FREQUENCY};
-WheelSpeed wheelSensor{PIN_WHEEL_SENSOR, TEETH_PER_REV};
+WheelSpeed wheelSensor{PIN_WHEEL_SENSOR, TEETH_PER_REV_FRONT};
 DigitalIn wheelPin{PIN_WHEEL_SENSOR};
 AnalogIn sus{PIN_SUSPENSION};
 I2C i2c{PIN_I2C2_SDA, PIN_I2C2_SCL};
@@ -51,6 +51,18 @@ int main() {
     printf("main()\n");
     wheelPin.mode(PullUp);
     cfg = getCornerConfig(readCorner());
+
+    // Temporary Code for changing the teeth per rev based on which corner the peripheral board is in
+    switch (readCorner()) {
+    case Corner::FR:
+        wheelSensor.set_teeth_per_rev(TEETH_PER_REV_FRONT);
+    case Corner::FL:
+        wheelSensor.set_teeth_per_rev(TEETH_PER_REV_FRONT);
+    case Corner::BR:
+        wheelSensor.set_teeth_per_rev(TEETH_PER_REV_BACK);
+    case Corner::BL:
+        wheelSensor.set_teeth_per_rev(TEETH_PER_REV_BACK);
+    }
 
     // Set the D6T bus speed before any sensor I/O
     i2c.frequency(D6T_I2C_HZ);

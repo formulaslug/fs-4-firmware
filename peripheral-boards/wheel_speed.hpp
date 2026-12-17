@@ -16,6 +16,8 @@ public:
      */
     WheelSpeed(PinName input_pin, uint8_t teeth_per_rev);
 
+    void set_teeth_per_rev(uint8_t new_tpr);
+
     /**
      * @brief Calculates rpm by taking  (# of teeth passed) / period
      */
@@ -29,7 +31,7 @@ private:
 
     InterruptIn sensor;
 
-    const uint8_t teeth_per_rev;
+    uint8_t teeth_per_rev;
     uint32_t start_us;
     volatile uint8_t teeth_passed; // Sampled at 100hz, doubt that there would be more than 256 teeth passed in 0.1 seconds
     float rpm;

@@ -73,7 +73,8 @@ constexpr PinName PIN_I2C1_SDA = PB_7;  //1x1 tire temp sense
 constexpr PinName PIN_I2C1_SCL = PA_15; //1x1 tire temp sense
 
 constexpr uint32_t CAN_FREQUENCY = 1000000; //1Mhz
-constexpr uint8_t TEETH_PER_REV = 24;
+constexpr uint8_t TEETH_PER_REV_FRONT = 24;
+constexpr uint8_t TEETH_PER_REV_BACK = 10;
 
 // D6T I2C bus speed. The D6T tops out at 100 kHz (standard mode). Drop to 50000 / 10000 if the
 // bus is marginal (long leads / 5 V level-shifter capacitance) to get more reliable edges.

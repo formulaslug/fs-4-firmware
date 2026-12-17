@@ -25,6 +25,10 @@ void WheelSpeed::onRiseISR() {
     }
 }
 
+void WheelSpeed::set_teeth_per_rev(uint8_t new_tpr){
+    teeth_per_rev = new_tpr;
+}
+
 // Gets current RPM
 float WheelSpeed::update() {
     // The tooth counting method is good at high speeds but less accurate at low speeds
