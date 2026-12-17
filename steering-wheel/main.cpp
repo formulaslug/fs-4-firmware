@@ -32,6 +32,8 @@ uint16_t FPS = 0;
 LapCounter lap_counter;
 uint64_t currentTime_ms;
 
+Timer layout_button_hold_timer;
+
 void read_layout_button();
 void read_dials();
 void draw_screen_layout();
@@ -76,8 +78,17 @@ int main() {
  */
 void read_layout_button() {
     bool debounced_button_state = debounced_layout_button.read();
-    if (debounced_button_state && !last_layout_button_state) {
-        current_screen = (current_screen >= 4) ? 0 : (current_screen + 1);
+    if (debounced_button_state) {
+
+        layout_button_hold_timer.start()
+
+        if (layout_button_hold_timer.elapsed_time().count() > 10ms)
+
+        if (!last_layout_button_state) {
+            current_screen = (current_screen >= 4) ? 0 : (current_screen + 1);
+        }
+    } else {
+        layout_button_hold_timer.reset()
     }
     last_layout_button_state = debounced_button_state;
 }
