@@ -297,6 +297,18 @@ void process_CAN_message() {
             state.br_tire_temps[i] = msg.data[i];
         }
         break;
+    case 0x2D1: // VCU_VN_LATLON
+        // GPS Latitude: bits 0 - 31
+        state.vn_gps_lat = ((int32_t)msg.data[3] << 24) | ((int32_t)msg.data[2] << 16)
+                                | ((int32_t)msg.data[1] << 8) | ((int32_t)msg.data[0]);
+                
+        // GPS Latitude: bits 32 - 63
+        state.vn_gps_long = ((int32_t)msg.data[7] << 24) | ((int32_t)msg.data[6] << 16)
+                                | ((int32_t)msg.data[5] << 8) | ((int32_t)msg.data[4]);
+        
+        // Maybe call update lap GPS here so that position data is updated at every CAN message
+        updateLapCounterGPS();
+        break;
     case 0x494:   // BATT_TPDO_MOD0_VOLTS
         for (int i = 0; i < 6; i++) {
             state.battery_mod_voltages[0][i] = msg.data[i];
@@ -427,11 +439,12 @@ void read_FPS() {
 
 void updateLapCounterGPS() {
     // Can add functionality for flashing something on screen when lap finished
-    bool lap_finished = lap_counter.updateLapCounter((double)vsm_state.vn_gps_lat * 1e-7,
-                                 (double)vsm_state.vn_gps_long * 1e-7,
+    bool lap_finished = lap_counter.updateLapCounter((double)state.vn_gps_lat * 1e-7,
+                                 (double)state.vn_gps_long * 1e-7,
                                  currentTime_ms);
-    vsm_state.lapCount = lap_counter.getLapCount();
-    vsm_state.lapTime = lap_counter.getTime();
+
+    state.lap_count = lap_counter.getLapCount();
+    state.lap_time = lap_counter.getTime();
 }
 
 void updateLapCounterTime() {

@@ -351,7 +351,7 @@ void DashScreen::draw_debug_fault_layout(
 
 void DashScreen::draw_main_display(VehicleState& state, int tick) {
     // init
-    if (!startFrame()) return;
+    if (!start_frame()) return;
 
     clear(white.red, white.green, white.blue);
     load_fonts();
@@ -430,9 +430,9 @@ void DashScreen::draw_main_display(VehicleState& state, int tick) {
     // data
     set_main_color(black);
     // LAP
-    drawFormattedText(500, 225, "LAP %i", 31, OPT_CENTERY, lap_count);
-    drawFormattedText(650, 225, "%d:%ds", 31, OPT_CENTERY, std::trunc(lap_time/60),
-                     std::trunc(std::fmod(lap_count, 60)));
+    draw_formatted_text(500, 225, "LAP %i", 31, OPT_CENTERY, state.lap_count);
+    draw_formatted_text(650, 225, "%d:%ds", 31, OPT_CENTERY, std::trunc(state.lap_time/60),
+                     std::trunc(std::fmod(state.lap_count, 60)));
     // GLV
     draw_text(500, 275, "GLV", 31, OPT_CENTERY);
     draw_formatted_text(600, 275, "%d.%dV", 31, OPT_CENTERY, state.glv_voltage / 1000, state.glv_voltage % 1000);

@@ -76,8 +76,10 @@ struct VehicleState{
     uint8_t traction_state = 0;
     uint8_t regen_state = 0; 
 
+    uint32_t vn_gps_lat = 0;
+    uint32_t vn_gps_long = 0;
+
     float lap_time = 0.0f;
-    double lapCount;
-    double lapTime;
+    float lap_count = 0.0f;
 
 };
