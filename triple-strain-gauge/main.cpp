@@ -8,12 +8,12 @@
 
 EventQueue queue = EventQueue{EVENTS_EVENT_SIZE * 32};
 SPI gauge(PIN_MOSI, PIN_MISO, PIN_SCK);
-DigitalOut cs(PIN_CS, 1); // testing setting to 1 to see if bad itself
+DigitalOut cs(PIN_CS, 1);
 InterruptIn irq(PIN_IRQ);
 
 uint8_t dev_address = 0b01;
 
-Timer timer;                       // timer.start() in init()
+Timer timer;
 int32_t latest[4] = {};
 uint8_t seen = 0;
 
@@ -97,8 +97,8 @@ void init() {
     printf("%x\n", val);
     cs = 1;
     
-    queue.call(staticRead, 5000);
-    
+    queue.call(staticRead, 30'000);
+
     printf("t_us,left,center,right,radial,dropped\n");
     timer.start();
 }
@@ -111,7 +111,8 @@ void staticRead(int num_times) {
     for (int i = 0; i < num_times; i++){
         uint32_t data = read32_raw();
         // printData(data);
-        if (!queue.call(printDataNeat, data)) dropped_frames++;
+        // if (!queue.call(printDataNeat, data)) dropped_frames++;
+        printDataNeat(data);
     }
     cs = 1;
 }

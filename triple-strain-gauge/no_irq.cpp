@@ -61,7 +61,7 @@ void initADC() {
     cs = 1;
 
     gauge.format(8, 0);
-    gauge.frequency(2'000'000);
+    gauge.frequency(300'000);
 
     printf("Configuring!\n");
     // Ext Voltage Reference, Internal Clock with no output, No Current Source, ADC Standby Mode
@@ -70,12 +70,15 @@ void initADC() {
 
     // No Prescaler, OSR = 256
     write8(CONFIG1, 0b00001100);
+    if (read8(CONFIG1) != 0b00001100) printf("CONFIG1 not correct\n");
 
     // Current Bias = 1x, x64 Gain
     write8(CONFIG2, 0b10111001);
+    if (read8(CONFIG2) != 0b10111001) printf("CONFIG2 not correct\n");
 
     // Continuous Conversion Mode, 32 bit output with Channel ID, no checksum
     write8(CONFIG3, 0b11110000);
+    if (read8(CONFIG3) != 0b11110000) printf("CONFIG3 not correct\n");
 
     // Using ~IRQ Pin with pull up
     write8(IRQ, 0b00000011);
@@ -113,18 +116,24 @@ bool checkDR(uint32_t &raw) {
 
 void pollADC(int num_times) {
     uint32_t raw;
-    auto last_ok = timer.elapsed_time();
+    auto start = timer.elapsed_time();
+    auto last_ok = start;
+    int i = 0, dumped = 0;
+    const char* why = "done";
 
-    int i = 0;
     while (i < num_times) {
-        if (!checkDR(raw)) {
-            if (timer.elapsed_time() - last_ok > 100ms || bad_status > 1000) {
-                break;
-            }
+        auto now = timer.elapsed_time();
+        if (now - last_ok > 100ms) { why = "no-data timeout"; break; }
+        if (now - start > 5s)      { why = "5s cap"; break; }
+        if (bad_status > 1000)     { why = "bad_status"; break; }
 
-            continue;
+        if (!checkDR(raw)) continue;
+        last_ok = now;
+
+        if (dumped < 40) {
+            printf("# t=%u raw=%08lx\n", (unsigned)now.count(), (unsigned long)raw);
+            dumped++;
         }
-        last_ok = timer.elapsed_time();
 
         uint8_t ch = raw >> 28;
         if (ch < 0x8 || ch > 0xB) { bad_frames++; continue; }
@@ -142,6 +151,10 @@ void pollADC(int num_times) {
         }
         i++;
     }
+    printf("# exit: %s after %d frames\n", why, i);
+    printf("# CONFIG0=%02x CONFIG3=%02x IRQ=%02x SCAN=%06lx\n",
+           read8(CONFIG0), read8(CONFIG3), read8(IRQ),
+           (unsigned long)(read32(SCAN) >> 8));
     printDebug();
 }
 
