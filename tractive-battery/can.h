@@ -84,6 +84,7 @@ CANMessage BuildStatusMessage(
     bool shutdownOut,
     bool precharging,
     bool prechargeDone,
+    bool prechargeTimedOut,
     uint16_t glvVoltageMv,
     float fanPwmDuty
 );
