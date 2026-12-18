@@ -7,7 +7,7 @@ inline constexpr uint16_t analogInThreshold = 3.3 * 1000;
 inline constexpr uint16_t glvVoltageScaling = 3.3 * 1000 * 3.94 * 2;
 
 // Max precharge time before assuming precharging has a problem
-constexpr std::chrono::seconds PRECHARGE_TIMEOUT = 10s;
+constexpr std::chrono::seconds PRECHARGE_TIMEOUT = 4s;
 
 Mutex TelemetryLock;
 
@@ -242,27 +242,25 @@ void updatePrecharge() {
             prechargeDone = false;
             TS_READY = 0;
         }
+        prechargeTimer.stop();
+        prechargeTimer.reset();
     }
-    if (dcBusVoltageMv < 0.2 * bms.packVoltageMv) {
+    if (dcBusVoltageMv < 0.2 * bms.packVoltageMv && shutdownClosed()) {
         // printf("Precharge Starting!\n");
         nPrechargeControl = 0;
         precharging = true;
         prechargeDone = false;
         TS_READY = 0;
-    }
-    if (precharging && shutdownClosed()) {
         prechargeTimer.start();
-        if (prechargeTimer.elapsed_time() > PRECHARGE_TIMEOUT) {
-            // printf("Precharge timed out!\n");
-            prechargeTimedOut = true;
-            // Resetting precharging variables below as a safety net, even though its redundant
-            nPrechargeControl = 0;
-            prechargeDone = false;
-            TS_READY = 0;
-        }
-    } else {
-        prechargeTimer.stop();
-        prechargeTimer.reset();
+    }
+    if (prechargeTimer.elapsed_time() > PRECHARGE_TIMEOUT) {
+        // printf("Precharge timed out!\n");
+        // Resetting precharging variables
+        nPrechargeControl = 1;
+        prechargeTimedOut = true;
+        prechargeDone = false;
+        precharging = false;
+        TS_READY = 0;
     }
 }
 
@@ -289,6 +287,7 @@ void sendCanMessages(CAN& can_train) {
         ((Shutdown_Out_3V3_Filtered.read() * analogInThreshold) > 700),
         precharging,
         prechargeDone,
+        prechargeTimedOut,
         glvVoltageMv(),
         fanPwmDuty
     );

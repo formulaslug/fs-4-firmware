@@ -64,6 +64,7 @@ CANMessage BuildStatusMessage(
     bool shutdownOut,
     bool precharging,
     bool prechargeDone,
+    bool prechargeTimedOut,
     uint16_t glvVoltageMv,
     float fanPwmDuty
 ) {
@@ -83,7 +84,8 @@ CANMessage BuildStatusMessage(
               + (bms.cellVoltageTooHigh << 2)
               + (bms.packTempTooLow << 3)
               + (bms.packTempTooHigh << 4)
-              + (bms.packTempTooHighCrg << 5);
+              + (bms.packTempTooHighCrg << 5)
+              + (prechargeTimedOut << 6);
 
     // we need to add updates here
     data[2] = bms.faultModuleIndex;
