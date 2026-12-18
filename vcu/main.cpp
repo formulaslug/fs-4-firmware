@@ -84,6 +84,9 @@ int main() {
                 break;
             }
             case 1666:
+                etc.bus_voltage_sme = 0.1 * (rx.data[2] + (rx.data[3] << 8));
+                etc.bus_current_sme = rx.data[6] + (rx.data[7] << 8);
+                printf("%dV %dA\n", etc.bus_voltage_sme, etc.bus_current_sme);
                 canD.write(rx);
                 break;
             }
@@ -195,8 +198,8 @@ void send_sme_CAN_messages_powertrain() {
     uint8_t tpdo_max_currents[8];
     tpdo_max_currents[0] = etc_state.CHARGE_CURRENT_LIMIT & 0xFF;
     tpdo_max_currents[1] = etc_state.CHARGE_CURRENT_LIMIT >> 8;
-    tpdo_max_currents[2] = etc_state.DISCHARGE_CURRENT_LIMIT & 0xFF;
-    tpdo_max_currents[3] = etc_state.DISCHARGE_CURRENT_LIMIT >> 8;
+    tpdo_max_currents[2] = etc_state.discharge_current_limit & 0xFF;
+    tpdo_max_currents[3] = etc_state.discharge_current_limit >> 8;
 
     CANMessage throttle_msg{390, tpdo_throttle_demand, 8};
     CANMessage currents_msg{646, tpdo_max_currents, 8};
@@ -229,8 +232,8 @@ void send_sme_CAN_messages_data() {
     uint8_t tpdo_max_currents[8];
     tpdo_max_currents[0] = etc_state.CHARGE_CURRENT_LIMIT & 0xFF;
     tpdo_max_currents[1] = etc_state.CHARGE_CURRENT_LIMIT >> 8;
-    tpdo_max_currents[2] = etc_state.DISCHARGE_CURRENT_LIMIT & 0xFF;
-    tpdo_max_currents[3] = etc_state.DISCHARGE_CURRENT_LIMIT >> 8;
+    tpdo_max_currents[2] = etc_state.discharge_current_limit & 0xFF;
+    tpdo_max_currents[3] = etc_state.discharge_current_limit >> 8;
 
     uint8_t tpdo_traction_data[8];
     uint8_t tc_slip = static_cast<uint8_t>(etc.traction_controller.get_slip() * 100.0f);

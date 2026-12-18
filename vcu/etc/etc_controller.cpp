@@ -91,6 +91,9 @@ void ETCController::update_state() {
     state.front_BSE_voltage = front_BSE_input.read_voltage();
     state.rear_BSE_voltage = rear_BSE_input.read_voltage();
 
+    state.discharge_current_limit = current_limit(this->bus_voltage_sme/30.0f, this->bus_current_sme);
+    // printf("%d\n", state.discharge_current_limit);
+
     state.front_BSE_pressure =
         ((state.front_BSE_voltage * 1000.0f - 330.0f) / (3300.0f - 660.0f)) * 2000.0f;
     state.read_BSE_pressure =
@@ -284,13 +287,17 @@ void ETCController::set_regen_torque(bool is_regening, bool solenoid_open, int16
     // state.regen_torque = is_regening ? regen_torque : 0.0f;
 }
 
-float ETCController::current_limit(float voltage, float current) {
-    float R0 = 0.00686f / 19.0f;
-    float limit = -1.0f / R0 * (2.5 - (voltage - 0.5f) - current * R0);
-    if (limit > state.MAX_DISCHARGE_CURRENT_LIMIT) {
-        return state.MAX_DISCHARGE_CURRENT_LIMIT;
-    }
-    return limit;
+float ETCController::current_limit(float cell_voltage, float pack_current) {
+    // float R0 = 0.00686f / 19.0f;
+    // float limit = -1.0f / R0 * (3.42 - (cell_voltage - 0.5f) - pack_current * R0); // 2.5
+    // if (limit > state.MAX_DISCHARGE_CURRENT_LIMIT) {
+    //     return state.MAX_DISCHARGE_CURRENT_LIMIT;
+    // }
+    // if (limit < 0) {
+    //     return 0;
+    // }
+    // return limit;
+    return this->state.MAX_DISCHARGE_CURRENT_LIMIT;
 }
 
 void ETCController::update_mbb_alive() {

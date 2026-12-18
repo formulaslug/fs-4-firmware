@@ -26,9 +26,9 @@ struct ETCState {
     float read_BSE_pressure = 0.0f;
     int16_t unfiltered_motor_torque = 0.0f; // -32767 to 32768
     int16_t MAX_SPEED = 7500;
-    uint16_t CHARGE_CURRENT_LIMIT = 100;        // amps
-    uint16_t MAX_DISCHARGE_CURRENT_LIMIT = 600; // amps
-    uint16_t DISCHARGE_CURRENT_LIMIT = 570;     // amps
+    const uint16_t CHARGE_CURRENT_LIMIT = 100;        // amps
+    const uint16_t MAX_DISCHARGE_CURRENT_LIMIT = 400; // amps
+    uint16_t discharge_current_limit;           // amps
     uint8_t mbb_alive = 0;
     bool rtd_button_pressed = false;
     bool ready_to_drive = false;
@@ -55,16 +55,18 @@ struct ETCState {
     uint8_t traction_mode = 0;
     uint8_t regen_mode = 0;
     // LowPassFilter<int16_t> motor_torque{40}; // example 40hz frequency for -3db filtering
-
-    uint16_t min_battery_voltage = 420; // centivolts
-    uint16_t current_draw = 0;          // amps
 };
 
 class ETCController {
 public:
     bool battery_precharged = false;
     bool shutdown_closed = false;
+
+    uint16_t bus_voltage_sme;
+    int16_t bus_current_sme;
+
     TractionController traction_controller;
+
     ETCState state;
 
     ETCController(
@@ -152,12 +154,11 @@ private:
     static constexpr float MAX_APPS_POSITION_DEVIATION = 0.10f;
 
     static constexpr int16_t MAX_TORQUE = 32767 * 0.65;
-    static constexpr int16_t MAX_REGEN_TORQUE = 32767 * 0.65;
+    static constexpr int16_t MAX_REGEN_TORQUE = 32767 * 0.40;
 
     static constexpr bool REGEN_FORCE_DISABLE = false;
     static constexpr bool TRACTION_CONTROL_FORCE_DISABLE = true;
-    static constexpr bool SOLENOID_FORCE_OPEN =
-        false; // open = brake fluid can flow = default state
+    static constexpr bool SOLENOID_FORCE_OPEN = false; // open = brake fluid can flow = default state
 
     Timer implaus_APPS_deviation_timer;
     Timer implaus_APPS_range_timer;
